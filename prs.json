@@ -393,5 +393,10 @@
   "repo": "GetPublii/Publii",
   "pr": 2765,
   "what": "Arabic (ar) default language pack (2,021 UI strings + 374 editor strings, six plural forms)"
+ },
+ {
+  "repo": "WordPress/gutenberg",
+  "pr": 88063,
+  "what": "Fix RTL: border control left/right on wrong side"
  }
 ]
