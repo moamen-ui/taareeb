@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **85** طلبُ دمجٍ (PR): **24** مدموج، و**59** مفتوح، و**2** مغلقٌ دون دمج.
+الإجمالي: **86** طلبُ دمجٍ (PR): **24** مدموج، و**60** مفتوح، و**2** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -90,6 +90,7 @@
 | [heyform](https://github.com/heyform/heyform) | دعم RTL | Arabic UI translation and RTL layout | [#449](https://github.com/heyform/heyform/pull/449) | مفتوح |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | ترجمة | Arabic UI translation (ar locale, 281 keys) | [#2005](https://github.com/nextai-translator/nextai-translator/pull/2005) | مفتوح |
 | [SwitchHosts](https://github.com/oldj/SwitchHosts) | دعم RTL | Arabic UI translation (ar, 352 keys) with RTL layout | [#1078](https://github.com/oldj/SwitchHosts/pull/1078) | مفتوح |
+| [sink](https://github.com/miantiao-me/sink) | دعم RTL | Arabic UI translation (ar-SA, 439 keys) and RTL layout support | [#388](https://github.com/miantiao-me/sink/pull/388) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 

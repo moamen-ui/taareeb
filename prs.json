@@ -423,5 +423,10 @@
   "repo": "oldj/SwitchHosts",
   "pr": 1078,
   "what": "Arabic UI translation (ar, 352 keys) with RTL layout"
+ },
+ {
+  "repo": "miantiao-me/sink",
+  "pr": 388,
+  "what": "Arabic UI translation (ar-SA, 439 keys) and RTL layout support"
  }
 ]
