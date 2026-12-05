@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **81** pull requests: **24** merged, **55** open, **2** closed without merge.
+Total: **82** pull requests: **24** merged, **56** open, **2** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -86,6 +86,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [Publii](https://github.com/GetPublii/Publii) | Translation | Arabic (ar) default language pack (2,021 UI strings + 374 editor strings, six plural forms) | [#2765](https://github.com/GetPublii/Publii/pull/2765) | Open |
 | [gutenberg](https://github.com/WordPress/gutenberg) | RTL | Fix RTL: border control left/right on wrong side | [#88063](https://github.com/WordPress/gutenberg/pull/88063) | Open |
 | [sourcegit](https://github.com/sourcegit-org/sourcegit) | RTL | Arabic (ar_SA) UI translation, 1,095 strings (text only, no RTL layout yet) | [#2929](https://github.com/sourcegit-org/sourcegit/pull/2929) | Open |
+| [rybbit](https://github.com/rybbit-io/rybbit) | Translation | Arabic UI translation (ar locale, 2,811 keys) | [#1408](https://github.com/rybbit-io/rybbit/pull/1408) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 
