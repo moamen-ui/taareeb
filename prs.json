@@ -418,5 +418,10 @@
   "repo": "nextai-translator/nextai-translator",
   "pr": 2005,
   "what": "Arabic UI translation (ar locale, 281 keys)"
+ },
+ {
+  "repo": "oldj/SwitchHosts",
+  "pr": 1078,
+  "what": "Arabic UI translation (ar, 352 keys) with RTL layout"
  }
 ]
