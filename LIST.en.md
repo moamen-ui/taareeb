@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **83** pull requests: **24** merged, **57** open, **2** closed without merge.
+Total: **84** pull requests: **24** merged, **58** open, **2** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -88,6 +88,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [sourcegit](https://github.com/sourcegit-org/sourcegit) | RTL | Arabic (ar_SA) UI translation, 1,095 strings (text only, no RTL layout yet) | [#2929](https://github.com/sourcegit-org/sourcegit/pull/2929) | Open |
 | [rybbit](https://github.com/rybbit-io/rybbit) | Translation | Arabic UI translation (ar locale, 2,811 keys) | [#1408](https://github.com/rybbit-io/rybbit/pull/1408) | Open |
 | [heyform](https://github.com/heyform/heyform) | RTL | Arabic UI translation and RTL layout | [#449](https://github.com/heyform/heyform/pull/449) | Open |
+| [nextai-translator](https://github.com/nextai-translator/nextai-translator) | RTL | Arabic UI translation (ar locale, 281 keys; text only, no RTL layout yet) | [#2005](https://github.com/nextai-translator/nextai-translator/pull/2005) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 
