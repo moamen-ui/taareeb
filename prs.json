@@ -408,5 +408,10 @@
   "repo": "rybbit-io/rybbit",
   "pr": 1408,
   "what": "Arabic UI translation (ar locale, 2,811 keys)"
+ },
+ {
+  "repo": "heyform/heyform",
+  "pr": 449,
+  "what": "Arabic UI translation and RTL layout"
  }
 ]
