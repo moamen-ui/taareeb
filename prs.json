@@ -398,5 +398,10 @@
   "repo": "WordPress/gutenberg",
   "pr": 88063,
   "what": "Fix RTL: border control left/right on wrong side"
+ },
+ {
+  "repo": "sourcegit-org/sourcegit",
+  "pr": 2929,
+  "what": "Arabic (ar_SA) UI translation, 1,095 strings (text only, no RTL layout yet)"
  }
 ]
