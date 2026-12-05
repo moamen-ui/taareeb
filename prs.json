@@ -438,5 +438,10 @@
     "repo": "varletjs/varlet",
     "pr": 2049,
     "what": "Arabic locale (ar-EG, 60 keys, MSA) registered like ja-JP; no RTL layout (library does not set dir); date header abbreviation bug noted for a follow-up"
+  },
+  {
+    "repo": "fuma-nama/fumadocs",
+    "pr": 3994,
+    "what": "Arabic (ar) UI preset in @fumadocs/language (398 keys, parity checked, changeset); issue-first #3993; dir=rtl left to the app"
   }
 ]
