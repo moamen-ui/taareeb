@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **86** طلبُ دمجٍ (PR): **24** مدموج، و**60** مفتوح، و**2** مغلقٌ دون دمج.
+الإجمالي: **87** طلبُ دمجٍ (PR): **26** مدموج، و**59** مفتوح، و**2** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -21,6 +21,7 @@
 | [hextra](https://github.com/imfing/hextra) | ترجمة | Arabic translation | [#1074](https://github.com/imfing/hextra/pull/1074) | مدموج |
 | [v2rayN](https://github.com/2dust/v2rayN) | ترجمة | Arabic translation (623 keys) | [#10759](https://github.com/2dust/v2rayN/pull/10759) | مدموج |
 | [Mailu](https://github.com/Mailu/Mailu) | ترجمة | Arabic admin translation | [#4257](https://github.com/Mailu/Mailu/pull/4257) | مدموج |
+| [jadx](https://github.com/skylot/jadx) | ترجمة | Arabic translation (539 keys) | [#3121](https://github.com/skylot/jadx/pull/3121) | مدموج |
 | [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | ترجمة | Arabic translation (1502 strings) | [#4885](https://github.com/dgtlmoon/changedetection.io/pull/4885) | مدموج |
 | [Wox](https://github.com/Wox-launcher/Wox) | ترجمة | Arabic language pack (3,758 keys) | [#4783](https://github.com/Wox-launcher/Wox/pull/4783) | مدموج |
 | [clash-party](https://github.com/mihomo-party-org/clash-party) | ترجمة | Arabic translation (921 keys) | [#2341](https://github.com/mihomo-party-org/clash-party/pull/2341) | مدموج |
@@ -31,6 +32,7 @@
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | توثيق | Arabic README | [#640](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/640) | مدموج |
 | [deepchat](https://github.com/ThinkInAIXYZ/deepchat) | دعم RTL | Arabic UI locale ar-SA (4,745 strings, six plural forms, RTL) + Noto Sans Arabic in own commit | [#2615](https://github.com/ThinkInAIXYZ/deepchat/pull/2615) | مدموج |
 | [kepler.gl](https://github.com/keplergl/kepler.gl) | ترجمة | Arabic (ar) locale (1,120 keys, six plural forms), registered like Russian | [#4660](https://github.com/keplergl/kepler.gl/pull/4660) | مدموج |
+| [nextai-translator](https://github.com/nextai-translator/nextai-translator) | ترجمة | Arabic UI translation (ar locale, 281 keys) | [#2005](https://github.com/nextai-translator/nextai-translator/pull/2005) | مدموج |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | دعم RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | مفتوح |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | دعم RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | مفتوح |
 | [suroi](https://github.com/HasangerGames/suroi) | ترجمة | Arabic translation | [#538](https://github.com/HasangerGames/suroi/pull/538) | مفتوح |
@@ -53,7 +55,6 @@
 | [vimium-c](https://github.com/gdh1995/vimium-c) | توثيق | Arabic translation and README | [#1476](https://github.com/gdh1995/vimium-c/pull/1476) | مفتوح |
 | [dbgate](https://github.com/dbgate/dbgate) | ترجمة | Arabic translation (1601 keys) | [#1651](https://github.com/dbgate/dbgate/pull/1651) | مفتوح |
 | [scriptcat](https://github.com/scriptscat/scriptcat) | ترجمة | Arabic translation | [#1879](https://github.com/scriptscat/scriptcat/pull/1879) | مفتوح |
-| [jadx](https://github.com/skylot/jadx) | ترجمة | Arabic translation (539 keys) | [#3121](https://github.com/skylot/jadx/pull/3121) | مفتوح |
 | [decap-cms](https://github.com/decaporg/decap-cms) | ترجمة | Arabic translation (289 keys) | [#8115](https://github.com/decaporg/decap-cms/pull/8115) | مفتوح |
 | [massCode](https://github.com/massCodeIO/massCode) | ترجمة | Arabic translation (2312 keys) | [#1013](https://github.com/massCodeIO/massCode/pull/1013) | مفتوح |
 | [nocobase](https://github.com/nocobase/nocobase) | ترجمة | Arabic locale for v3 (language switcher, audit labels) | [#11854](https://github.com/nocobase/nocobase/pull/11854) | مفتوح |
@@ -88,9 +89,9 @@
 | [sourcegit](https://github.com/sourcegit-org/sourcegit) | دعم RTL | Arabic (ar_SA) UI translation, 1,095 strings (text only, no RTL layout yet) | [#2929](https://github.com/sourcegit-org/sourcegit/pull/2929) | مفتوح |
 | [rybbit](https://github.com/rybbit-io/rybbit) | ترجمة | Arabic UI translation (ar locale, 2,811 keys) | [#1408](https://github.com/rybbit-io/rybbit/pull/1408) | مفتوح |
 | [heyform](https://github.com/heyform/heyform) | دعم RTL | Arabic UI translation and RTL layout | [#449](https://github.com/heyform/heyform/pull/449) | مفتوح |
-| [nextai-translator](https://github.com/nextai-translator/nextai-translator) | ترجمة | Arabic UI translation (ar locale, 281 keys) | [#2005](https://github.com/nextai-translator/nextai-translator/pull/2005) | مفتوح |
 | [SwitchHosts](https://github.com/oldj/SwitchHosts) | دعم RTL | Arabic UI translation (ar, 352 keys) with RTL layout | [#1078](https://github.com/oldj/SwitchHosts/pull/1078) | مفتوح |
 | [sink](https://github.com/miantiao-me/sink) | دعم RTL | Arabic UI translation (ar-SA, 439 keys) and RTL layout support | [#388](https://github.com/miantiao-me/sink/pull/388) | مفتوح |
+| [pendulum](https://github.com/python-pendulum/pendulum) | ترجمة | Arabic locale (ar): month and day names, relative and duration phrases, six CLDR plural forms, tests | [#1111](https://github.com/python-pendulum/pendulum/pull/1111) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 

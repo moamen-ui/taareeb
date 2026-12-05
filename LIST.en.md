@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **86** pull requests: **24** merged, **60** open, **2** closed without merge.
+Total: **87** pull requests: **26** merged, **59** open, **2** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -21,6 +21,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [hextra](https://github.com/imfing/hextra) | Translation | Arabic translation | [#1074](https://github.com/imfing/hextra/pull/1074) | Merged |
 | [v2rayN](https://github.com/2dust/v2rayN) | Translation | Arabic translation (623 keys) | [#10759](https://github.com/2dust/v2rayN/pull/10759) | Merged |
 | [Mailu](https://github.com/Mailu/Mailu) | Translation | Arabic admin translation | [#4257](https://github.com/Mailu/Mailu/pull/4257) | Merged |
+| [jadx](https://github.com/skylot/jadx) | Translation | Arabic translation (539 keys) | [#3121](https://github.com/skylot/jadx/pull/3121) | Merged |
 | [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | Translation | Arabic translation (1502 strings) | [#4885](https://github.com/dgtlmoon/changedetection.io/pull/4885) | Merged |
 | [Wox](https://github.com/Wox-launcher/Wox) | Translation | Arabic language pack (3,758 keys) | [#4783](https://github.com/Wox-launcher/Wox/pull/4783) | Merged |
 | [clash-party](https://github.com/mihomo-party-org/clash-party) | Translation | Arabic translation (921 keys) | [#2341](https://github.com/mihomo-party-org/clash-party/pull/2341) | Merged |
@@ -31,6 +32,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Docs | Arabic README | [#640](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/640) | Merged |
 | [deepchat](https://github.com/ThinkInAIXYZ/deepchat) | RTL | Arabic UI locale ar-SA (4,745 strings, six plural forms, RTL) + Noto Sans Arabic in own commit | [#2615](https://github.com/ThinkInAIXYZ/deepchat/pull/2615) | Merged |
 | [kepler.gl](https://github.com/keplergl/kepler.gl) | Translation | Arabic (ar) locale (1,120 keys, six plural forms), registered like Russian | [#4660](https://github.com/keplergl/kepler.gl/pull/4660) | Merged |
+| [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Translation | Arabic UI translation (ar locale, 281 keys) | [#2005](https://github.com/nextai-translator/nextai-translator/pull/2005) | Merged |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | Open |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | Open |
 | [suroi](https://github.com/HasangerGames/suroi) | Translation | Arabic translation | [#538](https://github.com/HasangerGames/suroi/pull/538) | Open |
@@ -53,7 +55,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [vimium-c](https://github.com/gdh1995/vimium-c) | Docs | Arabic translation and README | [#1476](https://github.com/gdh1995/vimium-c/pull/1476) | Open |
 | [dbgate](https://github.com/dbgate/dbgate) | Translation | Arabic translation (1601 keys) | [#1651](https://github.com/dbgate/dbgate/pull/1651) | Open |
 | [scriptcat](https://github.com/scriptscat/scriptcat) | Translation | Arabic translation | [#1879](https://github.com/scriptscat/scriptcat/pull/1879) | Open |
-| [jadx](https://github.com/skylot/jadx) | Translation | Arabic translation (539 keys) | [#3121](https://github.com/skylot/jadx/pull/3121) | Open |
 | [decap-cms](https://github.com/decaporg/decap-cms) | Translation | Arabic translation (289 keys) | [#8115](https://github.com/decaporg/decap-cms/pull/8115) | Open |
 | [massCode](https://github.com/massCodeIO/massCode) | Translation | Arabic translation (2312 keys) | [#1013](https://github.com/massCodeIO/massCode/pull/1013) | Open |
 | [nocobase](https://github.com/nocobase/nocobase) | Translation | Arabic locale for v3 (language switcher, audit labels) | [#11854](https://github.com/nocobase/nocobase/pull/11854) | Open |
@@ -88,9 +89,9 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [sourcegit](https://github.com/sourcegit-org/sourcegit) | RTL | Arabic (ar_SA) UI translation, 1,095 strings (text only, no RTL layout yet) | [#2929](https://github.com/sourcegit-org/sourcegit/pull/2929) | Open |
 | [rybbit](https://github.com/rybbit-io/rybbit) | Translation | Arabic UI translation (ar locale, 2,811 keys) | [#1408](https://github.com/rybbit-io/rybbit/pull/1408) | Open |
 | [heyform](https://github.com/heyform/heyform) | RTL | Arabic UI translation and RTL layout | [#449](https://github.com/heyform/heyform/pull/449) | Open |
-| [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Translation | Arabic UI translation (ar locale, 281 keys) | [#2005](https://github.com/nextai-translator/nextai-translator/pull/2005) | Open |
 | [SwitchHosts](https://github.com/oldj/SwitchHosts) | RTL | Arabic UI translation (ar, 352 keys) with RTL layout | [#1078](https://github.com/oldj/SwitchHosts/pull/1078) | Open |
 | [sink](https://github.com/miantiao-me/sink) | RTL | Arabic UI translation (ar-SA, 439 keys) and RTL layout support | [#388](https://github.com/miantiao-me/sink/pull/388) | Open |
+| [pendulum](https://github.com/python-pendulum/pendulum) | Translation | Arabic locale (ar): month and day names, relative and duration phrases, six CLDR plural forms, tests | [#1111](https://github.com/python-pendulum/pendulum/pull/1111) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 

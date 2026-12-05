@@ -1,432 +1,437 @@
 [
- {
-  "repo": "docmd-io/docmd",
-  "pr": 316,
-  "what": "Arabic UI translation"
- },
- {
-  "repo": "docmd-io/docmd",
-  "pr": 317,
-  "what": "Arabic README"
- },
- {
-  "repo": "MohammadYounes/rtlcss",
-  "pr": 376,
-  "what": "Fix RTL flipping inside at-rules"
- },
- {
-  "repo": "generaltranslation/paraglide-js",
-  "pr": 934,
-  "what": "Fix text direction for script subtags (RTL)"
- },
- {
-  "repo": "HasangerGames/suroi",
-  "pr": 538,
-  "what": "Arabic translation"
- },
- {
-  "repo": "ToolJet/ToolJet",
-  "pr": 19391,
-  "what": "Arabic translation"
- },
- {
-  "repo": "NatLibFi/Skosmos",
-  "pr": 2148,
-  "what": "Right-to-left text direction support"
- },
- {
-  "repo": "ghostfolio/ghostfolio",
-  "pr": 8517,
-  "what": "Arabic translation"
- },
- {
-  "repo": "srbhr/Resume-Matcher",
-  "pr": 1106,
-  "what": "Arabic translation"
- },
- {
-  "repo": "makeplane/plane",
-  "pr": 10473,
-  "what": "Arabic translation"
- },
- {
-  "repo": "bytebase/bytebase",
-  "pr": 22329,
-  "what": "Arabic translation"
- },
- {
-  "repo": "dyad-sh/dyad",
-  "pr": 5117,
-  "what": "Arabic translation"
- },
- {
-  "repo": "docmd-io/docmd",
-  "pr": 318,
-  "what": "CSS logical properties and Arabic font for RTL"
- },
- {
-  "repo": "docmd-io/docmd",
-  "pr": 319,
-  "what": "Fix RTL dir attribute escaping (RTL did not work on pages)"
- },
- {
-  "repo": "getmaxun/maxun",
-  "pr": 1327,
-  "what": "Arabic translation"
- },
- {
-  "repo": "MetaCubeX/metacubexd",
-  "pr": 2297,
-  "what": "Arabic translation"
- },
- {
-  "repo": "amir20/dozzle",
-  "pr": 5782,
-  "what": "Arabic translation with CLDR plural rule"
- },
- {
-  "repo": "alefragnani/vscode-project-manager",
-  "pr": 1011,
-  "what": "Arabic localization"
- },
- {
-  "repo": "mdx-editor/editor",
-  "pr": 1005,
-  "what": "Arabic translation"
- },
- {
-  "repo": "rajnandan1/kener",
-  "pr": 960,
-  "what": "Arabic translation and count-format fixes"
- },
- {
-  "repo": "frappe/datatable",
-  "pr": 275,
-  "what": "Arabic translation"
- },
- {
-  "repo": "farridav/django-jazzmin",
-  "pr": 705,
-  "what": "Arabic translation"
- },
- {
-  "repo": "Vanessa219/vditor",
-  "pr": 1954,
-  "what": "Arabic translation"
- },
- {
-  "repo": "Molunerfinn/PicGo",
-  "pr": 1470,
-  "what": "Arabic translation"
- },
- {
-  "repo": "Hufe921/canvas-editor",
-  "pr": 1533,
-  "what": "Arabic translation"
- },
- {
-  "repo": "xifangczy/cat-catch",
-  "pr": 1121,
-  "what": "Arabic translation"
- },
- {
-  "repo": "gildas-lormeau/SingleFile",
-  "pr": 2094,
-  "what": "Arabic translation"
- },
- {
-  "repo": "Molunerfinn/PicGo",
-  "pr": 1471,
-  "what": "RTL layout support (logical utilities, dir and lang, Arabic font)"
- },
- {
-  "repo": "ChurchCRM/CRM",
-  "pr": 12437,
-  "what": "RTL setup wizard (dir and isRTL stylesheet, lang follows the page locale)"
- },
- {
-  "repo": "mdx-editor/editor",
-  "pr": 1006,
-  "what": "RTL fixes: toolbar and popups direction, table cells, code block"
- },
- {
-  "repo": "webclipper/web-clipper",
-  "pr": 1371,
-  "what": "Arabic translation"
- },
- {
-  "repo": "gdh1995/vimium-c",
-  "pr": 1476,
-  "what": "Arabic translation and README"
- },
- {
-  "repo": "dbgate/dbgate",
-  "pr": 1651,
-  "what": "Arabic translation (1601 keys)"
- },
- {
-  "repo": "moonshine-software/moonshine",
-  "pr": 2114,
-  "what": "Arabic language files"
- },
- {
-  "repo": "scriptscat/scriptcat",
-  "pr": 1879,
-  "what": "Arabic translation"
- },
- {
-  "repo": "imfing/hextra",
-  "pr": 1074,
-  "what": "Arabic translation"
- },
- {
-  "repo": "2dust/v2rayN",
-  "pr": 10759,
-  "what": "Arabic translation (623 keys)"
- },
- {
-  "repo": "Mailu/Mailu",
-  "pr": 4257,
-  "what": "Arabic admin translation"
- },
- {
-  "repo": "skylot/jadx",
-  "pr": 3121,
-  "what": "Arabic translation (539 keys)"
- },
- {
-  "repo": "dgtlmoon/changedetection.io",
-  "pr": 4885,
-  "what": "Arabic translation (1502 strings)"
- },
- {
-  "repo": "decaporg/decap-cms",
-  "pr": 8115,
-  "what": "Arabic translation (289 keys)"
- },
- {
-  "repo": "massCodeIO/massCode",
-  "pr": 1013,
-  "what": "Arabic translation (2312 keys)"
- },
- {
-  "repo": "nocobase/nocobase",
-  "pr": 11854,
-  "what": "Arabic locale for v3 (language switcher, audit labels)"
- },
- {
-  "repo": "labring/FastGPT",
-  "pr": 8710,
-  "what": "Arabic translation (6,721 keys)"
- },
- {
-  "repo": "evershopcommerce/evershop",
-  "pr": 1266,
-  "what": "Arabic translation (e-commerce)"
- },
- {
-  "repo": "Wox-launcher/Wox",
-  "pr": 4783,
-  "what": "Arabic language pack (3,758 keys)"
- },
- {
-  "repo": "mihomo-party-org/clash-party",
-  "pr": 2341,
-  "what": "Arabic translation (921 keys)"
- },
- {
-  "repo": "vbenjs/vue-vben-admin",
-  "pr": 8547,
-  "what": "Arabic language pack and font stack"
- },
- {
-  "repo": "PicGo/PicGo-Core",
-  "pr": 211,
-  "what": "Arabic translation for the CLI and upload messages"
- },
- {
-  "repo": "padloc/padloc",
-  "pr": 835,
-  "what": "Arabic translation (password manager)"
- },
- {
-  "repo": "dgtlmoon/changedetection.io",
-  "pr": 4895,
-  "what": "RTL follow-ups and Arabic font"
- },
- {
-  "repo": "ant-design/ant-design-pro",
-  "pr": 11998,
-  "what": "Arabic locale with RTL layout and font"
- },
- {
-  "repo": "Molunerfinn/PicGo",
-  "pr": 1472,
-  "what": "RTL: DirectionProvider and LTR URL/key fields"
- },
- {
-  "repo": "ant-design/pro-components",
-  "pr": 9821,
-  "what": "Arabic locale for ProLayout setting drawer"
- },
- {
-  "repo": "mui/mui-x",
-  "pr": 24417,
-  "what": "Arabic locale for Date and Time Pickers, plus Data Grid and Scheduler gaps"
- },
- {
-  "repo": "plainhub/plain-app",
-  "pr": 391,
-  "what": "Arabic translation for the Android app (values-ar, six plural forms)"
- },
- {
-  "repo": "mayswind/ezbookkeeping",
-  "pr": 788,
-  "what": "Arabic translation"
- },
- {
-  "repo": "tw93/MiaoYan",
-  "pr": 592,
-  "what": "Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms)"
- },
- {
-  "repo": "hackjutsu/Lepton",
-  "pr": 704,
-  "what": "Arabic interface locale (ar.js, 167 keys, registered + tests + docs)"
- },
- {
-  "repo": "glushchenko/fsnotes",
-  "pr": 2063,
-  "what": "Arabic localization for the macOS and iOS notes app (xcstrings catalogs)"
- },
- {
-  "repo": "alex-shpak/hugo-book",
-  "pr": 845,
-  "what": "Arabic interface translation for the Hugo Book docs theme (i18n/ar.yaml)"
- },
- {
-  "repo": "apostrophecms/apostrophe",
-  "pr": 5844,
-  "what": "Arabic translation of the admin UI and 18 bundled modules (about 1,750 keys, six plural forms)"
- },
- {
-  "repo": "babybuddy/babybuddy",
-  "pr": 1205,
-  "what": "Arabic translation"
- },
- {
-  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-  "pr": 640,
-  "what": "Arabic README"
- },
- {
-  "repo": "AstrBotDevs/AstrBot",
-  "pr": 11660,
-  "what": "Arabic dashboard locale with RTL"
- },
- {
-  "repo": "n4ze3m/page-assist",
-  "pr": 1038,
-  "what": "Complete Arabic locale (259 missing keys, six plural forms)"
- },
- {
-  "repo": "nanbingxyz/5ire",
-  "pr": 484,
-  "what": "Arabic UI locale (386 keys) + lang/dir, Noto Sans Arabic in own commit"
- },
- {
-  "repo": "ThinkInAIXYZ/deepchat",
-  "pr": 2615,
-  "what": "Arabic UI locale ar-SA (4,745 strings, six plural forms, RTL) + Noto Sans Arabic in own commit"
- },
- {
-  "repo": "dair-ai/Prompt-Engineering-Guide",
-  "pr": 839,
-  "what": "Arabic docs: AI Agents section (5 pages + index), served from pages/"
- },
- {
-  "repo": "Shubhamsaboo/awesome-llm-apps",
-  "pr": 1444,
-  "what": "New agent skill arabic-text-doctor: checks and fixes hidden Arabic text problems (12 rules, offline tests)"
- },
- {
-  "repo": "solidusio/solidus",
-  "pr": 6784,
-  "what": "Arabic (ar) locale for solidus_i18n (2,085 keys, six plural forms)"
- },
- {
-  "repo": "Freika/dawarich",
-  "pr": 4107,
-  "what": "Arabic translation (ar locale, six plural forms, Rails framework messages)"
- },
- {
-  "repo": "keplergl/kepler.gl",
-  "pr": 4660,
-  "what": "Arabic (ar) locale (1,120 keys, six plural forms), registered like Russian"
- },
- {
-  "repo": "kittendevv/Invio",
-  "pr": 208,
-  "what": "Arabic (ar) locale (406 UI keys + 52 invoice document labels), registered like Bulgarian"
- },
- {
-  "repo": "forem/forem",
-  "pr": 25134,
-  "what": "Arabic (ar) locale (60 files, 5,329 entries, six plural forms), registered in SUPPORTED_LOCALES"
- },
- {
-  "repo": "janhq/jan",
-  "pr": 9764,
-  "what": "Arabic (ar) UI locale (15 namespaces, six plural forms) + CLDR plural lookup in t()"
- },
- {
-  "repo": "Notsfsssf/pixez-flutter",
-  "pr": 1464,
-  "what": "Arabic (ar) locale (338 strings), registered in the language list"
- },
- {
-  "repo": "throneproj/Throne",
-  "pr": 2230,
-  "what": "Arabic (ar_SA) Qt translation (4,149 messages, six plural forms) + registration"
- },
- {
-  "repo": "GetPublii/Publii",
-  "pr": 2765,
-  "what": "Arabic (ar) default language pack (2,021 UI strings + 374 editor strings, six plural forms)"
- },
- {
-  "repo": "WordPress/gutenberg",
-  "pr": 88063,
-  "what": "Fix RTL: border control left/right on wrong side"
- },
- {
-  "repo": "sourcegit-org/sourcegit",
-  "pr": 2929,
-  "what": "Arabic (ar_SA) UI translation, 1,095 strings (text only, no RTL layout yet)"
- },
- {
-  "repo": "rybbit-io/rybbit",
-  "pr": 1408,
-  "what": "Arabic UI translation (ar locale, 2,811 keys)"
- },
- {
-  "repo": "heyform/heyform",
-  "pr": 449,
-  "what": "Arabic UI translation and RTL layout"
- },
- {
-  "repo": "nextai-translator/nextai-translator",
-  "pr": 2005,
-  "what": "Arabic UI translation (ar locale, 281 keys)"
- },
- {
-  "repo": "oldj/SwitchHosts",
-  "pr": 1078,
-  "what": "Arabic UI translation (ar, 352 keys) with RTL layout"
- },
- {
-  "repo": "miantiao-me/sink",
-  "pr": 388,
-  "what": "Arabic UI translation (ar-SA, 439 keys) and RTL layout support"
- }
+  {
+    "repo": "docmd-io/docmd",
+    "pr": 316,
+    "what": "Arabic UI translation"
+  },
+  {
+    "repo": "docmd-io/docmd",
+    "pr": 317,
+    "what": "Arabic README"
+  },
+  {
+    "repo": "MohammadYounes/rtlcss",
+    "pr": 376,
+    "what": "Fix RTL flipping inside at-rules"
+  },
+  {
+    "repo": "generaltranslation/paraglide-js",
+    "pr": 934,
+    "what": "Fix text direction for script subtags (RTL)"
+  },
+  {
+    "repo": "HasangerGames/suroi",
+    "pr": 538,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "ToolJet/ToolJet",
+    "pr": 19391,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "NatLibFi/Skosmos",
+    "pr": 2148,
+    "what": "Right-to-left text direction support"
+  },
+  {
+    "repo": "ghostfolio/ghostfolio",
+    "pr": 8517,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "srbhr/Resume-Matcher",
+    "pr": 1106,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "makeplane/plane",
+    "pr": 10473,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "bytebase/bytebase",
+    "pr": 22329,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "dyad-sh/dyad",
+    "pr": 5117,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "docmd-io/docmd",
+    "pr": 318,
+    "what": "CSS logical properties and Arabic font for RTL"
+  },
+  {
+    "repo": "docmd-io/docmd",
+    "pr": 319,
+    "what": "Fix RTL dir attribute escaping (RTL did not work on pages)"
+  },
+  {
+    "repo": "getmaxun/maxun",
+    "pr": 1327,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "MetaCubeX/metacubexd",
+    "pr": 2297,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "amir20/dozzle",
+    "pr": 5782,
+    "what": "Arabic translation with CLDR plural rule"
+  },
+  {
+    "repo": "alefragnani/vscode-project-manager",
+    "pr": 1011,
+    "what": "Arabic localization"
+  },
+  {
+    "repo": "mdx-editor/editor",
+    "pr": 1005,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "rajnandan1/kener",
+    "pr": 960,
+    "what": "Arabic translation and count-format fixes"
+  },
+  {
+    "repo": "frappe/datatable",
+    "pr": 275,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "farridav/django-jazzmin",
+    "pr": 705,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "Vanessa219/vditor",
+    "pr": 1954,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "Molunerfinn/PicGo",
+    "pr": 1470,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "Hufe921/canvas-editor",
+    "pr": 1533,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "xifangczy/cat-catch",
+    "pr": 1121,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "gildas-lormeau/SingleFile",
+    "pr": 2094,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "Molunerfinn/PicGo",
+    "pr": 1471,
+    "what": "RTL layout support (logical utilities, dir and lang, Arabic font)"
+  },
+  {
+    "repo": "ChurchCRM/CRM",
+    "pr": 12437,
+    "what": "RTL setup wizard (dir and isRTL stylesheet, lang follows the page locale)"
+  },
+  {
+    "repo": "mdx-editor/editor",
+    "pr": 1006,
+    "what": "RTL fixes: toolbar and popups direction, table cells, code block"
+  },
+  {
+    "repo": "webclipper/web-clipper",
+    "pr": 1371,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "gdh1995/vimium-c",
+    "pr": 1476,
+    "what": "Arabic translation and README"
+  },
+  {
+    "repo": "dbgate/dbgate",
+    "pr": 1651,
+    "what": "Arabic translation (1601 keys)"
+  },
+  {
+    "repo": "moonshine-software/moonshine",
+    "pr": 2114,
+    "what": "Arabic language files"
+  },
+  {
+    "repo": "scriptscat/scriptcat",
+    "pr": 1879,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "imfing/hextra",
+    "pr": 1074,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "2dust/v2rayN",
+    "pr": 10759,
+    "what": "Arabic translation (623 keys)"
+  },
+  {
+    "repo": "Mailu/Mailu",
+    "pr": 4257,
+    "what": "Arabic admin translation"
+  },
+  {
+    "repo": "skylot/jadx",
+    "pr": 3121,
+    "what": "Arabic translation (539 keys)"
+  },
+  {
+    "repo": "dgtlmoon/changedetection.io",
+    "pr": 4885,
+    "what": "Arabic translation (1502 strings)"
+  },
+  {
+    "repo": "decaporg/decap-cms",
+    "pr": 8115,
+    "what": "Arabic translation (289 keys)"
+  },
+  {
+    "repo": "massCodeIO/massCode",
+    "pr": 1013,
+    "what": "Arabic translation (2312 keys)"
+  },
+  {
+    "repo": "nocobase/nocobase",
+    "pr": 11854,
+    "what": "Arabic locale for v3 (language switcher, audit labels)"
+  },
+  {
+    "repo": "labring/FastGPT",
+    "pr": 8710,
+    "what": "Arabic translation (6,721 keys)"
+  },
+  {
+    "repo": "evershopcommerce/evershop",
+    "pr": 1266,
+    "what": "Arabic translation (e-commerce)"
+  },
+  {
+    "repo": "Wox-launcher/Wox",
+    "pr": 4783,
+    "what": "Arabic language pack (3,758 keys)"
+  },
+  {
+    "repo": "mihomo-party-org/clash-party",
+    "pr": 2341,
+    "what": "Arabic translation (921 keys)"
+  },
+  {
+    "repo": "vbenjs/vue-vben-admin",
+    "pr": 8547,
+    "what": "Arabic language pack and font stack"
+  },
+  {
+    "repo": "PicGo/PicGo-Core",
+    "pr": 211,
+    "what": "Arabic translation for the CLI and upload messages"
+  },
+  {
+    "repo": "padloc/padloc",
+    "pr": 835,
+    "what": "Arabic translation (password manager)"
+  },
+  {
+    "repo": "dgtlmoon/changedetection.io",
+    "pr": 4895,
+    "what": "RTL follow-ups and Arabic font"
+  },
+  {
+    "repo": "ant-design/ant-design-pro",
+    "pr": 11998,
+    "what": "Arabic locale with RTL layout and font"
+  },
+  {
+    "repo": "Molunerfinn/PicGo",
+    "pr": 1472,
+    "what": "RTL: DirectionProvider and LTR URL/key fields"
+  },
+  {
+    "repo": "ant-design/pro-components",
+    "pr": 9821,
+    "what": "Arabic locale for ProLayout setting drawer"
+  },
+  {
+    "repo": "mui/mui-x",
+    "pr": 24417,
+    "what": "Arabic locale for Date and Time Pickers, plus Data Grid and Scheduler gaps"
+  },
+  {
+    "repo": "plainhub/plain-app",
+    "pr": 391,
+    "what": "Arabic translation for the Android app (values-ar, six plural forms)"
+  },
+  {
+    "repo": "mayswind/ezbookkeeping",
+    "pr": 788,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "tw93/MiaoYan",
+    "pr": 592,
+    "what": "Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms)"
+  },
+  {
+    "repo": "hackjutsu/Lepton",
+    "pr": 704,
+    "what": "Arabic interface locale (ar.js, 167 keys, registered + tests + docs)"
+  },
+  {
+    "repo": "glushchenko/fsnotes",
+    "pr": 2063,
+    "what": "Arabic localization for the macOS and iOS notes app (xcstrings catalogs)"
+  },
+  {
+    "repo": "alex-shpak/hugo-book",
+    "pr": 845,
+    "what": "Arabic interface translation for the Hugo Book docs theme (i18n/ar.yaml)"
+  },
+  {
+    "repo": "apostrophecms/apostrophe",
+    "pr": 5844,
+    "what": "Arabic translation of the admin UI and 18 bundled modules (about 1,750 keys, six plural forms)"
+  },
+  {
+    "repo": "babybuddy/babybuddy",
+    "pr": 1205,
+    "what": "Arabic translation"
+  },
+  {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "pr": 640,
+    "what": "Arabic README"
+  },
+  {
+    "repo": "AstrBotDevs/AstrBot",
+    "pr": 11660,
+    "what": "Arabic dashboard locale with RTL"
+  },
+  {
+    "repo": "n4ze3m/page-assist",
+    "pr": 1038,
+    "what": "Complete Arabic locale (259 missing keys, six plural forms)"
+  },
+  {
+    "repo": "nanbingxyz/5ire",
+    "pr": 484,
+    "what": "Arabic UI locale (386 keys) + lang/dir, Noto Sans Arabic in own commit"
+  },
+  {
+    "repo": "ThinkInAIXYZ/deepchat",
+    "pr": 2615,
+    "what": "Arabic UI locale ar-SA (4,745 strings, six plural forms, RTL) + Noto Sans Arabic in own commit"
+  },
+  {
+    "repo": "dair-ai/Prompt-Engineering-Guide",
+    "pr": 839,
+    "what": "Arabic docs: AI Agents section (5 pages + index), served from pages/"
+  },
+  {
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "pr": 1444,
+    "what": "New agent skill arabic-text-doctor: checks and fixes hidden Arabic text problems (12 rules, offline tests)"
+  },
+  {
+    "repo": "solidusio/solidus",
+    "pr": 6784,
+    "what": "Arabic (ar) locale for solidus_i18n (2,085 keys, six plural forms)"
+  },
+  {
+    "repo": "Freika/dawarich",
+    "pr": 4107,
+    "what": "Arabic translation (ar locale, six plural forms, Rails framework messages)"
+  },
+  {
+    "repo": "keplergl/kepler.gl",
+    "pr": 4660,
+    "what": "Arabic (ar) locale (1,120 keys, six plural forms), registered like Russian"
+  },
+  {
+    "repo": "kittendevv/Invio",
+    "pr": 208,
+    "what": "Arabic (ar) locale (406 UI keys + 52 invoice document labels), registered like Bulgarian"
+  },
+  {
+    "repo": "forem/forem",
+    "pr": 25134,
+    "what": "Arabic (ar) locale (60 files, 5,329 entries, six plural forms), registered in SUPPORTED_LOCALES"
+  },
+  {
+    "repo": "janhq/jan",
+    "pr": 9764,
+    "what": "Arabic (ar) UI locale (15 namespaces, six plural forms) + CLDR plural lookup in t()"
+  },
+  {
+    "repo": "Notsfsssf/pixez-flutter",
+    "pr": 1464,
+    "what": "Arabic (ar) locale (338 strings), registered in the language list"
+  },
+  {
+    "repo": "throneproj/Throne",
+    "pr": 2230,
+    "what": "Arabic (ar_SA) Qt translation (4,149 messages, six plural forms) + registration"
+  },
+  {
+    "repo": "GetPublii/Publii",
+    "pr": 2765,
+    "what": "Arabic (ar) default language pack (2,021 UI strings + 374 editor strings, six plural forms)"
+  },
+  {
+    "repo": "WordPress/gutenberg",
+    "pr": 88063,
+    "what": "Fix RTL: border control left/right on wrong side"
+  },
+  {
+    "repo": "sourcegit-org/sourcegit",
+    "pr": 2929,
+    "what": "Arabic (ar_SA) UI translation, 1,095 strings (text only, no RTL layout yet)"
+  },
+  {
+    "repo": "rybbit-io/rybbit",
+    "pr": 1408,
+    "what": "Arabic UI translation (ar locale, 2,811 keys)"
+  },
+  {
+    "repo": "heyform/heyform",
+    "pr": 449,
+    "what": "Arabic UI translation and RTL layout"
+  },
+  {
+    "repo": "nextai-translator/nextai-translator",
+    "pr": 2005,
+    "what": "Arabic UI translation (ar locale, 281 keys)"
+  },
+  {
+    "repo": "oldj/SwitchHosts",
+    "pr": 1078,
+    "what": "Arabic UI translation (ar, 352 keys) with RTL layout"
+  },
+  {
+    "repo": "miantiao-me/sink",
+    "pr": 388,
+    "what": "Arabic UI translation (ar-SA, 439 keys) and RTL layout support"
+  },
+  {
+    "repo": "python-pendulum/pendulum",
+    "pr": 1111,
+    "what": "Arabic locale (ar): month and day names, relative and duration phrases, six CLDR plural forms, tests"
+  }
 ]
