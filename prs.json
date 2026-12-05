@@ -417,6 +417,6 @@
  {
   "repo": "nextai-translator/nextai-translator",
   "pr": 2005,
-  "what": "Arabic UI translation (ar locale, 281 keys; text only, no RTL layout yet)"
+  "what": "Arabic UI translation (ar locale, 281 keys)"
  }
 ]
