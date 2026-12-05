@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **89** pull requests: **26** merged, **61** open, **2** closed without merge.
+Total: **90** pull requests: **26** merged, **62** open, **2** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -94,6 +94,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [pendulum](https://github.com/python-pendulum/pendulum) | Translation | Arabic locale (ar): month and day names, relative and duration phrases, six CLDR plural forms, tests | [#1111](https://github.com/python-pendulum/pendulum/pull/1111) | Open |
 | [varlet](https://github.com/varletjs/varlet) | RTL | Arabic locale (ar-EG, 60 keys, MSA) registered like ja-JP; no RTL layout (library does not set dir); date header abbreviation bug noted for a follow-up | [#2049](https://github.com/varletjs/varlet/pull/2049) | Open |
 | [fumadocs](https://github.com/fuma-nama/fumadocs) | RTL | Arabic (ar) UI preset in @fumadocs/language (398 keys, parity checked, changeset); issue-first #3993; dir=rtl left to the app | [#3994](https://github.com/fuma-nama/fumadocs/pull/3994) | Open |
+| [opensource.guide](https://github.com/github/opensource.guide) | Translation | Arabic translation of the accessibility best practices guide (ar, last missing guide) | [#3770](https://github.com/github/opensource.guide/pull/3770) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 
