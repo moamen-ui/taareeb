@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **98** طلبُ دمجٍ (PR): **28** مدموج، و**67** مفتوح، و**3** مغلقٌ دون دمج.
+الإجمالي: **99** طلبُ دمجٍ (PR): **28** مدموج، و**68** مفتوح، و**3** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -102,6 +102,7 @@
 | [deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open) | دعم RTL | Arabic UI translation with RTL layout | [#647](https://github.com/AsyncFuncAI/deepwiki-open/pull/647) | مفتوح |
 | [shadcn-vue](https://github.com/unovue/shadcn-vue) | دعم RTL | RTL fix: logical sides for sidebar and mobile sheet | [#2041](https://github.com/unovue/shadcn-vue/pull/2041) | مفتوح |
 | [ar.react.dev](https://github.com/reactjs/ar.react.dev) | ترجمة | Arabic translation: Sharing State Between Components (learn page) | [#693](https://github.com/reactjs/ar.react.dev/pull/693) | مفتوح |
+| [nextai-translator](https://github.com/nextai-translator/nextai-translator) | دعم RTL | Arabic RTL layout for the UI (follow-up to #2005) | [#2006](https://github.com/nextai-translator/nextai-translator/pull/2006) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |

@@ -488,5 +488,10 @@
     "repo": "reactjs/ar.react.dev",
     "pr": 693,
     "what": "Arabic translation: Sharing State Between Components (learn page)"
+  },
+  {
+    "repo": "nextai-translator/nextai-translator",
+    "pr": 2006,
+    "what": "Arabic RTL layout for the UI (follow-up to #2005)"
   }
 ]
