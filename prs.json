@@ -493,5 +493,47 @@
     "repo": "nextai-translator/nextai-translator",
     "pr": 2006,
     "what": "Arabic RTL layout for the UI (follow-up to #2005): translated status labels, source input follows its text direction"
+  },
+  {
+    "repo": "nextai-translator/nextai-translator",
+    "pr": 2007,
+    "what": "Keep the options page Save bar from covering the settings",
+    "kind": "general"
+  },
+  {
+    "repo": "WeWorker/WeWorker",
+    "pr": 475,
+    "what": "Reset exploration endpoint when switching providers",
+    "kind": "general"
+  },
+  {
+    "repo": "React95/React95",
+    "pr": 638,
+    "what": "Stop emitting rainbow-sprinkles internal type paths",
+    "kind": "general"
+  },
+  {
+    "repo": "Redocly/redoc",
+    "pr": 2917,
+    "what": "Expose expanded state on nested field toggles (a11y)",
+    "kind": "general"
+  },
+  {
+    "repo": "lingdojo/kana-dojo",
+    "pr": 34971,
+    "what": "Fix relative links in .github docs",
+    "kind": "general"
+  },
+  {
+    "repo": "suitenumerique/docs",
+    "pr": 3110,
+    "what": "Explain that Ctrl/Cmd+S saves automatically",
+    "kind": "general"
+  },
+  {
+    "repo": "nuxt-modules/i18n",
+    "pr": 4245,
+    "what": "Docs: recommend reactive getters for useSeoMeta",
+    "kind": "general"
   }
 ]

@@ -25,15 +25,15 @@ def kind(what):
         return "rtl"
     return "translation"
 
-KIND_AR = {"translation": "ترجمة", "rtl": "دعم RTL", "docs": "توثيق"}
-KIND_EN = {"translation": "Translation", "rtl": "RTL", "docs": "Docs"}
+KIND_AR = {"translation": "ترجمة", "rtl": "دعم RTL", "docs": "توثيق", "general": "عام"}
+KIND_EN = {"translation": "Translation", "rtl": "RTL", "docs": "Docs", "general": "General"}
 ST_AR = {"MERGED": "مدموج", "OPEN": "مفتوح", "CLOSED": "مغلق", "UNKNOWN": "؟"}
 ST_EN = {"MERGED": "Merged", "OPEN": "Open", "CLOSED": "Closed", "UNKNOWN": "?"}
 ORDER = {"MERGED": 0, "OPEN": 1, "CLOSED": 2, "UNKNOWN": 3}
 
 items = []
 for p in prs:
-    items.append({**p, "state": state(p["repo"], p["pr"]), "kind": kind(p["what"])})
+    items.append({**p, "state": state(p["repo"], p["pr"]), "kind": p.get("kind") or kind(p["what"])})
 items.sort(key=lambda x: ORDER[x["state"]])
 total = len(items)
 merged = sum(i["state"] == "MERGED" for i in items)
