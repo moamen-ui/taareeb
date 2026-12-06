@@ -483,5 +483,10 @@
     "repo": "unovue/shadcn-vue",
     "pr": 2041,
     "what": "RTL fix: logical sides for sidebar and mobile sheet"
+  },
+  {
+    "repo": "reactjs/ar.react.dev",
+    "pr": 693,
+    "what": "Arabic translation: Sharing State Between Components (learn page)"
   }
 ]
