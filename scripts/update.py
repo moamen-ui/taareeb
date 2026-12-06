@@ -80,7 +80,10 @@ merged_en = table(False, "MERGED")
 
 README_AR = """# تعريب
 
-<p align="center"><img src="assets/taareeb-logo.svg" alt="شعار تعريب" width="220"></p>
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/taareeb-lockup-white.svg">
+  <img src="assets/taareeb-lockup.svg" alt="شعار تعريب" width="380">
+</picture></p>
 
 [English](README.en.md)
 
@@ -118,7 +121,10 @@ README_AR = """# تعريب
 
 README_EN = """# Taareeb (تعريب)
 
-<p align="center"><img src="assets/taareeb-logo.svg" alt="Taareeb logo" width="220"></p>
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/taareeb-lockup-white.svg">
+  <img src="assets/taareeb-lockup.svg" alt="Taareeb logo" width="380">
+</picture></p>
 
 [العربية](README.md)
 

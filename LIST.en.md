@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **111** pull requests: **34** merged, **73** open, **4** closed without merge.
+Total: **111** pull requests: **36** merged, **71** open, **4** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -27,6 +27,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [Wox](https://github.com/Wox-launcher/Wox) | Translation | Arabic language pack (3,758 keys) | [#4783](https://github.com/Wox-launcher/Wox/pull/4783) | Merged |
 | [clash-party](https://github.com/mihomo-party-org/clash-party) | Translation | Arabic translation (921 keys) | [#2341](https://github.com/mihomo-party-org/clash-party/pull/2341) | Merged |
 | [PicGo-Core](https://github.com/PicGo/PicGo-Core) | Translation | Arabic translation for the CLI and upload messages | [#211](https://github.com/PicGo/PicGo-Core/pull/211) | Merged |
+| [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | RTL | RTL follow-ups and Arabic font | [#4895](https://github.com/dgtlmoon/changedetection.io/pull/4895) | Merged |
 | [PicGo](https://github.com/Molunerfinn/PicGo) | RTL | RTL: DirectionProvider and LTR URL/key fields | [#1472](https://github.com/Molunerfinn/PicGo/pull/1472) | Merged |
 | [pro-components](https://github.com/ant-design/pro-components) | Translation | Arabic locale for ProLayout setting drawer | [#9821](https://github.com/ant-design/pro-components/pull/9821) | Merged |
 | [plain-app](https://github.com/plainhub/plain-app) | Translation | Arabic translation for the Android app (values-ar, six plural forms) | [#391](https://github.com/plainhub/plain-app/pull/391) | Merged |
@@ -41,6 +42,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | RTL | Arabic RTL layout for the UI (follow-up to #2005): translated status labels, source input follows its text direction | [#2006](https://github.com/nextai-translator/nextai-translator/pull/2006) | Merged |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | General | Keep the options page Save bar from covering the settings | [#2007](https://github.com/nextai-translator/nextai-translator/pull/2007) | Merged |
 | [React95](https://github.com/React95/React95) | General | Stop emitting rainbow-sprinkles internal type paths | [#638](https://github.com/React95/React95/pull/638) | Merged |
+| [cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | General | Escape literal @ in 12 messages (en, zh, de, es, ja, pt-BR) so Vue I18n renders them; test renders all messages | [#1279](https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1279) | Merged |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | Open |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | Open |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | Translation | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | Open |
@@ -69,7 +71,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [evershop](https://github.com/evershopcommerce/evershop) | Translation | Arabic translation (e-commerce) | [#1266](https://github.com/evershopcommerce/evershop/pull/1266) | Open |
 | [vue-vben-admin](https://github.com/vbenjs/vue-vben-admin) | Translation | Arabic language pack and font stack | [#8547](https://github.com/vbenjs/vue-vben-admin/pull/8547) | Open |
 | [padloc](https://github.com/padloc/padloc) | Translation | Arabic translation (password manager) | [#835](https://github.com/padloc/padloc/pull/835) | Open |
-| [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | RTL | RTL follow-ups and Arabic font | [#4895](https://github.com/dgtlmoon/changedetection.io/pull/4895) | Open |
 | [ant-design-pro](https://github.com/ant-design/ant-design-pro) | RTL | Arabic locale with RTL layout and font | [#11998](https://github.com/ant-design/ant-design-pro/pull/11998) | Open |
 | [mui-x](https://github.com/mui/mui-x) | Translation | Arabic locale for Date and Time Pickers, plus Data Grid and Scheduler gaps | [#24417](https://github.com/mui/mui-x/pull/24417) | Open |
 | [ezbookkeeping](https://github.com/mayswind/ezbookkeeping) | Translation | Arabic translation | [#788](https://github.com/mayswind/ezbookkeeping/pull/788) | Open |
@@ -113,7 +114,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [cairo](https://github.com/cairophp/cairo) | Docs | Arabic README (README.ar.md) with RTL render check | [#158](https://github.com/cairophp/cairo/pull/158) | Open |
 | [docs](https://github.com/cairophp/docs) | General | Site: a folder of pages per language, English as the fallback (general, locale support) | [#106](https://github.com/cairophp/docs/pull/106) | Open |
 | [docs](https://github.com/cairophp/docs) | Translation | Arabic: the whole docs site, all 62 pages in Arabic (MSA, RTL, Noto Sans Arabic, inline code LTR); draft, depends on #106 | [#107](https://github.com/cairophp/docs/pull/107) | Open |
-| [cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | General | Escape literal @ in 12 messages (en, zh, de, es, ja, pt-BR) so Vue I18n renders them; test renders all messages | [#1279](https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1279) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |
