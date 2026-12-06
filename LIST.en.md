@@ -2,13 +2,14 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **97** pull requests: **26** merged, **68** open, **3** closed without merge.
+Total: **98** pull requests: **28** merged, **67** open, **3** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
 |---|---|---|---|---|
 | [docmd](https://github.com/docmd-io/docmd) | Translation | Arabic UI translation | [#316](https://github.com/docmd-io/docmd/pull/316) | Merged |
 | [docmd](https://github.com/docmd-io/docmd) | Docs | Arabic README | [#317](https://github.com/docmd-io/docmd/pull/317) | Merged |
+| [suroi](https://github.com/HasangerGames/suroi) | Translation | Arabic translation | [#538](https://github.com/HasangerGames/suroi/pull/538) | Merged |
 | [docmd](https://github.com/docmd-io/docmd) | RTL | CSS logical properties and Arabic font for RTL | [#318](https://github.com/docmd-io/docmd/pull/318) | Merged |
 | [docmd](https://github.com/docmd-io/docmd) | RTL | Fix RTL dir attribute escaping (RTL did not work on pages) | [#319](https://github.com/docmd-io/docmd/pull/319) | Merged |
 | [dozzle](https://github.com/amir20/dozzle) | Translation | Arabic translation with CLDR plural rule | [#5782](https://github.com/amir20/dozzle/pull/5782) | Merged |
@@ -33,9 +34,9 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [deepchat](https://github.com/ThinkInAIXYZ/deepchat) | RTL | Arabic UI locale ar-SA (4,745 strings, six plural forms, RTL) + Noto Sans Arabic in own commit | [#2615](https://github.com/ThinkInAIXYZ/deepchat/pull/2615) | Merged |
 | [kepler.gl](https://github.com/keplergl/kepler.gl) | Translation | Arabic (ar) locale (1,120 keys, six plural forms), registered like Russian | [#4660](https://github.com/keplergl/kepler.gl/pull/4660) | Merged |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Translation | Arabic UI translation (ar locale, 281 keys) | [#2005](https://github.com/nextai-translator/nextai-translator/pull/2005) | Merged |
+| [fumadocs](https://github.com/fuma-nama/fumadocs) | RTL | Arabic (ar) UI preset in @fumadocs/language (398 keys, parity checked, changeset); issue-first #3993; dir=rtl left to the app | [#3994](https://github.com/fuma-nama/fumadocs/pull/3994) | Merged |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | Open |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | Open |
-| [suroi](https://github.com/HasangerGames/suroi) | Translation | Arabic translation | [#538](https://github.com/HasangerGames/suroi/pull/538) | Open |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | Translation | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | Open |
 | [Skosmos](https://github.com/NatLibFi/Skosmos) | RTL | Right-to-left text direction support | [#2148](https://github.com/NatLibFi/Skosmos/pull/2148) | Open |
 | [ghostfolio](https://github.com/ghostfolio/ghostfolio) | Translation | Arabic translation | [#8517](https://github.com/ghostfolio/ghostfolio/pull/8517) | Open |
@@ -92,7 +93,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [sink](https://github.com/miantiao-me/sink) | RTL | Arabic UI translation (ar-SA, 439 keys) and RTL layout support | [#388](https://github.com/miantiao-me/sink/pull/388) | Open |
 | [pendulum](https://github.com/python-pendulum/pendulum) | Translation | Arabic locale (ar): month and day names, relative and duration phrases, six CLDR plural forms, tests | [#1111](https://github.com/python-pendulum/pendulum/pull/1111) | Open |
 | [varlet](https://github.com/varletjs/varlet) | RTL | Arabic locale (ar-EG, 60 keys, MSA) registered like ja-JP; no RTL layout (library does not set dir); date header abbreviation bug noted for a follow-up | [#2049](https://github.com/varletjs/varlet/pull/2049) | Open |
-| [fumadocs](https://github.com/fuma-nama/fumadocs) | RTL | Arabic (ar) UI preset in @fumadocs/language (398 keys, parity checked, changeset); issue-first #3993; dir=rtl left to the app | [#3994](https://github.com/fuma-nama/fumadocs/pull/3994) | Open |
 | [opensource.guide](https://github.com/github/opensource.guide) | Translation | Arabic translation of the accessibility best practices guide (ar, last missing guide) | [#3770](https://github.com/github/opensource.guide/pull/3770) | Open |
 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | Docs | Arabic CONTRIBUTING-ar.md and CODE_OF_CONDUCT-ar.md (exact filenames; docs/README.md links) | [#13753](https://github.com/EbookFoundation/free-programming-books/pull/13753) | Open |
 | [frappe-ui](https://github.com/frappe/frappe-ui) | RTL | Reset letter-spacing for Arabic text (:lang(ar), :dir(rtl)) so letters join; fixes frappe/hrms#5423 root cause; 3 tests + changeset | [#1398](https://github.com/frappe/frappe-ui/pull/1398) | Open |
@@ -101,6 +101,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | RTL | Arabic (ar) interface locale (878 keys) with RTL layout, Arabic font and logical CSS; mail translation target added | [#1276](https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1276) | Open |
 | [deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open) | RTL | Arabic UI translation with RTL layout | [#647](https://github.com/AsyncFuncAI/deepwiki-open/pull/647) | Open |
 | [shadcn-vue](https://github.com/unovue/shadcn-vue) | RTL | RTL fix: logical sides for sidebar and mobile sheet | [#2041](https://github.com/unovue/shadcn-vue/pull/2041) | Open |
+| [ar.react.dev](https://github.com/reactjs/ar.react.dev) | Translation | Arabic translation: Sharing State Between Components (learn page) | [#693](https://github.com/reactjs/ar.react.dev/pull/693) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |
