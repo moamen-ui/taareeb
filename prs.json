@@ -468,5 +468,10 @@
     "repo": "JOYCEQL/magic-resume",
     "pr": 406,
     "what": "Arabic locale (991 keys) with RTL layout for the app shell and editor; resume content stays LTR"
+  },
+  {
+    "repo": "dreamhunter2333/cloudflare_temp_email",
+    "pr": 1276,
+    "what": "Arabic (ar) interface locale (878 keys) with RTL layout, Arabic font and logical CSS; mail translation target added"
   }
 ]
