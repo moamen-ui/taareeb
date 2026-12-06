@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **99** pull requests: **28** merged, **68** open, **3** closed without merge.
+Total: **99** pull requests: **29** merged, **67** open, **3** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -35,6 +35,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [kepler.gl](https://github.com/keplergl/kepler.gl) | Translation | Arabic (ar) locale (1,120 keys, six plural forms), registered like Russian | [#4660](https://github.com/keplergl/kepler.gl/pull/4660) | Merged |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Translation | Arabic UI translation (ar locale, 281 keys) | [#2005](https://github.com/nextai-translator/nextai-translator/pull/2005) | Merged |
 | [fumadocs](https://github.com/fuma-nama/fumadocs) | RTL | Arabic (ar) UI preset in @fumadocs/language (398 keys, parity checked, changeset); issue-first #3993; dir=rtl left to the app | [#3994](https://github.com/fuma-nama/fumadocs/pull/3994) | Merged |
+| [nextai-translator](https://github.com/nextai-translator/nextai-translator) | RTL | Arabic RTL layout for the UI (follow-up to #2005): translated status labels, source input follows its text direction | [#2006](https://github.com/nextai-translator/nextai-translator/pull/2006) | Merged |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | Open |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | Open |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | Translation | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | Open |
@@ -102,7 +103,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open) | RTL | Arabic UI translation with RTL layout | [#647](https://github.com/AsyncFuncAI/deepwiki-open/pull/647) | Open |
 | [shadcn-vue](https://github.com/unovue/shadcn-vue) | RTL | RTL fix: logical sides for sidebar and mobile sheet | [#2041](https://github.com/unovue/shadcn-vue/pull/2041) | Open |
 | [ar.react.dev](https://github.com/reactjs/ar.react.dev) | Translation | Arabic translation: Sharing State Between Components (learn page) | [#693](https://github.com/reactjs/ar.react.dev/pull/693) | Open |
-| [nextai-translator](https://github.com/nextai-translator/nextai-translator) | RTL | Arabic RTL layout for the UI (follow-up to #2005) | [#2006](https://github.com/nextai-translator/nextai-translator/pull/2006) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |
