@@ -116,4 +116,4 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |
 | [i18n](https://github.com/nuxt-modules/i18n) | General | Docs: recommend reactive getters for useSeoMeta | [#4245](https://github.com/nuxt-modules/i18n/pull/4245) | Closed |
 
-Want to add a project to the list? See the [contributing guide](CONTRIBUTING.md).
+Want to add a project to the list? See the [contributing guide](CONTRIBUTING.en.md).

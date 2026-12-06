@@ -17,7 +17,7 @@ The full list of projects and the statistics are on one page: [the list](LIST.en
 ## How to take part
 
 - Try the [ready-made prompt](PROMPT.md): it makes your AI assistant read the project's policy first, decide whether a contribution is welcome, and then prepare the PR the way we do.
-- Read the [contributing guide](CONTRIBUTING.md) for the rules and the method, plus the [style guide](STYLE-GUIDE.md) and the [glossary](GLOSSARY.csv).
+- Read the [contributing guide](CONTRIBUTING.en.md) for the rules and the method, plus the [style guide](STYLE-GUIDE.md) and the [glossary](GLOSSARY.csv).
 - Have a project that needs Arabic? [Open a suggestion](../../issues/new?template=suggest-repo.yml).
 
 ## How we work (short)

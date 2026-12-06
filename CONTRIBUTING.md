@@ -1,41 +1,43 @@
-# Contributing
+# دليل المشاركة
 
-## Idea
-We help open source projects with real users become available in Arabic: translation, RTL, fonts and docs. Every contribution is a normal pull request to the upstream project, which is the real impact. This repository is a log and a place to coordinate.
+[English](CONTRIBUTING.en.md) · [الرئيسية](README.md)
 
-## Before opening any PR
-1. **Read the project's policy**: `CONTRIBUTING.md`, `AGENTS.md`/`CLAUDE.md`, the PR template, any AI policy, and any CLA or DCO.
-2. **If the project forbids AI-assisted PRs, do not open one.** You may politely ask the maintainers if translations with human review are welcome.
-3. **Search for an open issue or PR** for the same language to avoid duplicate work.
-4. **Large projects or ones that ask for discussion first**: open an issue before the PR.
-5. Prefer projects with users, activity and responsive maintainers.
-6. **Our rule:** we do not work on music, movie or streaming projects.
+## الفكرة
+نساعد المشاريع مفتوحة المصدر ذات المستخدمين الحقيقيين على أن تصبح متاحةً بالعربية: ترجمةً، ودعمًا للكتابة من اليمين إلى اليسار (RTL)، وخطوطًا، وتوثيقًا. كلُّ مساهمةٍ هي طلب دمج (Pull Request) عاديٌّ إلى المشروع الأصلي، وهنا يكمن الأثر الحقيقي. هذا المستودع سجلٌّ ومكانٌ للتنسيق.
 
-## Translations
-- Same keys as the English file; placeholders (`{{name}}`, `%s`, `{0}`) unchanged.
-- Arabic has six plural forms (zero, one, two, few, many, other). Use the CLDR rule when the framework supports it.
-- Read each string at its call site and in its screen (neighbouring strings, concatenated fragments); context changes meaning. See [STYLE-GUIDE.md](STYLE-GUIDE.md) and [GLOSSARY.csv](GLOSSARY.csv), and run [RULES-CHECKLIST.md](RULES-CHECKLIST.md) before submitting.
-- Keep a small glossary in the file, and keep brand names and code in Latin letters.
-- Have an independent reviewer (a person or another model) check it and fix what they find.
+## قبل فتح أي طلب دمج
+1. **اقرأ سياسة المشروع**: `CONTRIBUTING.md`، و`AGENTS.md` أو `CLAUDE.md`، وقالب طلب الدمج، وأي سياسة تخص الذكاء الاصطناعي، وأي اتفاقية مساهم (CLA) أو شهادة DCO.
+2. **إذا كان المشروع يمنع الطلبات المُعانة بالذكاء الاصطناعي، فلا تفتح طلبًا.** يمكنك أن تسأل المشرفين بلطفٍ هل الترجمات التي تراجعها العين البشرية مرحَّبٌ بها.
+3. **ابحث عن issue أو طلب دمج مفتوح** للغة نفسها لتجنّب تكرار العمل.
+4. **المشاريع الكبيرة أو التي تطلب النقاش أولًا**: افتح issue قبل طلب الدمج.
+5. فضّل المشاريع التي لها مستخدمون ونشاط ومشرفون يستجيبون.
+6. **قاعدتنا:** لا نعمل على مشاريع الموسيقى أو الأفلام أو البث.
 
-## RTL
-- Use **CSS logical properties** (`margin-inline-start`, `padding-inline-end`, `inset-inline-*`, `text-align: start`; Tailwind `ms- me- ps- pe- start- end-`). Avoid a separate RTL stylesheet.
-- Set `dir` and `lang` on `<html>` from the user's language and **test runtime language switching without a reload**.
-- Component libraries (Radix, Base UI, antd...) usually need a `DirectionProvider` or `ConfigProvider`.
-- Fields that are always LTR (URLs, passwords, code, numbers) keep `dir="ltr"`.
-- Check by eye: before/after screenshots.
+## الترجمة
+- المفاتيح نفسها كما في الملف الإنجليزي، والعناصر النائبة (`{{name}}`، `%s`، `{0}`) دون تغيير.
+- للعربية ست صيغ للجمع (صفر، مفرد، مثنى، قليل، كثير، آخر). استخدم قاعدة CLDR متى كان الإطار يدعمها.
+- اقرأ كل نص في موضع استدعائه وفي شاشته (النصوص المجاورة والأجزاء المتصلة)، فالسياق يغيّر المعنى. راجع [دليل الأسلوب](STYLE-GUIDE.md) و[قاموس المصطلحات](GLOSSARY.csv)، ونفّذ [قائمة التحقق](RULES-CHECKLIST.md) قبل التقديم.
+- أبقِ قاموسًا صغيرًا في الملف، واكتب أسماء العلامات التجارية والشيفرة بالحروف اللاتينية.
+- اطلب من مراجعٍ مستقلٍّ (شخص أو نموذج آخر) أن يفحص النص، ثم أصلح ما يجده.
 
-## Font
-Suggest **Noto Sans Arabic** (free, SIL OFL) in a **separate commit** so maintainers can drop it, with an Arabic-only `unicode-range`, `font-display: swap` and a system-font fallback. Use the sentence quoted above in the PR.
+## الكتابة من اليمين إلى اليسار (RTL)
+- استخدم **خصائص CSS المنطقية** (`margin-inline-start`، `padding-inline-end`، `inset-inline-*`، `text-align: start`؛ وفي Tailwind: `ms- me- ps- pe- start- end-`). وتجنّب ملف أنماطٍ منفصلًا لـ RTL.
+- اضبط `dir` و`lang` على `<html>` بحسب لغة المستخدم، و**اختبر تبديل اللغة أثناء التشغيل دون إعادة تحميل**.
+- مكتبات المكونات (Radix وBase UI وantd وغيرها) تحتاج غالبًا إلى `DirectionProvider` أو `ConfigProvider`.
+- الحقول التي تبقى دائمًا من اليسار إلى اليمين (الروابط وكلمات المرور والشيفرة والأرقام) تحتفظ بـ `dir="ltr"`.
+- افحص بالعين: لقطات قبل وبعد.
 
-## Honesty (the most important rule)
-- State in the PR that an AI tool helped.
-- **Never claim a review or test that did not happen.** Say what was run and what was not.
-- If the project requires a specific disclosure format, use it, or explain why it does not fit.
-- Follow the project's commit and PR style and its DCO (`git commit -s`) when required. Never sign a CLA on someone else's behalf.
+## الخط
+اقترح **Noto Sans Arabic** (مجاني، ترخيص SIL OFL) في **commit منفصل** ليتمكن المشرفون من حذفه، مع `unicode-range` للعربية فقط، و`font-display: swap`، وخطوط النظام بديلًا. استخدم في طلب الدمج الجملة الإنجليزية الموحّدة التالية: "Font: I suggest Noto Sans Arabic (free, SIL OFL) because Arabic looks much better with it. It is a separate commit and loads only for Arabic text (unicode-range). If you prefer not to bundle a font, drop that commit: the CSS already falls back to the system Arabic fonts."
 
-## Test screenshots
-On every UI PR: before/after (Arabic RTL, plus an English LTR control that proves nothing broke). Review the images yourself before linking, and name files after what they show.
+## الصدق (أهم قاعدة)
+- اذكر في طلب الدمج أن أداة ذكاء اصطناعي ساعدت.
+- **لا تدّعِ أبدًا مراجعةً أو اختبارًا لم يحدث.** اذكر ما نُفّذ وما لم يُنفَّذ.
+- إذا اشترط المشروع صيغةً معيّنة للإفصاح فاستخدمها، أو اشرح سبب عدم ملاءمتها.
+- اتّبع أسلوب المشروع في الـcommit وطلب الدمج، والتزم بشهادة DCO (`git commit -s`) عند اشتراطها. ولا توقّع أبدًا اتفاقية مساهم نيابةً عن أحد.
 
-## After opening the PR
-Answer maintainers quickly, fix feedback, thank them on merge, accept a "no" gracefully, then add the PR to the list (`prs.json` + `python3 scripts/update.py`).
+## لقطات الاختبار
+في كل طلب دمج يمسّ الواجهة: قبل وبعد (العربية RTL، مع لقطة إنجليزية LTR للمقارنة تثبت أن شيئًا لم ينكسر). راجع الصور بنفسك قبل ربطها، وسمِّ الملفات بحسب ما تُظهره.
+
+## بعد فتح طلب الدمج
+أجب المشرفين سريعًا، وعالج الملاحظات، واشكرهم عند الدمج، واقبل الرفض بسعة صدر، ثم أضف الطلب إلى القائمة (`prs.json` ثم `python3 scripts/update.py`).

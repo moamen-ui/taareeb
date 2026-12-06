@@ -72,7 +72,7 @@ Total: **{total}** pull requests: **{merged}** merged, **{opened}** open, **{clo
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 {table(False)}
-Want to add a project to the list? See the [contributing guide](CONTRIBUTING.md).
+Want to add a project to the list? See the [contributing guide](CONTRIBUTING.en.md).
 """
 
 merged_ar = table(True, "MERGED")
@@ -133,7 +133,7 @@ The full list of projects and the statistics are on one page: [the list](LIST.en
 ## How to take part
 
 - Try the [ready-made prompt](PROMPT.md): it makes your AI assistant read the project's policy first, decide whether a contribution is welcome, and then prepare the PR the way we do.
-- Read the [contributing guide](CONTRIBUTING.md) for the rules and the method, plus the [style guide](STYLE-GUIDE.md) and the [glossary](GLOSSARY.csv).
+- Read the [contributing guide](CONTRIBUTING.en.md) for the rules and the method, plus the [style guide](STYLE-GUIDE.md) and the [glossary](GLOSSARY.csv).
 - Have a project that needs Arabic? [Open a suggestion](../../issues/new?template=suggest-repo.yml).
 
 ## How we work (short)
