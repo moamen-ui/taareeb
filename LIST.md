@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **106** طلبُ دمجٍ (PR): **30** مدموج، و**72** مفتوح، و**4** مغلقٌ دون دمج.
+الإجمالي: **106** طلبُ دمجٍ (PR): **31** مدموج، و**71** مفتوح، و**4** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -36,6 +36,7 @@
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | ترجمة | Arabic UI translation (ar locale, 281 keys) | [#2005](https://github.com/nextai-translator/nextai-translator/pull/2005) | مدموج |
 | [fumadocs](https://github.com/fuma-nama/fumadocs) | دعم RTL | Arabic (ar) UI preset in @fumadocs/language (398 keys, parity checked, changeset); issue-first #3993; dir=rtl left to the app | [#3994](https://github.com/fuma-nama/fumadocs/pull/3994) | مدموج |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | دعم RTL | Arabic RTL layout for the UI (follow-up to #2005): translated status labels, source input follows its text direction | [#2006](https://github.com/nextai-translator/nextai-translator/pull/2006) | مدموج |
+| [nextai-translator](https://github.com/nextai-translator/nextai-translator) | عام | Keep the options page Save bar from covering the settings | [#2007](https://github.com/nextai-translator/nextai-translator/pull/2007) | مدموج |
 | [React95](https://github.com/React95/React95) | عام | Stop emitting rainbow-sprinkles internal type paths | [#638](https://github.com/React95/React95/pull/638) | مدموج |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | دعم RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | مفتوح |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | دعم RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | مفتوح |
@@ -104,7 +105,6 @@
 | [deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open) | دعم RTL | Arabic UI translation with RTL layout | [#647](https://github.com/AsyncFuncAI/deepwiki-open/pull/647) | مفتوح |
 | [shadcn-vue](https://github.com/unovue/shadcn-vue) | دعم RTL | RTL fix: logical sides for sidebar and mobile sheet | [#2041](https://github.com/unovue/shadcn-vue/pull/2041) | مفتوح |
 | [ar.react.dev](https://github.com/reactjs/ar.react.dev) | ترجمة | Arabic translation: Sharing State Between Components (learn page) | [#693](https://github.com/reactjs/ar.react.dev/pull/693) | مفتوح |
-| [nextai-translator](https://github.com/nextai-translator/nextai-translator) | عام | Keep the options page Save bar from covering the settings | [#2007](https://github.com/nextai-translator/nextai-translator/pull/2007) | مفتوح |
 | [WeWorker](https://github.com/WeWorker/WeWorker) | عام | Reset exploration endpoint when switching providers | [#475](https://github.com/WeWorker/WeWorker/pull/475) | مفتوح |
 | [redoc](https://github.com/Redocly/redoc) | عام | Expose expanded state on nested field toggles (a11y) | [#2917](https://github.com/Redocly/redoc/pull/2917) | مفتوح |
 | [kana-dojo](https://github.com/lingdojo/kana-dojo) | عام | Fix relative links in .github docs | [#34971](https://github.com/lingdojo/kana-dojo/pull/34971) | مفتوح |
