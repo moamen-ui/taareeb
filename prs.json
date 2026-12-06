@@ -458,5 +458,15 @@
     "repo": "frappe/frappe-ui",
     "pr": 1398,
     "what": "Reset letter-spacing for Arabic text (:lang(ar), :dir(rtl)) so letters join; fixes frappe/hrms#5423 root cause; 3 tests + changeset"
+  },
+  {
+    "repo": "useplunk/plunk",
+    "pr": 629,
+    "what": "Arabic translation (44 keys, email preference pages and footer)"
+  },
+  {
+    "repo": "JOYCEQL/magic-resume",
+    "pr": 406,
+    "what": "Arabic locale (991 keys) with RTL layout for the app shell and editor; resume content stays LTR"
   }
 ]
