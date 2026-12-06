@@ -540,5 +540,10 @@
     "repo": "iOfficeAI/AionUi",
     "pr": 4408,
     "what": "Arabic (ar-SA) locale and RTL layout"
+  },
+  {
+    "repo": "cairophp/cairo",
+    "pr": 158,
+    "what": "Arabic README (README.ar.md) with RTL render check"
   }
 ]

@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **107** pull requests: **32** merged, **71** open, **4** closed without merge.
+Total: **108** pull requests: **33** merged, **71** open, **4** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -31,6 +31,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [pro-components](https://github.com/ant-design/pro-components) | Translation | Arabic locale for ProLayout setting drawer | [#9821](https://github.com/ant-design/pro-components/pull/9821) | Merged |
 | [plain-app](https://github.com/plainhub/plain-app) | Translation | Arabic translation for the Android app (values-ar, six plural forms) | [#391](https://github.com/plainhub/plain-app/pull/391) | Merged |
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Docs | Arabic README | [#640](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/640) | Merged |
+| [page-assist](https://github.com/n4ze3m/page-assist) | Translation | Complete Arabic locale (259 missing keys, six plural forms) | [#1038](https://github.com/n4ze3m/page-assist/pull/1038) | Merged |
 | [deepchat](https://github.com/ThinkInAIXYZ/deepchat) | RTL | Arabic UI locale ar-SA (4,745 strings, six plural forms, RTL) + Noto Sans Arabic in own commit | [#2615](https://github.com/ThinkInAIXYZ/deepchat/pull/2615) | Merged |
 | [kepler.gl](https://github.com/keplergl/kepler.gl) | Translation | Arabic (ar) locale (1,120 keys, six plural forms), registered like Russian | [#4660](https://github.com/keplergl/kepler.gl/pull/4660) | Merged |
 | [pixez-flutter](https://github.com/Notsfsssf/pixez-flutter) | Translation | Arabic (ar) locale (338 strings), registered in the language list | [#1464](https://github.com/Notsfsssf/pixez-flutter/pull/1464) | Merged |
@@ -77,7 +78,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [apostrophe](https://github.com/apostrophecms/apostrophe) | Translation | Arabic translation of the admin UI and 18 bundled modules (about 1,750 keys, six plural forms) | [#5844](https://github.com/apostrophecms/apostrophe/pull/5844) | Open |
 | [babybuddy](https://github.com/babybuddy/babybuddy) | Translation | Arabic translation | [#1205](https://github.com/babybuddy/babybuddy/pull/1205) | Open |
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | RTL | Arabic dashboard locale with RTL | [#11660](https://github.com/AstrBotDevs/AstrBot/pull/11660) | Open |
-| [page-assist](https://github.com/n4ze3m/page-assist) | Translation | Complete Arabic locale (259 missing keys, six plural forms) | [#1038](https://github.com/n4ze3m/page-assist/pull/1038) | Open |
 | [5ire](https://github.com/nanbingxyz/5ire) | Translation | Arabic UI locale (386 keys) + lang/dir, Noto Sans Arabic in own commit | [#484](https://github.com/nanbingxyz/5ire/pull/484) | Open |
 | [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | Translation | Arabic docs: AI Agents section (5 pages + index), served from pages/ | [#839](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/839) | Open |
 | [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | Translation | New agent skill arabic-text-doctor: checks and fixes hidden Arabic text problems (12 rules, offline tests) | [#1444](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1444) | Open |
@@ -110,6 +110,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [kana-dojo](https://github.com/lingdojo/kana-dojo) | General | Fix relative links in .github docs | [#34971](https://github.com/lingdojo/kana-dojo/pull/34971) | Open |
 | [docs](https://github.com/suitenumerique/docs) | General | Explain that Ctrl/Cmd+S saves automatically | [#3110](https://github.com/suitenumerique/docs/pull/3110) | Open |
 | [AionUi](https://github.com/iOfficeAI/AionUi) | RTL | Arabic (ar-SA) locale and RTL layout | [#4408](https://github.com/iOfficeAI/AionUi/pull/4408) | Open |
+| [cairo](https://github.com/cairophp/cairo) | Docs | Arabic README (README.ar.md) with RTL render check | [#158](https://github.com/cairophp/cairo/pull/158) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |
