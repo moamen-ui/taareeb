@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **110** طلبُ دمجٍ (PR): **34** مدموج، و**72** مفتوح، و**4** مغلقٌ دون دمج.
+الإجمالي: **111** طلبُ دمجٍ (PR): **34** مدموج، و**73** مفتوح، و**4** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -113,6 +113,7 @@
 | [cairo](https://github.com/cairophp/cairo) | توثيق | Arabic README (README.ar.md) with RTL render check | [#158](https://github.com/cairophp/cairo/pull/158) | مفتوح |
 | [docs](https://github.com/cairophp/docs) | عام | Site: a folder of pages per language, English as the fallback (general, locale support) | [#106](https://github.com/cairophp/docs/pull/106) | مفتوح |
 | [docs](https://github.com/cairophp/docs) | ترجمة | Arabic: the whole docs site, all 62 pages in Arabic (MSA, RTL, Noto Sans Arabic, inline code LTR); draft, depends on #106 | [#107](https://github.com/cairophp/docs/pull/107) | مفتوح |
+| [cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | عام | Escape literal @ in 12 messages (en, zh, de, es, ja, pt-BR) so Vue I18n renders them; test renders all messages | [#1279](https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1279) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |

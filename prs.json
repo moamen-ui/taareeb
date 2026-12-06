@@ -557,5 +557,11 @@
     "pr": 107,
     "what": "Arabic: the whole docs site, all 62 pages in Arabic (MSA, RTL, Noto Sans Arabic, inline code LTR); draft, depends on #106",
     "kind": "translation"
+  },
+  {
+    "repo": "dreamhunter2333/cloudflare_temp_email",
+    "pr": 1279,
+    "what": "Escape literal @ in 12 messages (en, zh, de, es, ja, pt-BR) so Vue I18n renders them; test renders all messages",
+    "kind": "general"
   }
 ]
