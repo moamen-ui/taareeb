@@ -492,6 +492,6 @@
   {
     "repo": "nextai-translator/nextai-translator",
     "pr": 2006,
-    "what": "Arabic RTL layout for the UI (follow-up to #2005)"
+    "what": "Arabic RTL layout for the UI (follow-up to #2005): translated status labels, source input follows its text direction"
   }
 ]
