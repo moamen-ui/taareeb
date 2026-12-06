@@ -93,7 +93,7 @@
 | [rybbit](https://github.com/rybbit-io/rybbit) | ترجمة | Arabic UI translation (ar locale, 2,811 keys) | [#1408](https://github.com/rybbit-io/rybbit/pull/1408) | مفتوح |
 | [heyform](https://github.com/heyform/heyform) | دعم RTL | Arabic UI translation and RTL layout | [#449](https://github.com/heyform/heyform/pull/449) | مفتوح |
 | [SwitchHosts](https://github.com/oldj/SwitchHosts) | دعم RTL | Arabic UI translation (ar, 352 keys) with RTL layout | [#1078](https://github.com/oldj/SwitchHosts/pull/1078) | مفتوح |
-| [sink](https://github.com/miantiao-me/sink) | دعم RTL | Arabic UI translation (ar-SA, 439 keys) and RTL layout support | [#388](https://github.com/miantiao-me/sink/pull/388) | مفتوح |
+| [sink](https://github.com/miantiao-me/sink) | دعم RTL | Arabic UI translation (ar-SA, 439 keys) and RTL layout support; RTL dashboard fixes (sidebar side, centered overlays, mobile menu close, borders) | [#388](https://github.com/miantiao-me/sink/pull/388) | مفتوح |
 | [pendulum](https://github.com/python-pendulum/pendulum) | ترجمة | Arabic locale (ar): month and day names, relative and duration phrases, six CLDR plural forms, tests | [#1111](https://github.com/python-pendulum/pendulum/pull/1111) | مفتوح |
 | [varlet](https://github.com/varletjs/varlet) | دعم RTL | Arabic locale (ar-EG, 60 keys, MSA) registered like ja-JP; no RTL layout (library does not set dir); date header abbreviation bug noted for a follow-up | [#2049](https://github.com/varletjs/varlet/pull/2049) | مفتوح |
 | [opensource.guide](https://github.com/github/opensource.guide) | ترجمة | Arabic translation of the accessibility best practices guide (ar, last missing guide) | [#3770](https://github.com/github/opensource.guide/pull/3770) | مفتوح |
