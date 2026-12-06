@@ -1,5 +1,7 @@
 # Taareeb (تعريب)
 
+<p align="center"><img src="assets/taareeb-logo.svg" alt="Taareeb logo" width="220"></p>
+
 [العربية](README.md)
 
 An open project to bring open source software to Arabic: UI translations, right-to-left (RTL) support, suitable Arabic fonts, and Arabic docs.

@@ -80,6 +80,8 @@ merged_en = table(False, "MERGED")
 
 README_AR = """# تعريب
 
+<p align="center"><img src="assets/taareeb-logo.svg" alt="شعار تعريب" width="220"></p>
+
 [English](README.en.md)
 
 مشروع مفتوح لتعريب البرمجيات مفتوحة المصدر: ترجمة الواجهات، ودعم الكتابة من اليمين إلى اليسار (RTL)، واختيار خطوط عربية مناسبة، وتوثيق المشاريع بالعربية.
@@ -115,6 +117,8 @@ README_AR = """# تعريب
 """
 
 README_EN = """# Taareeb (تعريب)
+
+<p align="center"><img src="assets/taareeb-logo.svg" alt="Taareeb logo" width="220"></p>
 
 [العربية](README.md)
 
