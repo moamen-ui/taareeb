@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **95** pull requests: **26** merged, **66** open, **3** closed without merge.
+Total: **97** pull requests: **26** merged, **68** open, **3** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -99,6 +99,8 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [plunk](https://github.com/useplunk/plunk) | Translation | Arabic translation (44 keys, email preference pages and footer) | [#629](https://github.com/useplunk/plunk/pull/629) | Open |
 | [magic-resume](https://github.com/JOYCEQL/magic-resume) | RTL | Arabic locale (991 keys) with RTL layout for the app shell and editor; resume content stays LTR | [#406](https://github.com/JOYCEQL/magic-resume/pull/406) | Open |
 | [cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | RTL | Arabic (ar) interface locale (878 keys) with RTL layout, Arabic font and logical CSS; mail translation target added | [#1276](https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1276) | Open |
+| [deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open) | RTL | Arabic UI translation with RTL layout | [#647](https://github.com/AsyncFuncAI/deepwiki-open/pull/647) | Open |
+| [shadcn-vue](https://github.com/unovue/shadcn-vue) | RTL | RTL fix: logical sides for sidebar and mobile sheet | [#2041](https://github.com/unovue/shadcn-vue/pull/2041) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

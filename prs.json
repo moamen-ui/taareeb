@@ -473,5 +473,15 @@
     "repo": "dreamhunter2333/cloudflare_temp_email",
     "pr": 1276,
     "what": "Arabic (ar) interface locale (878 keys) with RTL layout, Arabic font and logical CSS; mail translation target added"
+  },
+  {
+    "repo": "AsyncFuncAI/deepwiki-open",
+    "pr": 647,
+    "what": "Arabic UI translation with RTL layout"
+  },
+  {
+    "repo": "unovue/shadcn-vue",
+    "pr": 2041,
+    "what": "RTL fix: logical sides for sidebar and mobile sheet"
   }
 ]
