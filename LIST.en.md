@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **91** pull requests: **26** merged, **62** open, **3** closed without merge.
+Total: **92** pull requests: **26** merged, **63** open, **3** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -95,6 +95,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [fumadocs](https://github.com/fuma-nama/fumadocs) | RTL | Arabic (ar) UI preset in @fumadocs/language (398 keys, parity checked, changeset); issue-first #3993; dir=rtl left to the app | [#3994](https://github.com/fuma-nama/fumadocs/pull/3994) | Open |
 | [opensource.guide](https://github.com/github/opensource.guide) | Translation | Arabic translation of the accessibility best practices guide (ar, last missing guide) | [#3770](https://github.com/github/opensource.guide/pull/3770) | Open |
 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | Docs | Arabic CONTRIBUTING-ar.md and CODE_OF_CONDUCT-ar.md (exact filenames; docs/README.md links) | [#13753](https://github.com/EbookFoundation/free-programming-books/pull/13753) | Open |
+| [frappe-ui](https://github.com/frappe/frappe-ui) | RTL | Reset letter-spacing for Arabic text (:lang(ar), :dir(rtl)) so letters join; fixes frappe/hrms#5423 root cause; 3 tests + changeset | [#1398](https://github.com/frappe/frappe-ui/pull/1398) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

@@ -453,5 +453,10 @@
     "repo": "EbookFoundation/free-programming-books",
     "pr": 13753,
     "what": "Arabic CONTRIBUTING-ar.md and CODE_OF_CONDUCT-ar.md (exact filenames; docs/README.md links)"
+  },
+  {
+    "repo": "frappe/frappe-ui",
+    "pr": 1398,
+    "what": "Reset letter-spacing for Arabic text (:lang(ar), :dir(rtl)) so letters join; fixes frappe/hrms#5423 root cause; 3 tests + changeset"
   }
 ]
