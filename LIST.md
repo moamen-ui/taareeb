@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **90** طلبُ دمجٍ (PR): **26** مدموج، و**62** مفتوح، و**2** مغلقٌ دون دمج.
+الإجمالي: **91** طلبُ دمجٍ (PR): **26** مدموج، و**62** مفتوح، و**3** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -66,7 +66,6 @@
 | [ant-design-pro](https://github.com/ant-design/ant-design-pro) | دعم RTL | Arabic locale with RTL layout and font | [#11998](https://github.com/ant-design/ant-design-pro/pull/11998) | مفتوح |
 | [mui-x](https://github.com/mui/mui-x) | ترجمة | Arabic locale for Date and Time Pickers, plus Data Grid and Scheduler gaps | [#24417](https://github.com/mui/mui-x/pull/24417) | مفتوح |
 | [ezbookkeeping](https://github.com/mayswind/ezbookkeeping) | ترجمة | Arabic translation | [#788](https://github.com/mayswind/ezbookkeeping/pull/788) | مفتوح |
-| [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مفتوح |
 | [Lepton](https://github.com/hackjutsu/Lepton) | ترجمة | Arabic interface locale (ar.js, 167 keys, registered + tests + docs) | [#704](https://github.com/hackjutsu/Lepton/pull/704) | مفتوح |
 | [fsnotes](https://github.com/glushchenko/fsnotes) | ترجمة | Arabic localization for the macOS and iOS notes app (xcstrings catalogs) | [#2063](https://github.com/glushchenko/fsnotes/pull/2063) | مفتوح |
 | [hugo-book](https://github.com/alex-shpak/hugo-book) | ترجمة | Arabic interface translation for the Hugo Book docs theme (i18n/ar.yaml) | [#845](https://github.com/alex-shpak/hugo-book/pull/845) | مفتوح |
@@ -95,7 +94,9 @@
 | [varlet](https://github.com/varletjs/varlet) | دعم RTL | Arabic locale (ar-EG, 60 keys, MSA) registered like ja-JP; no RTL layout (library does not set dir); date header abbreviation bug noted for a follow-up | [#2049](https://github.com/varletjs/varlet/pull/2049) | مفتوح |
 | [fumadocs](https://github.com/fuma-nama/fumadocs) | دعم RTL | Arabic (ar) UI preset in @fumadocs/language (398 keys, parity checked, changeset); issue-first #3993; dir=rtl left to the app | [#3994](https://github.com/fuma-nama/fumadocs/pull/3994) | مفتوح |
 | [opensource.guide](https://github.com/github/opensource.guide) | ترجمة | Arabic translation of the accessibility best practices guide (ar, last missing guide) | [#3770](https://github.com/github/opensource.guide/pull/3770) | مفتوح |
+| [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | توثيق | Arabic CONTRIBUTING-ar.md and CODE_OF_CONDUCT-ar.md (exact filenames; docs/README.md links) | [#13753](https://github.com/EbookFoundation/free-programming-books/pull/13753) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
+| [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |
 
 تريد إضافةَ مشروعٍ إلى القائمة؟ راجعْ [دليل المشاركة](CONTRIBUTING.md).
