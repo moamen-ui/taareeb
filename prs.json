@@ -545,5 +545,17 @@
     "repo": "cairophp/cairo",
     "pr": 158,
     "what": "Arabic README (README.ar.md) with RTL render check"
+  },
+  {
+    "repo": "cairophp/docs",
+    "pr": 106,
+    "what": "Site: a folder of pages per language, English as the fallback (general, locale support)",
+    "kind": "general"
+  },
+  {
+    "repo": "cairophp/docs",
+    "pr": 107,
+    "what": "Arabic: Installation and list pages, Noto Sans Arabic (draft, depends on #106)",
+    "kind": "translation"
   }
 ]

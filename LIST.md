@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **108** طلبُ دمجٍ (PR): **34** مدموج، و**70** مفتوح، و**4** مغلقٌ دون دمج.
+الإجمالي: **110** طلبُ دمجٍ (PR): **34** مدموج، و**72** مفتوح، و**4** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -111,6 +111,8 @@
 | [docs](https://github.com/suitenumerique/docs) | عام | Explain that Ctrl/Cmd+S saves automatically | [#3110](https://github.com/suitenumerique/docs/pull/3110) | مفتوح |
 | [AionUi](https://github.com/iOfficeAI/AionUi) | دعم RTL | Arabic (ar-SA) locale and RTL layout | [#4408](https://github.com/iOfficeAI/AionUi/pull/4408) | مفتوح |
 | [cairo](https://github.com/cairophp/cairo) | توثيق | Arabic README (README.ar.md) with RTL render check | [#158](https://github.com/cairophp/cairo/pull/158) | مفتوح |
+| [docs](https://github.com/cairophp/docs) | عام | Site: a folder of pages per language, English as the fallback (general, locale support) | [#106](https://github.com/cairophp/docs/pull/106) | مفتوح |
+| [docs](https://github.com/cairophp/docs) | ترجمة | Arabic: Installation and list pages, Noto Sans Arabic (draft, depends on #106) | [#107](https://github.com/cairophp/docs/pull/107) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |
