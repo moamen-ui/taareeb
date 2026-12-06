@@ -112,7 +112,7 @@
 | [AionUi](https://github.com/iOfficeAI/AionUi) | دعم RTL | Arabic (ar-SA) locale and RTL layout | [#4408](https://github.com/iOfficeAI/AionUi/pull/4408) | مفتوح |
 | [cairo](https://github.com/cairophp/cairo) | توثيق | Arabic README (README.ar.md) with RTL render check | [#158](https://github.com/cairophp/cairo/pull/158) | مفتوح |
 | [docs](https://github.com/cairophp/docs) | عام | Site: a folder of pages per language, English as the fallback (general, locale support) | [#106](https://github.com/cairophp/docs/pull/106) | مفتوح |
-| [docs](https://github.com/cairophp/docs) | ترجمة | Arabic: Installation and list pages, Noto Sans Arabic (draft, depends on #106) | [#107](https://github.com/cairophp/docs/pull/107) | مفتوح |
+| [docs](https://github.com/cairophp/docs) | ترجمة | Arabic: the whole docs site, all 62 pages in Arabic (MSA, RTL, Noto Sans Arabic, inline code LTR); draft, depends on #106 | [#107](https://github.com/cairophp/docs/pull/107) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |

@@ -555,7 +555,7 @@
   {
     "repo": "cairophp/docs",
     "pr": 107,
-    "what": "Arabic: Installation and list pages, Noto Sans Arabic (draft, depends on #106)",
+    "what": "Arabic: the whole docs site, all 62 pages in Arabic (MSA, RTL, Noto Sans Arabic, inline code LTR); draft, depends on #106",
     "kind": "translation"
   }
 ]
