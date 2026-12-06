@@ -535,5 +535,10 @@
     "pr": 4245,
     "what": "Docs: recommend reactive getters for useSeoMeta",
     "kind": "general"
+  },
+  {
+    "repo": "iOfficeAI/AionUi",
+    "pr": 4408,
+    "what": "Arabic (ar-SA) locale and RTL layout"
   }
 ]

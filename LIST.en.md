@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **106** pull requests: **31** merged, **71** open, **4** closed without merge.
+Total: **107** pull requests: **32** merged, **71** open, **4** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -33,6 +33,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Docs | Arabic README | [#640](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/640) | Merged |
 | [deepchat](https://github.com/ThinkInAIXYZ/deepchat) | RTL | Arabic UI locale ar-SA (4,745 strings, six plural forms, RTL) + Noto Sans Arabic in own commit | [#2615](https://github.com/ThinkInAIXYZ/deepchat/pull/2615) | Merged |
 | [kepler.gl](https://github.com/keplergl/kepler.gl) | Translation | Arabic (ar) locale (1,120 keys, six plural forms), registered like Russian | [#4660](https://github.com/keplergl/kepler.gl/pull/4660) | Merged |
+| [pixez-flutter](https://github.com/Notsfsssf/pixez-flutter) | Translation | Arabic (ar) locale (338 strings), registered in the language list | [#1464](https://github.com/Notsfsssf/pixez-flutter/pull/1464) | Merged |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Translation | Arabic UI translation (ar locale, 281 keys) | [#2005](https://github.com/nextai-translator/nextai-translator/pull/2005) | Merged |
 | [fumadocs](https://github.com/fuma-nama/fumadocs) | RTL | Arabic (ar) UI preset in @fumadocs/language (398 keys, parity checked, changeset); issue-first #3993; dir=rtl left to the app | [#3994](https://github.com/fuma-nama/fumadocs/pull/3994) | Merged |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | RTL | Arabic RTL layout for the UI (follow-up to #2005): translated status labels, source input follows its text direction | [#2006](https://github.com/nextai-translator/nextai-translator/pull/2006) | Merged |
@@ -85,7 +86,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [Invio](https://github.com/kittendevv/Invio) | Translation | Arabic (ar) locale (406 UI keys + 52 invoice document labels), registered like Bulgarian | [#208](https://github.com/kittendevv/Invio/pull/208) | Open |
 | [forem](https://github.com/forem/forem) | Translation | Arabic (ar) locale (60 files, 5,329 entries, six plural forms), registered in SUPPORTED_LOCALES | [#25134](https://github.com/forem/forem/pull/25134) | Open |
 | [jan](https://github.com/janhq/jan) | Translation | Arabic (ar) UI locale (15 namespaces, six plural forms) + CLDR plural lookup in t() | [#9764](https://github.com/janhq/jan/pull/9764) | Open |
-| [pixez-flutter](https://github.com/Notsfsssf/pixez-flutter) | Translation | Arabic (ar) locale (338 strings), registered in the language list | [#1464](https://github.com/Notsfsssf/pixez-flutter/pull/1464) | Open |
 | [Throne](https://github.com/throneproj/Throne) | Translation | Arabic (ar_SA) Qt translation (4,149 messages, six plural forms) + registration | [#2230](https://github.com/throneproj/Throne/pull/2230) | Open |
 | [Publii](https://github.com/GetPublii/Publii) | Translation | Arabic (ar) default language pack (2,021 UI strings + 374 editor strings, six plural forms) | [#2765](https://github.com/GetPublii/Publii/pull/2765) | Open |
 | [gutenberg](https://github.com/WordPress/gutenberg) | RTL | Fix RTL: border control left/right on wrong side | [#88063](https://github.com/WordPress/gutenberg/pull/88063) | Open |
@@ -109,6 +109,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [redoc](https://github.com/Redocly/redoc) | General | Expose expanded state on nested field toggles (a11y) | [#2917](https://github.com/Redocly/redoc/pull/2917) | Open |
 | [kana-dojo](https://github.com/lingdojo/kana-dojo) | General | Fix relative links in .github docs | [#34971](https://github.com/lingdojo/kana-dojo/pull/34971) | Open |
 | [docs](https://github.com/suitenumerique/docs) | General | Explain that Ctrl/Cmd+S saves automatically | [#3110](https://github.com/suitenumerique/docs/pull/3110) | Open |
+| [AionUi](https://github.com/iOfficeAI/AionUi) | RTL | Arabic (ar-SA) locale and RTL layout | [#4408](https://github.com/iOfficeAI/AionUi/pull/4408) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |
