@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **113** pull requests: **41** merged, **68** open, **4** closed without merge.
+Total: **114** pull requests: **41** merged, **69** open, **4** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -116,6 +116,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [docs](https://github.com/cairophp/docs) | General | Site: a folder of pages per language, English as the fallback (general, locale support) | [#106](https://github.com/cairophp/docs/pull/106) | Open |
 | [docs](https://github.com/cairophp/docs) | Translation | Arabic: the whole docs site, all 62 pages in Arabic (MSA, RTL, Noto Sans Arabic, inline code LTR); draft, depends on #106 | [#107](https://github.com/cairophp/docs/pull/107) | Open |
 | [tolaria](https://github.com/refactoringhq/tolaria) | Translation | Arabic (ar) UI locale: 1,589 keys, registry, BlockNote dictionary, tests | [#1384](https://github.com/refactoringhq/tolaria/pull/1384) | Open |
+| [hextra](https://github.com/imfing/hextra) | Docs | README.ar.md Arabic README translation + Arabic entry in the language switcher of all READMEs (follows #1074) | [#1079](https://github.com/imfing/hextra/pull/1079) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

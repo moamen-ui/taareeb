@@ -574,5 +574,11 @@
     "repo": "refactoringhq/tolaria",
     "pr": 1384,
     "what": "Arabic (ar) UI locale: 1,589 keys, registry, BlockNote dictionary, tests"
+  },
+  {
+    "repo": "imfing/hextra",
+    "pr": 1079,
+    "what": "README.ar.md Arabic README translation + Arabic entry in the language switcher of all READMEs (follows #1074)",
+    "kind": "docs"
   }
 ]
