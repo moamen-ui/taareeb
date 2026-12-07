@@ -569,5 +569,10 @@
     "pr": 1,
     "what": "Arabic README (README.ar.md) and language switch line in README.md",
     "kind": "docs"
+  },
+  {
+    "repo": "refactoringhq/tolaria",
+    "pr": 1384,
+    "what": "Arabic (ar) UI locale: 1,589 keys, registry, BlockNote dictionary, tests"
   }
 ]

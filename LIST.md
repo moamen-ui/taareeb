@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **112** طلبُ دمجٍ (PR): **39** مدموج، و**69** مفتوح، و**4** مغلقٌ دون دمج.
+الإجمالي: **113** طلبُ دمجٍ (PR): **41** مدموج، و**68** مفتوح، و**4** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -12,6 +12,7 @@
 | [suroi](https://github.com/HasangerGames/suroi) | ترجمة | Arabic translation | [#538](https://github.com/HasangerGames/suroi/pull/538) | مدموج |
 | [docmd](https://github.com/docmd-io/docmd) | دعم RTL | CSS logical properties and Arabic font for RTL | [#318](https://github.com/docmd-io/docmd/pull/318) | مدموج |
 | [docmd](https://github.com/docmd-io/docmd) | دعم RTL | Fix RTL dir attribute escaping (RTL did not work on pages) | [#319](https://github.com/docmd-io/docmd/pull/319) | مدموج |
+| [maxun](https://github.com/getmaxun/maxun) | ترجمة | Arabic translation | [#1327](https://github.com/getmaxun/maxun/pull/1327) | مدموج |
 | [dozzle](https://github.com/amir20/dozzle) | ترجمة | Arabic translation with CLDR plural rule | [#5782](https://github.com/amir20/dozzle/pull/5782) | مدموج |
 | [editor](https://github.com/mdx-editor/editor) | ترجمة | Arabic translation | [#1005](https://github.com/mdx-editor/editor/pull/1005) | مدموج |
 | [django-jazzmin](https://github.com/farridav/django-jazzmin) | ترجمة | Arabic translation | [#705](https://github.com/farridav/django-jazzmin/pull/705) | مدموج |
@@ -46,6 +47,7 @@
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | عام | Keep the options page Save bar from covering the settings | [#2007](https://github.com/nextai-translator/nextai-translator/pull/2007) | مدموج |
 | [React95](https://github.com/React95/React95) | عام | Stop emitting rainbow-sprinkles internal type paths | [#638](https://github.com/React95/React95/pull/638) | مدموج |
 | [cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | عام | Escape literal @ in 12 messages (en, zh, de, es, ja, pt-BR) so Vue I18n renders them; test renders all messages | [#1279](https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1279) | مدموج |
+| [pinsay-cli](https://github.com/pinsay-dev/pinsay-cli) | توثيق | Arabic README (README.ar.md) and language switch line in README.md | [#1](https://github.com/pinsay-dev/pinsay-cli/pull/1) | مدموج |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | دعم RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | مفتوح |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | دعم RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | مفتوح |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | ترجمة | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | مفتوح |
@@ -55,7 +57,6 @@
 | [plane](https://github.com/makeplane/plane) | ترجمة | Arabic translation | [#10473](https://github.com/makeplane/plane/pull/10473) | مفتوح |
 | [bytebase](https://github.com/bytebase/bytebase) | ترجمة | Arabic translation | [#22329](https://github.com/bytebase/bytebase/pull/22329) | مفتوح |
 | [dyad](https://github.com/dyad-sh/dyad) | ترجمة | Arabic translation | [#5117](https://github.com/dyad-sh/dyad/pull/5117) | مفتوح |
-| [maxun](https://github.com/getmaxun/maxun) | ترجمة | Arabic translation | [#1327](https://github.com/getmaxun/maxun/pull/1327) | مفتوح |
 | [metacubexd](https://github.com/MetaCubeX/metacubexd) | ترجمة | Arabic translation | [#2297](https://github.com/MetaCubeX/metacubexd/pull/2297) | مفتوح |
 | [vscode-project-manager](https://github.com/alefragnani/vscode-project-manager) | ترجمة | Arabic localization | [#1011](https://github.com/alefragnani/vscode-project-manager/pull/1011) | مفتوح |
 | [kener](https://github.com/rajnandan1/kener) | ترجمة | Arabic translation and count-format fixes | [#960](https://github.com/rajnandan1/kener/pull/960) | مفتوح |
@@ -114,7 +115,7 @@
 | [cairo](https://github.com/cairophp/cairo) | توثيق | Arabic README (README.ar.md) with RTL render check | [#158](https://github.com/cairophp/cairo/pull/158) | مفتوح |
 | [docs](https://github.com/cairophp/docs) | عام | Site: a folder of pages per language, English as the fallback (general, locale support) | [#106](https://github.com/cairophp/docs/pull/106) | مفتوح |
 | [docs](https://github.com/cairophp/docs) | ترجمة | Arabic: the whole docs site, all 62 pages in Arabic (MSA, RTL, Noto Sans Arabic, inline code LTR); draft, depends on #106 | [#107](https://github.com/cairophp/docs/pull/107) | مفتوح |
-| [pinsay-cli](https://github.com/pinsay-dev/pinsay-cli) | توثيق | Arabic README (README.ar.md) and language switch line in README.md | [#1](https://github.com/pinsay-dev/pinsay-cli/pull/1) | مفتوح |
+| [tolaria](https://github.com/refactoringhq/tolaria) | ترجمة | Arabic (ar) UI locale: 1,589 keys, registry, BlockNote dictionary, tests | [#1384](https://github.com/refactoringhq/tolaria/pull/1384) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |
