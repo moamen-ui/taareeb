@@ -586,5 +586,10 @@
     "pr": 1080,
     "what": "logical Tailwind utilities (ms/me/ps/pe/start/end, border-s, text-start) replace physical and ltr/rtl pairs for RTL; LTR unchanged (follows #1074)",
     "kind": "rtl"
+  },
+  {
+    "repo": "lektor/lektor",
+    "pr": 1311,
+    "what": "Arabic admin UI translation"
   }
 ]
