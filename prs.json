@@ -563,5 +563,11 @@
     "pr": 1279,
     "what": "Escape literal @ in 12 messages (en, zh, de, es, ja, pt-BR) so Vue I18n renders them; test renders all messages",
     "kind": "general"
+  },
+  {
+    "repo": "pinsay-dev/pinsay-cli",
+    "pr": 1,
+    "what": "Arabic README (README.ar.md) and language switch line in README.md",
+    "kind": "docs"
   }
 ]
