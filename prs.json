@@ -591,5 +591,10 @@
     "repo": "lektor/lektor",
     "pr": 1311,
     "what": "Arabic admin UI translation"
+  },
+  {
+    "repo": "apostrophecms/apostrophe",
+    "pr": 5845,
+    "what": "RTL admin UI chrome (follow-up to #5844)"
   }
 ]
