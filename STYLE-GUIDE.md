@@ -90,7 +90,7 @@ Number-noun agreement (digits):
 43. Keep in Latin: brands, product names, protocols, file formats, code, commands, keys, env vars, units (API, JSON, DNS, Docker, `npm run dev`, `Ctrl+S`, MB). Keep their exact casing. ✘ `جيسون`، `دوكر`.
 44. Translate generic English words even if capitalised in the source. ✔ `Settings` → `الإعدادات`, ✘ leaving `Settings`.
 45. A product term the project keeps in English everywhere (fiddle, Intake, Sticky) stays Latin, without article.
-46. Optional first-use gloss: Arabic term + Latin in parentheses, once per screen. ✔ `المعرّف النصي (Slug)`.
+46. Gloss technical terms in docs and READMEs: on the first use in each page (or large section) write the Arabic term, then the Latin term in parentheses; later uses are Arabic only. ✔ `الدالة (function)`، `النص البرمجي (script)`، `المستودع (repository)`. In UI strings (buttons, menus, short messages) do not gloss, except when the term is ambiguous, the project keeps the English term everywhere, or the maintainer asks. Brand and product names (Windows, Linux, macOS, Docker) stay Latin, with no gloss.
 47. Transliterate only established loanwords listed in the glossary (`إيبك`، `البروكسي` when needed). Otherwise translate.
 
 ## G. Punctuation, digits, typography
