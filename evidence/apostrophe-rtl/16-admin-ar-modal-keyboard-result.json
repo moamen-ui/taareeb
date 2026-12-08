@@ -1,0 +1,60 @@
+{
+  "label": "mine-ar",
+  "base": "http://localhost:41801",
+  "user": "arabic",
+  "steps": {
+    "pagesModalOpen": 1,
+    "pagesTrap": {
+      "presses": 30,
+      "outside": 0,
+      "samples": [
+        {
+          "tag": "BUTTON",
+          "label": "New Page",
+          "insideModal": true,
+          "modalCount": 1
+        },
+        {
+          "tag": "BUTTON",
+          "label": "Select",
+          "insideModal": true,
+          "modalCount": 1
+        },
+        {
+          "tag": "BUTTON",
+          "label": "Filter",
+          "insideModal": true,
+          "modalCount": 1
+        }
+      ]
+    },
+    "pagesEscClosed": true,
+    "articlesModalOpen": 1,
+    "editorOpen": 1,
+    "editorTrap": {
+      "presses": 40,
+      "outside": 0,
+      "samples": [
+        {
+          "tag": "BUTTON",
+          "label": "Ungrouped",
+          "insideModal": true,
+          "modalCount": 1
+        },
+        {
+          "tag": "INPUT",
+          "label": "",
+          "insideModal": true,
+          "modalCount": 1
+        },
+        {
+          "tag": "INPUT",
+          "label": "",
+          "insideModal": true,
+          "modalCount": 1
+        }
+      ]
+    },
+    "editorEscClosed": true
+  }
+}
