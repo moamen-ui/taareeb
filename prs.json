@@ -641,5 +641,10 @@
     "repo": "Tencent/BrowserSkill",
     "pr": 884,
     "what": "Arabic (ar-EG) translation of the extension UI (707 strings), six Arabic plural forms, plural-aware parity test"
+  },
+  {
+    "repo": "nexu-io/open-design",
+    "pr": 9843,
+    "what": "Arabic RTL: attachment row paging arrows and fades on the correct side"
   }
 ]
