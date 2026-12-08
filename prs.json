@@ -656,5 +656,10 @@
     "repo": "nexu-io/open-design",
     "pr": 9844,
     "what": "Arabic UI strings: complete ar.ts (1,483 strings translated, English left for brands and prompts)"
+  },
+  {
+    "repo": "nexu-io/codex-slides",
+    "pr": 12,
+    "what": "fix plugin version sync that breaks check:skill"
   }
 ]
