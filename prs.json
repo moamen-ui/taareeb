@@ -696,5 +696,10 @@
     "repo": "element-plus/element-plus",
     "pr": 25210,
     "what": "RTL fix: el-scrollbar horizontal thumb drag and track click now scroll correctly in RTL (issue 16343), with regression tests"
+  },
+  {
+    "repo": "x18n-dev/x18n",
+    "pr": 189,
+    "what": "New Arabic locale for the x18n UI (225 messages) and VS Code extension (128 strings)"
   }
 ]
