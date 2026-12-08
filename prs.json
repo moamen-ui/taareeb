@@ -626,5 +626,10 @@
     "repo": "excalidraw/excalidraw",
     "pr": 12921,
     "what": "Fix collaborator name drawn outside its badge in RTL (#6223)"
+  },
+  {
+    "repo": "tonyantony300/dashbeam",
+    "pr": 388,
+    "what": "Complete Arabic UI translation (169 missing keys + 17 untranslated)"
   }
 ]
