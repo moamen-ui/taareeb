@@ -701,5 +701,10 @@
     "repo": "x18n-dev/x18n",
     "pr": 189,
     "what": "New Arabic locale for the x18n UI (225 messages) and VS Code extension (128 strings)"
+  },
+  {
+    "repo": "swagger-api/swagger-ui",
+    "pr": 11179,
+    "what": "Accessibility fix: Authorize and Logout buttons in the auth dialog use their visible text as accessible name (WCAG 2.5.3)"
   }
 ]
