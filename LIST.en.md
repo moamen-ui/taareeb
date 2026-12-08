@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **136** pull requests: **48** merged, **84** open, **4** closed without merge.
+Total: **137** pull requests: **50** merged, **82** open, **5** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -17,6 +17,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [editor](https://github.com/mdx-editor/editor) | Translation | Arabic translation | [#1005](https://github.com/mdx-editor/editor/pull/1005) | Merged |
 | [django-jazzmin](https://github.com/farridav/django-jazzmin) | Translation | Arabic translation | [#705](https://github.com/farridav/django-jazzmin/pull/705) | Merged |
 | [PicGo](https://github.com/Molunerfinn/PicGo) | Translation | Arabic translation | [#1470](https://github.com/Molunerfinn/PicGo/pull/1470) | Merged |
+| [SingleFile](https://github.com/gildas-lormeau/SingleFile) | Translation | Arabic translation | [#2094](https://github.com/gildas-lormeau/SingleFile/pull/2094) | Merged |
 | [PicGo](https://github.com/Molunerfinn/PicGo) | RTL | RTL layout support (logical utilities, dir and lang, Arabic font) | [#1471](https://github.com/Molunerfinn/PicGo/pull/1471) | Merged |
 | [CRM](https://github.com/ChurchCRM/CRM) | RTL | RTL setup wizard (dir and isRTL stylesheet, lang follows the page locale) | [#12437](https://github.com/ChurchCRM/CRM/pull/12437) | Merged |
 | [editor](https://github.com/mdx-editor/editor) | RTL | RTL fixes: toolbar and popups direction, table cells, code block | [#1006](https://github.com/mdx-editor/editor/pull/1006) | Merged |
@@ -55,6 +56,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [pinsay-cli](https://github.com/pinsay-dev/pinsay-cli) | Docs | Arabic README (README.ar.md) and language switch line in README.md | [#1](https://github.com/pinsay-dev/pinsay-cli/pull/1) | Merged |
 | [sokuji](https://github.com/kizuna-ai-lab/sokuji) | RTL | RTL layout for Arabic: document dir from the UI language, logical spacing in the main panel footer and export menu | [#937](https://github.com/kizuna-ai-lab/sokuji/pull/937) | Merged |
 | [chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) | RTL | Arabic (ar) UI locale: 100 keys, registered like the Russian locale; translation only, no RTL layout | [#435](https://github.com/pionxzh/chatgpt-exporter/pull/435) | Merged |
+| [dashbeam](https://github.com/tonyantony300/dashbeam) | Translation | Complete Arabic UI translation (169 missing keys + 17 untranslated) | [#388](https://github.com/tonyantony300/dashbeam/pull/388) | Merged |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | Open |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | Open |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | Translation | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | Open |
@@ -70,7 +72,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [datatable](https://github.com/frappe/datatable) | Translation | Arabic translation | [#275](https://github.com/frappe/datatable/pull/275) | Open |
 | [vditor](https://github.com/Vanessa219/vditor) | Translation | Arabic translation | [#1954](https://github.com/Vanessa219/vditor/pull/1954) | Open |
 | [cat-catch](https://github.com/xifangczy/cat-catch) | Translation | Arabic translation | [#1121](https://github.com/xifangczy/cat-catch/pull/1121) | Open |
-| [SingleFile](https://github.com/gildas-lormeau/SingleFile) | Translation | Arabic translation | [#2094](https://github.com/gildas-lormeau/SingleFile/pull/2094) | Open |
 | [web-clipper](https://github.com/webclipper/web-clipper) | Translation | Arabic translation | [#1371](https://github.com/webclipper/web-clipper/pull/1371) | Open |
 | [vimium-c](https://github.com/gdh1995/vimium-c) | Docs | Arabic translation and README | [#1476](https://github.com/gdh1995/vimium-c/pull/1476) | Open |
 | [dbgate](https://github.com/dbgate/dbgate) | Translation | Arabic translation (1601 keys) | [#1651](https://github.com/dbgate/dbgate/pull/1651) | Open |
@@ -126,7 +127,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [kiss-translator](https://github.com/fishjar/kiss-translator) | Translation | Arabic interface language, phase 1 (238 strings; rest later) | [#1481](https://github.com/fishjar/kiss-translator/pull/1481) | Open |
 | [Sink](https://github.com/miantiao-me/Sink) | RTL | Arabic (ar-SA) locale with RTL layout support | [#388](https://github.com/miantiao-me/Sink/pull/388) | Open |
 | [excalidraw](https://github.com/excalidraw/excalidraw) | RTL | Fix collaborator name drawn outside its badge in RTL (#6223) | [#12921](https://github.com/excalidraw/excalidraw/pull/12921) | Open |
-| [dashbeam](https://github.com/tonyantony300/dashbeam) | Translation | Complete Arabic UI translation (169 missing keys + 17 untranslated) | [#388](https://github.com/tonyantony300/dashbeam/pull/388) | Open |
 | [echarts](https://github.com/apache/echarts) | Translation | Fix short fractional seconds (.1, .09) parsed as milliseconds in time parsing (#21911) | [#21912](https://github.com/apache/echarts/pull/21912) | Open |
 | [BrowserSkill](https://github.com/Tencent/BrowserSkill) | Translation | Arabic (ar-EG) translation of the extension UI (707 strings), six Arabic plural forms, plural-aware parity test | [#884](https://github.com/Tencent/BrowserSkill/pull/884) | Open |
 | [open-design](https://github.com/nexu-io/open-design) | RTL | Arabic RTL: attachment row paging arrows and fades on the correct side | [#9843](https://github.com/nexu-io/open-design/pull/9843) | Open |
@@ -143,5 +143,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |
 | [i18n](https://github.com/nuxt-modules/i18n) | General | Docs: recommend reactive getters for useSeoMeta | [#4245](https://github.com/nuxt-modules/i18n/pull/4245) | Closed |
+| [element-plus](https://github.com/element-plus/element-plus) | RTL | RTL fix: el-scrollbar horizontal thumb drag and track click now scroll correctly in RTL (issue 16343), with regression tests | [#25210](https://github.com/element-plus/element-plus/pull/25210) | Closed |
 
 Want to add a project to the list? See the [contributing guide](CONTRIBUTING.en.md).
