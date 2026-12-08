@@ -5,6 +5,7 @@ Run this before you submit. Every box must be true. Rule numbers point to [STYLE
 ## Before translating
 - [ ] Project's own Arabic glossary or framework catalog found and read (it wins over ours).
 - [ ] Context pack built: call site, UI element, screen, neighbour strings, concatenated fragments.
+- [ ] Locale code is ar-EG when the project lets you choose; the project's own naming wins if it already has one (67).
 - [ ] Plural support known: ICU / i18next `_two _few _many` / gettext `nplurals=6` / none (then label-first).
 - [ ] Project glossary started from [GLOSSARY.csv](GLOSSARY.csv); one term per sense (3).
 

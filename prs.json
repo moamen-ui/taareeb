@@ -616,5 +616,10 @@
     "repo": "pionxzh/chatgpt-exporter",
     "pr": 435,
     "what": "Arabic (ar) UI locale: 100 keys, registered like the Russian locale; translation only, no RTL layout"
+  },
+  {
+    "repo": "miantiao-me/Sink",
+    "pr": 388,
+    "what": "Arabic (ar-SA) locale with RTL layout support"
   }
 ]

@@ -12,6 +12,7 @@ STEP 0 - Policy gate (do this before writing any code). First, our rule: do not 
   STOP and tell me if: AI-assisted PRs are forbidden, the policy asks for "own words" or human-written text, a CLA must be signed (I sign it myself, never you), or someone already works on Arabic. Do not open anything in those cases. If an issue must come first, draft the issue text for me instead of the PR.
 
 STEP 1 - Find the i18n system. Locate how locales are registered (files, loader, language list, plural rules, date and number locales). Copy the pattern of the most recent language that was added (find its PR with git log or GitHub) so the diff is minimal and familiar to the maintainers.
+  Locale code: if the project lets you choose, name the new locale ar-EG (ar_EG, ar-EG.json), not ar-SA (STYLE-GUIDE.md rule 67). If an Arabic locale already exists or the project fixes the naming (plain ar, for example), follow the project.
 
 STEP 2 - Translation (if the project has locale files).
   - Same keys as the English source, placeholders ({{x}}, %s, {0}, tags) unchanged and in a sensible position.

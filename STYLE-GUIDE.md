@@ -125,6 +125,7 @@ Number-noun agreement (digits):
 64. Gregorian months: `يناير، فبراير، مارس، أبريل، مايو، يونيو، يوليو، أغسطس، سبتمبر، أكتوبر، نوفمبر، ديسمبر`. Days: `الأحد ... السبت`; short form drops `ال` consistently (`أحد، إثنين، ثلاثاء`).
 65. AM/PM = `ص` / `م`. Keep the source clock format (12h/24h). Relative time via the library: ✔ `منذ 5 دقائق`.
 66. Compact duration units: `ث` `د` `س` `ي` (`{n} د`); never a fixed word after a variable number (`3 يوم`).
+67. Locale code: when the project lets you choose a regional code, use `ar-EG` (`ar_EG`, `ar-EG.json`), not `ar-SA`. If the project already has an Arabic locale (`ar`, `ar-SA`, ...) or a fixed naming scheme, follow it and do not add a second one. The text stays modern standard Arabic whatever the code.
 
 ## K. Forbidden literal translations
 
