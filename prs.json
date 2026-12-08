@@ -636,5 +636,10 @@
     "repo": "apache/echarts",
     "pr": 21912,
     "what": "Fix short fractional seconds (.1, .09) parsed as milliseconds in time parsing (#21911)"
+  },
+  {
+    "repo": "Tencent/BrowserSkill",
+    "pr": 884,
+    "what": "Arabic (ar-EG) translation of the extension UI (707 strings), six Arabic plural forms, plural-aware parity test"
   }
 ]
