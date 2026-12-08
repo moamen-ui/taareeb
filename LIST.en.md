@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **127** pull requests: **47** merged, **76** open, **4** closed without merge.
+Total: **128** pull requests: **47** merged, **77** open, **4** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -130,6 +130,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [echarts](https://github.com/apache/echarts) | Translation | Fix short fractional seconds (.1, .09) parsed as milliseconds in time parsing (#21911) | [#21912](https://github.com/apache/echarts/pull/21912) | Open |
 | [BrowserSkill](https://github.com/Tencent/BrowserSkill) | Translation | Arabic (ar-EG) translation of the extension UI (707 strings), six Arabic plural forms, plural-aware parity test | [#884](https://github.com/Tencent/BrowserSkill/pull/884) | Open |
 | [open-design](https://github.com/nexu-io/open-design) | RTL | Arabic RTL: attachment row paging arrows and fades on the correct side | [#9843](https://github.com/nexu-io/open-design/pull/9843) | Open |
+| [open-design](https://github.com/nexu-io/open-design) | Translation | Arabic core docs: QUICKSTART and CONTRIBUTING (docs/i18n/*.ar.md) plus switcher and table updates; the same core-doc set other languages have | [#9842](https://github.com/nexu-io/open-design/pull/9842) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

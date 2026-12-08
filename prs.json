@@ -646,5 +646,10 @@
     "repo": "nexu-io/open-design",
     "pr": 9843,
     "what": "Arabic RTL: attachment row paging arrows and fades on the correct side"
+  },
+  {
+    "repo": "nexu-io/open-design",
+    "pr": 9842,
+    "what": "Arabic core docs: QUICKSTART and CONTRIBUTING (docs/i18n/*.ar.md) plus switcher and table updates; the same core-doc set other languages have"
   }
 ]
