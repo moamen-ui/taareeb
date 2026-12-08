@@ -611,5 +611,10 @@
     "repo": "kizuna-ai-lab/sokuji",
     "pr": 937,
     "what": "RTL layout for Arabic: document dir from the UI language, logical spacing in the main panel footer and export menu"
+  },
+  {
+    "repo": "pionxzh/chatgpt-exporter",
+    "pr": 435,
+    "what": "Arabic (ar) UI locale: 100 keys, registered like the Russian locale; translation only, no RTL layout"
   }
 ]
