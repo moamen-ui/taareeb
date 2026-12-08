@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **133** pull requests: **47** merged, **82** open, **4** closed without merge.
+Total: **134** pull requests: **48** merged, **82** open, **4** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -54,6 +54,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | General | Escape literal @ in 12 messages (en, zh, de, es, ja, pt-BR) so Vue I18n renders them; test renders all messages | [#1279](https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1279) | Merged |
 | [pinsay-cli](https://github.com/pinsay-dev/pinsay-cli) | Docs | Arabic README (README.ar.md) and language switch line in README.md | [#1](https://github.com/pinsay-dev/pinsay-cli/pull/1) | Merged |
 | [sokuji](https://github.com/kizuna-ai-lab/sokuji) | RTL | RTL layout for Arabic: document dir from the UI language, logical spacing in the main panel footer and export menu | [#937](https://github.com/kizuna-ai-lab/sokuji/pull/937) | Merged |
+| [chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) | RTL | Arabic (ar) UI locale: 100 keys, registered like the Russian locale; translation only, no RTL layout | [#435](https://github.com/pionxzh/chatgpt-exporter/pull/435) | Merged |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | Open |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | Open |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | Translation | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | Open |
@@ -123,7 +124,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [apostrophe](https://github.com/apostrophecms/apostrophe) | RTL | RTL admin UI chrome (follow-up to #5844) | [#5845](https://github.com/apostrophecms/apostrophe/pull/5845) | Open |
 | [MaterialYouNewTab](https://github.com/prem-k-r/MaterialYouNewTab) | Translation | Complete Arabic (ar_SA) locale: 86 missing keys | [#302](https://github.com/prem-k-r/MaterialYouNewTab/pull/302) | Open |
 | [kiss-translator](https://github.com/fishjar/kiss-translator) | Translation | Arabic interface language, phase 1 (238 strings; rest later) | [#1481](https://github.com/fishjar/kiss-translator/pull/1481) | Open |
-| [chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) | RTL | Arabic (ar) UI locale: 100 keys, registered like the Russian locale; translation only, no RTL layout | [#435](https://github.com/pionxzh/chatgpt-exporter/pull/435) | Open |
 | [Sink](https://github.com/miantiao-me/Sink) | RTL | Arabic (ar-SA) locale with RTL layout support | [#388](https://github.com/miantiao-me/Sink/pull/388) | Open |
 | [excalidraw](https://github.com/excalidraw/excalidraw) | RTL | Fix collaborator name drawn outside its badge in RTL (#6223) | [#12921](https://github.com/excalidraw/excalidraw/pull/12921) | Open |
 | [dashbeam](https://github.com/tonyantony300/dashbeam) | Translation | Complete Arabic UI translation (169 missing keys + 17 untranslated) | [#388](https://github.com/tonyantony300/dashbeam/pull/388) | Open |
@@ -136,6 +136,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [html-video](https://github.com/nexu-io/html-video) | RTL | Arabic UI locale (222 keys) with live dir=rtl switching and logical CSS for the studio layout | [#100](https://github.com/nexu-io/html-video/pull/100) | Open |
 | [openmotion](https://github.com/nexu-io/openmotion) | Docs | Arabic README translation (docs/README.ar.md) with switchers and README check lists updated | [#1347](https://github.com/nexu-io/openmotion/pull/1347) | Open |
 | [hermes-agent](https://github.com/NousResearch/hermes-agent) | RTL | Fix RTL titlebar reservations so the Settings button stays clickable in Arabic (#136275) | [#166249](https://github.com/NousResearch/hermes-agent/pull/166249) | Open |
+| [RapidRAW](https://github.com/CyberTimon/RapidRAW) | Translation | Arabic interface translation (ar-EG, 2,961 keys with six plural forms) and language picker entry | [#2431](https://github.com/CyberTimon/RapidRAW/pull/2431) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

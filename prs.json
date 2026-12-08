@@ -676,5 +676,10 @@
     "repo": "NousResearch/hermes-agent",
     "pr": 166249,
     "what": "Fix RTL titlebar reservations so the Settings button stays clickable in Arabic (#136275)"
+  },
+  {
+    "repo": "CyberTimon/RapidRAW",
+    "pr": 2431,
+    "what": "Arabic interface translation (ar-EG, 2,961 keys with six plural forms) and language picker entry"
   }
 ]
