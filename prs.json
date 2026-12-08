@@ -651,5 +651,10 @@
     "repo": "nexu-io/open-design",
     "pr": 9842,
     "what": "Arabic core docs: QUICKSTART and CONTRIBUTING (docs/i18n/*.ar.md) plus switcher and table updates; the same core-doc set other languages have"
+  },
+  {
+    "repo": "nexu-io/open-design",
+    "pr": 9844,
+    "what": "Arabic UI strings: complete ar.ts (1,483 strings translated, English left for brands and prompts)"
   }
 ]

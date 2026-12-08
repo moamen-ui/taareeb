@@ -1,0 +1,14 @@
+PR: https://github.com/nexu-io/open-design/pull/9844 (feat(i18n): complete Arabic UI translation)
+Change: apps/web/src/i18n/locales/ar.ts only, 1,483 strings translated, no keys or placeholders changed.
+
+Ran:
+- pnpm i18n:check: passed
+- pnpm typecheck: no TypeScript errors in the web workspace (run in background, log checked)
+- vitest apps/web tests/i18n/locales.test.ts and content.test.ts: 29 of 29 passed
+- key and placeholder parity script: same key sets, 0 placeholder mismatches
+
+Not run or not verified:
+- native-speaker review of the Arabic wording (requested in the PR)
+- running the app in Arabic and before/after screenshots
+- tests/i18n/detect-initial-locale.test.ts: 9 failures from window.localStorage undefined in the local environment (Node 26; repo expects Node 24)
+- full web test suite: many unrelated failures in the broad run; not compared with main
