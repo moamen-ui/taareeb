@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **122** pull requests: **44** merged, **74** open, **4** closed without merge.
+Total: **123** pull requests: **47** merged, **72** open, **4** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -28,6 +28,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | Translation | Arabic translation (1502 strings) | [#4885](https://github.com/dgtlmoon/changedetection.io/pull/4885) | Merged |
 | [Wox](https://github.com/Wox-launcher/Wox) | Translation | Arabic language pack (3,758 keys) | [#4783](https://github.com/Wox-launcher/Wox/pull/4783) | Merged |
 | [clash-party](https://github.com/mihomo-party-org/clash-party) | Translation | Arabic translation (921 keys) | [#2341](https://github.com/mihomo-party-org/clash-party/pull/2341) | Merged |
+| [vue-vben-admin](https://github.com/vbenjs/vue-vben-admin) | Translation | Arabic language pack and font stack | [#8547](https://github.com/vbenjs/vue-vben-admin/pull/8547) | Merged |
 | [PicGo-Core](https://github.com/PicGo/PicGo-Core) | Translation | Arabic translation for the CLI and upload messages | [#211](https://github.com/PicGo/PicGo-Core/pull/211) | Merged |
 | [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | RTL | RTL follow-ups and Arabic font | [#4895](https://github.com/dgtlmoon/changedetection.io/pull/4895) | Merged |
 | [PicGo](https://github.com/Molunerfinn/PicGo) | RTL | RTL: DirectionProvider and LTR URL/key fields | [#1472](https://github.com/Molunerfinn/PicGo/pull/1472) | Merged |
@@ -48,9 +49,11 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | RTL | Arabic RTL layout for the UI (follow-up to #2005): translated status labels, source input follows its text direction | [#2006](https://github.com/nextai-translator/nextai-translator/pull/2006) | Merged |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | General | Keep the options page Save bar from covering the settings | [#2007](https://github.com/nextai-translator/nextai-translator/pull/2007) | Merged |
 | [React95](https://github.com/React95/React95) | General | Stop emitting rainbow-sprinkles internal type paths | [#638](https://github.com/React95/React95/pull/638) | Merged |
+| [redoc](https://github.com/Redocly/redoc) | General | Expose expanded state on nested field toggles (a11y) | [#2917](https://github.com/Redocly/redoc/pull/2917) | Merged |
 | [docs](https://github.com/suitenumerique/docs) | General | Explain that Ctrl/Cmd+S saves automatically | [#3110](https://github.com/suitenumerique/docs/pull/3110) | Merged |
 | [cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | General | Escape literal @ in 12 messages (en, zh, de, es, ja, pt-BR) so Vue I18n renders them; test renders all messages | [#1279](https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1279) | Merged |
 | [pinsay-cli](https://github.com/pinsay-dev/pinsay-cli) | Docs | Arabic README (README.ar.md) and language switch line in README.md | [#1](https://github.com/pinsay-dev/pinsay-cli/pull/1) | Merged |
+| [sokuji](https://github.com/kizuna-ai-lab/sokuji) | RTL | RTL layout for Arabic: document dir from the UI language, logical spacing in the main panel footer and export menu | [#937](https://github.com/kizuna-ai-lab/sokuji/pull/937) | Merged |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | Open |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | Open |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | Translation | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | Open |
@@ -75,7 +78,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [nocobase](https://github.com/nocobase/nocobase) | Translation | Arabic locale for v3 (language switcher, audit labels) | [#11854](https://github.com/nocobase/nocobase/pull/11854) | Open |
 | [FastGPT](https://github.com/labring/FastGPT) | Translation | Arabic translation (6,721 keys) | [#8710](https://github.com/labring/FastGPT/pull/8710) | Open |
 | [evershop](https://github.com/evershopcommerce/evershop) | Translation | Arabic translation (e-commerce) | [#1266](https://github.com/evershopcommerce/evershop/pull/1266) | Open |
-| [vue-vben-admin](https://github.com/vbenjs/vue-vben-admin) | Translation | Arabic language pack and font stack | [#8547](https://github.com/vbenjs/vue-vben-admin/pull/8547) | Open |
 | [padloc](https://github.com/padloc/padloc) | Translation | Arabic translation (password manager) | [#835](https://github.com/padloc/padloc/pull/835) | Open |
 | [ant-design-pro](https://github.com/ant-design/ant-design-pro) | RTL | Arabic locale with RTL layout and font | [#11998](https://github.com/ant-design/ant-design-pro/pull/11998) | Open |
 | [Lepton](https://github.com/hackjutsu/Lepton) | Translation | Arabic interface locale (ar.js, 167 keys, registered + tests + docs) | [#704](https://github.com/hackjutsu/Lepton/pull/704) | Open |
@@ -109,7 +111,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [shadcn-vue](https://github.com/unovue/shadcn-vue) | RTL | RTL fix: logical sides for sidebar and mobile sheet | [#2041](https://github.com/unovue/shadcn-vue/pull/2041) | Open |
 | [ar.react.dev](https://github.com/reactjs/ar.react.dev) | Translation | Arabic translation: Sharing State Between Components (learn page) | [#693](https://github.com/reactjs/ar.react.dev/pull/693) | Open |
 | [WeWorker](https://github.com/WeWorker/WeWorker) | General | Reset exploration endpoint when switching providers | [#475](https://github.com/WeWorker/WeWorker/pull/475) | Open |
-| [redoc](https://github.com/Redocly/redoc) | General | Expose expanded state on nested field toggles (a11y) | [#2917](https://github.com/Redocly/redoc/pull/2917) | Open |
 | [kana-dojo](https://github.com/lingdojo/kana-dojo) | General | Fix relative links in .github docs | [#34971](https://github.com/lingdojo/kana-dojo/pull/34971) | Open |
 | [AionUi](https://github.com/iOfficeAI/AionUi) | RTL | Arabic (ar-SA) locale and RTL layout | [#4408](https://github.com/iOfficeAI/AionUi/pull/4408) | Open |
 | [cairo](https://github.com/cairophp/cairo) | Docs | Arabic README (README.ar.md) with RTL render check | [#158](https://github.com/cairophp/cairo/pull/158) | Open |
@@ -122,9 +123,9 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [apostrophe](https://github.com/apostrophecms/apostrophe) | RTL | RTL admin UI chrome (follow-up to #5844) | [#5845](https://github.com/apostrophecms/apostrophe/pull/5845) | Open |
 | [MaterialYouNewTab](https://github.com/prem-k-r/MaterialYouNewTab) | Translation | Complete Arabic (ar_SA) locale: 86 missing keys | [#302](https://github.com/prem-k-r/MaterialYouNewTab/pull/302) | Open |
 | [kiss-translator](https://github.com/fishjar/kiss-translator) | Translation | Arabic interface language, phase 1 (238 strings; rest later) | [#1481](https://github.com/fishjar/kiss-translator/pull/1481) | Open |
-| [sokuji](https://github.com/kizuna-ai-lab/sokuji) | RTL | RTL layout for Arabic: document dir from the UI language, logical spacing in the main panel footer and export menu | [#937](https://github.com/kizuna-ai-lab/sokuji/pull/937) | Open |
 | [chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) | RTL | Arabic (ar) UI locale: 100 keys, registered like the Russian locale; translation only, no RTL layout | [#435](https://github.com/pionxzh/chatgpt-exporter/pull/435) | Open |
 | [Sink](https://github.com/miantiao-me/Sink) | RTL | Arabic (ar-SA) locale with RTL layout support | [#388](https://github.com/miantiao-me/Sink/pull/388) | Open |
+| [excalidraw](https://github.com/excalidraw/excalidraw) | RTL | Fix collaborator name drawn outside its badge in RTL (#6223) | [#12921](https://github.com/excalidraw/excalidraw/pull/12921) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

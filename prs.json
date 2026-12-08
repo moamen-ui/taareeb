@@ -621,5 +621,10 @@
     "repo": "miantiao-me/Sink",
     "pr": 388,
     "what": "Arabic (ar-SA) locale with RTL layout support"
+  },
+  {
+    "repo": "excalidraw/excalidraw",
+    "pr": 12921,
+    "what": "Fix collaborator name drawn outside its badge in RTL (#6223)"
   }
 ]
