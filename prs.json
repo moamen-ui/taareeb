@@ -671,5 +671,10 @@
     "repo": "nexu-io/openmotion",
     "pr": 1347,
     "what": "Arabic README translation (docs/README.ar.md) with switchers and README check lists updated"
+  },
+  {
+    "repo": "NousResearch/hermes-agent",
+    "pr": 166249,
+    "what": "Fix RTL titlebar reservations so the Settings button stays clickable in Arabic (#136275)"
   }
 ]
