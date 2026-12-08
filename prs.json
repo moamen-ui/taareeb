@@ -661,5 +661,10 @@
     "repo": "nexu-io/codex-slides",
     "pr": 12,
     "what": "fix plugin version sync that breaks check:skill"
+  },
+  {
+    "repo": "nexu-io/html-video",
+    "pr": 100,
+    "what": "Arabic UI locale (222 keys) with live dir=rtl switching and logical CSS for the studio layout"
   }
 ]
