@@ -601,5 +601,10 @@
     "repo": "prem-k-r/MaterialYouNewTab",
     "pr": 302,
     "what": "Complete Arabic (ar_SA) locale: 86 missing keys"
+  },
+  {
+    "repo": "fishjar/kiss-translator",
+    "pr": 1481,
+    "what": "Arabic interface language, phase 1 (238 strings; rest later)"
   }
 ]
