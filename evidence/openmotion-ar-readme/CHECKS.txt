@@ -1,0 +1,13 @@
+nexu-io/openmotion PR #1347: docs(i18n): add Arabic README
+Branch: moamen-ui/openmotion:docs/arabic-readme
+
+Checks run locally (text output, no screenshots: the change is Markdown only):
+- ci-scope.mjs --check-docs over README.md, README.zh-CN.md, docs/README.md,
+  docs/README.ja.md, docs/README.zh-CN.md, docs/README.ar.md: exit 0
+  (checkDocument: 185 local references in docs/README.ar.md, all present)
+- structure vs README.md: headings 38/38, code blocks 10/10 identical,
+  HTML ids 56/56, table rows 91/91, in-page anchors identical
+- git diff --check: clean
+
+NOT run: npm run check, Studio tests/build, full check-readme-resources.mjs
+(needs LFS media), GitHub rendering check in RTL (not yet looked at).

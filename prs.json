@@ -666,5 +666,10 @@
     "repo": "nexu-io/html-video",
     "pr": 100,
     "what": "Arabic UI locale (222 keys) with live dir=rtl switching and logical CSS for the studio layout"
+  },
+  {
+    "repo": "nexu-io/openmotion",
+    "pr": 1347,
+    "what": "Arabic README translation (docs/README.ar.md) with switchers and README check lists updated"
   }
 ]
