@@ -706,5 +706,10 @@
     "repo": "swagger-api/swagger-ui",
     "pr": 11179,
     "what": "Accessibility fix: Authorize and Logout buttons in the auth dialog use their visible text as accessible name (WCAG 2.5.3)"
+  },
+  {
+    "repo": "EutropicAI/Final2x",
+    "pr": 736,
+    "what": "Arabic UI locale (24 strings) + dir=auto for the mixed-direction precision tooltip"
   }
 ]

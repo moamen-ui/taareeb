@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **139** طلبُ دمجٍ (PR): **50** مدموج، و**84** مفتوح، و**5** مغلقٌ دون دمج.
+الإجمالي: **140** طلبُ دمجٍ (PR): **51** مدموج، و**84** مفتوح، و**5** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -54,6 +54,7 @@
 | [docs](https://github.com/suitenumerique/docs) | عام | Explain that Ctrl/Cmd+S saves automatically | [#3110](https://github.com/suitenumerique/docs/pull/3110) | مدموج |
 | [cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | عام | Escape literal @ in 12 messages (en, zh, de, es, ja, pt-BR) so Vue I18n renders them; test renders all messages | [#1279](https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1279) | مدموج |
 | [pinsay-cli](https://github.com/pinsay-dev/pinsay-cli) | توثيق | Arabic README (README.ar.md) and language switch line in README.md | [#1](https://github.com/pinsay-dev/pinsay-cli/pull/1) | مدموج |
+| [hextra](https://github.com/imfing/hextra) | توثيق | README.ar.md Arabic README translation + Arabic entry in the language switcher of all READMEs (follows #1074) | [#1079](https://github.com/imfing/hextra/pull/1079) | مدموج |
 | [sokuji](https://github.com/kizuna-ai-lab/sokuji) | دعم RTL | RTL layout for Arabic: document dir from the UI language, logical spacing in the main panel footer and export menu | [#937](https://github.com/kizuna-ai-lab/sokuji/pull/937) | مدموج |
 | [chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) | دعم RTL | Arabic (ar) UI locale: 100 keys, registered like the Russian locale; translation only, no RTL layout | [#435](https://github.com/pionxzh/chatgpt-exporter/pull/435) | مدموج |
 | [dashbeam](https://github.com/tonyantony300/dashbeam) | ترجمة | Complete Arabic UI translation (169 missing keys + 17 untranslated) | [#388](https://github.com/tonyantony300/dashbeam/pull/388) | مدموج |
@@ -119,7 +120,6 @@
 | [docs](https://github.com/cairophp/docs) | عام | Site: a folder of pages per language, English as the fallback (general, locale support) | [#106](https://github.com/cairophp/docs/pull/106) | مفتوح |
 | [docs](https://github.com/cairophp/docs) | ترجمة | Arabic: the whole docs site, all 62 pages in Arabic (MSA, RTL, Noto Sans Arabic, inline code LTR); draft, depends on #106 | [#107](https://github.com/cairophp/docs/pull/107) | مفتوح |
 | [tolaria](https://github.com/refactoringhq/tolaria) | ترجمة | Arabic (ar) UI locale: 1,589 keys, registry, BlockNote dictionary, tests | [#1384](https://github.com/refactoringhq/tolaria/pull/1384) | مفتوح |
-| [hextra](https://github.com/imfing/hextra) | توثيق | README.ar.md Arabic README translation + Arabic entry in the language switcher of all READMEs (follows #1074) | [#1079](https://github.com/imfing/hextra/pull/1079) | مفتوح |
 | [hextra](https://github.com/imfing/hextra) | دعم RTL | logical Tailwind utilities (ms/me/ps/pe/start/end, border-s, text-start) replace physical and ltr/rtl pairs for RTL; LTR unchanged (follows #1074) | [#1080](https://github.com/imfing/hextra/pull/1080) | مفتوح |
 | [lektor](https://github.com/lektor/lektor) | ترجمة | Arabic admin UI translation | [#1311](https://github.com/lektor/lektor/pull/1311) | مفتوح |
 | [apostrophe](https://github.com/apostrophecms/apostrophe) | دعم RTL | RTL admin UI chrome (follow-up to #5844) | [#5845](https://github.com/apostrophecms/apostrophe/pull/5845) | مفتوح |
@@ -141,6 +141,7 @@
 | [ComfyUI-Lora-Manager](https://github.com/willmiao/ComfyUI-Lora-Manager) | ترجمة | New Arabic UI locale: 2,676 strings, language registered in the settings select | [#1257](https://github.com/willmiao/ComfyUI-Lora-Manager/pull/1257) | مفتوح |
 | [x18n](https://github.com/x18n-dev/x18n) | ترجمة | New Arabic locale for the x18n UI (225 messages) and VS Code extension (128 strings) | [#189](https://github.com/x18n-dev/x18n/pull/189) | مفتوح |
 | [swagger-ui](https://github.com/swagger-api/swagger-ui) | ترجمة | Accessibility fix: Authorize and Logout buttons in the auth dialog use their visible text as accessible name (WCAG 2.5.3) | [#11179](https://github.com/swagger-api/swagger-ui/pull/11179) | مفتوح |
+| [Final2x](https://github.com/EutropicAI/Final2x) | دعم RTL | Arabic UI locale (24 strings) + dir=auto for the mixed-direction precision tooltip | [#736](https://github.com/EutropicAI/Final2x/pull/736) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |

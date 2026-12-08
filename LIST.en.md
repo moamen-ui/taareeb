@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **139** pull requests: **50** merged, **84** open, **5** closed without merge.
+Total: **140** pull requests: **51** merged, **84** open, **5** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -54,6 +54,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [docs](https://github.com/suitenumerique/docs) | General | Explain that Ctrl/Cmd+S saves automatically | [#3110](https://github.com/suitenumerique/docs/pull/3110) | Merged |
 | [cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | General | Escape literal @ in 12 messages (en, zh, de, es, ja, pt-BR) so Vue I18n renders them; test renders all messages | [#1279](https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1279) | Merged |
 | [pinsay-cli](https://github.com/pinsay-dev/pinsay-cli) | Docs | Arabic README (README.ar.md) and language switch line in README.md | [#1](https://github.com/pinsay-dev/pinsay-cli/pull/1) | Merged |
+| [hextra](https://github.com/imfing/hextra) | Docs | README.ar.md Arabic README translation + Arabic entry in the language switcher of all READMEs (follows #1074) | [#1079](https://github.com/imfing/hextra/pull/1079) | Merged |
 | [sokuji](https://github.com/kizuna-ai-lab/sokuji) | RTL | RTL layout for Arabic: document dir from the UI language, logical spacing in the main panel footer and export menu | [#937](https://github.com/kizuna-ai-lab/sokuji/pull/937) | Merged |
 | [chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) | RTL | Arabic (ar) UI locale: 100 keys, registered like the Russian locale; translation only, no RTL layout | [#435](https://github.com/pionxzh/chatgpt-exporter/pull/435) | Merged |
 | [dashbeam](https://github.com/tonyantony300/dashbeam) | Translation | Complete Arabic UI translation (169 missing keys + 17 untranslated) | [#388](https://github.com/tonyantony300/dashbeam/pull/388) | Merged |
@@ -119,7 +120,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [docs](https://github.com/cairophp/docs) | General | Site: a folder of pages per language, English as the fallback (general, locale support) | [#106](https://github.com/cairophp/docs/pull/106) | Open |
 | [docs](https://github.com/cairophp/docs) | Translation | Arabic: the whole docs site, all 62 pages in Arabic (MSA, RTL, Noto Sans Arabic, inline code LTR); draft, depends on #106 | [#107](https://github.com/cairophp/docs/pull/107) | Open |
 | [tolaria](https://github.com/refactoringhq/tolaria) | Translation | Arabic (ar) UI locale: 1,589 keys, registry, BlockNote dictionary, tests | [#1384](https://github.com/refactoringhq/tolaria/pull/1384) | Open |
-| [hextra](https://github.com/imfing/hextra) | Docs | README.ar.md Arabic README translation + Arabic entry in the language switcher of all READMEs (follows #1074) | [#1079](https://github.com/imfing/hextra/pull/1079) | Open |
 | [hextra](https://github.com/imfing/hextra) | RTL | logical Tailwind utilities (ms/me/ps/pe/start/end, border-s, text-start) replace physical and ltr/rtl pairs for RTL; LTR unchanged (follows #1074) | [#1080](https://github.com/imfing/hextra/pull/1080) | Open |
 | [lektor](https://github.com/lektor/lektor) | Translation | Arabic admin UI translation | [#1311](https://github.com/lektor/lektor/pull/1311) | Open |
 | [apostrophe](https://github.com/apostrophecms/apostrophe) | RTL | RTL admin UI chrome (follow-up to #5844) | [#5845](https://github.com/apostrophecms/apostrophe/pull/5845) | Open |
@@ -141,6 +141,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [ComfyUI-Lora-Manager](https://github.com/willmiao/ComfyUI-Lora-Manager) | Translation | New Arabic UI locale: 2,676 strings, language registered in the settings select | [#1257](https://github.com/willmiao/ComfyUI-Lora-Manager/pull/1257) | Open |
 | [x18n](https://github.com/x18n-dev/x18n) | Translation | New Arabic locale for the x18n UI (225 messages) and VS Code extension (128 strings) | [#189](https://github.com/x18n-dev/x18n/pull/189) | Open |
 | [swagger-ui](https://github.com/swagger-api/swagger-ui) | Translation | Accessibility fix: Authorize and Logout buttons in the auth dialog use their visible text as accessible name (WCAG 2.5.3) | [#11179](https://github.com/swagger-api/swagger-ui/pull/11179) | Open |
+| [Final2x](https://github.com/EutropicAI/Final2x) | RTL | Arabic UI locale (24 strings) + dir=auto for the mixed-direction precision tooltip | [#736](https://github.com/EutropicAI/Final2x/pull/736) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |
