@@ -1,0 +1,48 @@
+import { type MockBackendFixture, setupMockBackend, waitForAppReady } from './fixtures'
+import { test } from './test'
+
+const OUT = process.env.REPRO_OUT || '/tmp'
+
+for (const [i, lang] of ['en', 'ar', 'ar'].entries()) {
+  test(`titlebar header geometry ${i} (${lang})`, async () => {
+    test.setTimeout(400_000)
+    const fixture: MockBackendFixture = await setupMockBackend({ extraDisplayConfig: `language: ${lang}` })
+    try {
+      await waitForAppReady(fixture, 200_000)
+      const page = fixture.page
+      await page.evaluate(async () => {
+        const values = { 'hermes.desktop.agentShell.v1': 'false', 'hermes.desktop.interfaceMode.v1': null }
+        await (window as any).hermesDesktop.uiPreferences.write({ values })
+        localStorage.setItem('hermes.desktop.agentShell.v1', 'false')
+        localStorage.removeItem('hermes.desktop.interfaceMode.v1')
+        location.hash = '#/'
+      })
+      await page.reload()
+      await waitForAppReady(fixture, 200_000)
+      await page.waitForTimeout(2500)
+      const info = await page.evaluate(() => {
+        const r = (el: Element | null) => {
+          if (!el) return null
+          const b = el.getBoundingClientRect()
+          return { l: Math.round(b.left), r: Math.round(b.right) }
+        }
+        const right = document.querySelector('[data-titlebar-cluster="right"]')
+        const left = document.querySelector('[data-titlebar-cluster="left"]')
+        const headers = [...document.querySelectorAll('[data-panel-header]')]
+          .filter(h => h.getBoundingClientRect().width > 0)
+          .map(h => ({
+            header: r(h),
+            drag: [...h.querySelectorAll('[data-window-drag-handle]')].map(d => r(d)),
+            spacers: [...h.children].filter(c => c.getAttribute('aria-hidden') === 'true').map(c => r(c))
+          }))
+        const buttons = right ? [...right.querySelectorAll('button')].map(b => ({ label: b.getAttribute('aria-label'), rect: r(b) })) : []
+        return { dir: document.documentElement.dir, width: innerWidth, left: r(left), right: r(right), buttons, headers }
+      })
+      console.log(`RESULT ${lang} ` + JSON.stringify(info))
+      await page.screenshot({ path: `${OUT}/${i}-${lang}-full.png` })
+      await page.screenshot({ path: `${OUT}/${i}-${lang}-titlebar.png`, clip: { x: 0, y: 0, width: info.width, height: 60 } })
+    } finally {
+      await fixture.cleanup()
+    }
+  })
+}
