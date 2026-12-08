@@ -681,5 +681,10 @@
     "repo": "CyberTimon/RapidRAW",
     "pr": 2431,
     "what": "Arabic interface translation (ar-EG, 2,961 keys with six plural forms) and language picker entry"
+  },
+  {
+    "repo": "nolimits4web/swiper",
+    "pr": 8292,
+    "what": "RTL fix: mousewheel with loop and freeMode no longer jumps when slides are moved (issue 7797), with regression test"
   }
 ]
