@@ -596,5 +596,10 @@
     "repo": "apostrophecms/apostrophe",
     "pr": 5845,
     "what": "RTL admin UI chrome (follow-up to #5844)"
+  },
+  {
+    "repo": "prem-k-r/MaterialYouNewTab",
+    "pr": 302,
+    "what": "Complete Arabic (ar_SA) locale: 86 missing keys"
   }
 ]

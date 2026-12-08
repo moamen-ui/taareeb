@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **117** pull requests: **41** merged, **72** open, **4** closed without merge.
+Total: **118** pull requests: **41** merged, **73** open, **4** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -120,6 +120,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [hextra](https://github.com/imfing/hextra) | RTL | logical Tailwind utilities (ms/me/ps/pe/start/end, border-s, text-start) replace physical and ltr/rtl pairs for RTL; LTR unchanged (follows #1074) | [#1080](https://github.com/imfing/hextra/pull/1080) | Open |
 | [lektor](https://github.com/lektor/lektor) | Translation | Arabic admin UI translation | [#1311](https://github.com/lektor/lektor/pull/1311) | Open |
 | [apostrophe](https://github.com/apostrophecms/apostrophe) | RTL | RTL admin UI chrome (follow-up to #5844) | [#5845](https://github.com/apostrophecms/apostrophe/pull/5845) | Open |
+| [MaterialYouNewTab](https://github.com/prem-k-r/MaterialYouNewTab) | Translation | Complete Arabic (ar_SA) locale: 86 missing keys | [#302](https://github.com/prem-k-r/MaterialYouNewTab/pull/302) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |
