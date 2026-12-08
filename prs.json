@@ -631,5 +631,10 @@
     "repo": "tonyantony300/dashbeam",
     "pr": 388,
     "what": "Complete Arabic UI translation (169 missing keys + 17 untranslated)"
+  },
+  {
+    "repo": "apache/echarts",
+    "pr": 21912,
+    "what": "Fix short fractional seconds (.1, .09) parsed as milliseconds in time parsing (#21911)"
   }
 ]
