@@ -686,5 +686,10 @@
     "repo": "nolimits4web/swiper",
     "pr": 8292,
     "what": "RTL fix: mousewheel with loop and freeMode no longer jumps when slides are moved (issue 7797), with regression test"
+  },
+  {
+    "repo": "willmiao/ComfyUI-Lora-Manager",
+    "pr": 1257,
+    "what": "New Arabic UI locale: 2,676 strings, language registered in the settings select"
   }
 ]
