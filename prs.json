@@ -731,5 +731,10 @@
     "repo": "buefy/buefy",
     "pr": 4423,
     "what": "Fix Taginput adding a tag twice on Tab with allow-duplicates (#4378)"
+  },
+  {
+    "repo": "drl990114/MarkFlowy",
+    "pr": 1329,
+    "what": "Arabic localization (ar-EG): 1,335 desktop + 67 editor strings"
   }
 ]
