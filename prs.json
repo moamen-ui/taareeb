@@ -746,5 +746,10 @@
     "repo": "vega/vega",
     "pr": 4449,
     "what": "Fix crossfilter reinit on modify-only changesets (stale filtered points, #4448)"
+  },
+  {
+    "repo": "labring/FastGPT",
+    "pr": 8838,
+    "what": "Arabic README (README_ar.md) and language-switcher link in all README files"
   }
 ]
