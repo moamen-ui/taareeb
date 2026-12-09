@@ -761,5 +761,10 @@
     "repo": "gridstack/gridstack.js",
     "pr": 3488,
     "what": "fix: updateOptions() ignores stale children during a drag/resize, so wrapper re-renders no longer snap the item back (#3474)"
+  },
+  {
+    "repo": "jhaals/yopass",
+    "pr": 4318,
+    "what": "Arabic UI translation (289 strings, six plural forms) on the existing RTL support"
   }
 ]
