@@ -756,5 +756,10 @@
     "repo": "HuLaSpark/HuLa",
     "pr": 554,
     "what": "new Arabic UI locale (ar-EG): 1,464 strings, language pickers, auto-detect, Naive UI and dayjs locales"
+  },
+  {
+    "repo": "gridstack/gridstack.js",
+    "pr": 3488,
+    "what": "fix: updateOptions() ignores stale children during a drag/resize, so wrapper re-renders no longer snap the item back (#3474)"
   }
 ]
