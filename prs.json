@@ -736,5 +736,10 @@
     "repo": "drl990114/MarkFlowy",
     "pr": 1329,
     "what": "Arabic localization (ar-EG): 1,335 desktop + 67 editor strings"
+  },
+  {
+    "repo": "julyx10/lap",
+    "pr": 645,
+    "what": "Arabic UI locale ar (1,499 strings, all keys)"
   }
 ]
