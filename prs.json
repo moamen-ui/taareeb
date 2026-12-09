@@ -766,5 +766,10 @@
     "repo": "jhaals/yopass",
     "pr": 4318,
     "what": "Arabic UI translation (289 strings, six plural forms) on the existing RTL support"
+  },
+  {
+    "repo": "harehare/mq",
+    "pr": 3164,
+    "what": "Streaming mode (mq --stream) reports invalid UTF-8 input with the same byte offset and hint as normal file and stdin input"
   }
 ]
