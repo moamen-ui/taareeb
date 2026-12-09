@@ -721,5 +721,10 @@
     "repo": "smithyhq/sqladmin",
     "pr": 1190,
     "what": "Arabic admin UI translation (60 gettext strings, ar catalog + tests)"
+  },
+  {
+    "repo": "gamosoft/NoteDiscovery",
+    "pr": 356,
+    "what": "Arabic UI locale ar-EG (296 strings, all keys)"
   }
 ]
