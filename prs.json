@@ -811,5 +811,10 @@
     "repo": "pinsay-dev/pinsay-docs",
     "pr": 1,
     "what": "Arabic translation of all docs pages (ar/)"
+  },
+  {
+    "repo": "twbs/bootstrap",
+    "pr": 43629,
+    "what": "Fix .grid-cols-subgrid on .grid: a query container cannot be a subgrid"
   }
 ]
