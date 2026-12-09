@@ -726,5 +726,10 @@
     "repo": "gamosoft/NoteDiscovery",
     "pr": 356,
     "what": "Arabic UI locale ar-EG (296 strings, all keys)"
+  },
+  {
+    "repo": "buefy/buefy",
+    "pr": 4423,
+    "what": "Fix Taginput adding a tag twice on Tab with allow-duplicates (#4378)"
   }
 ]
