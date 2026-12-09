@@ -791,5 +791,10 @@
     "repo": "mudkipme/MoeMemosAndroid",
     "pr": 431,
     "what": "Arabic UI translation (186 strings) + language picker entry"
+  },
+  {
+    "repo": "unovue/reka-ui",
+    "pr": 3617,
+    "what": "Fix Dialog scroll lock when html or body has CSS containment"
   }
 ]
