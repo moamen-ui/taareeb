@@ -826,5 +826,10 @@
     "repo": "ChatGPTBox-dev/chatGPTBox",
     "pr": 1163,
     "what": "Arabic UI locale (177 strings) for the ChatGPTBox browser extension"
+  },
+  {
+    "repo": "plotly/dash",
+    "pr": 4261,
+    "what": "Fix moved components with ids ignoring setProps after a Patch delete (regression in 4.5.0)"
   }
 ]

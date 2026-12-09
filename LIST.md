@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **163** طلبُ دمجٍ (PR): **60** مدموج، و**98** مفتوح، و**5** مغلقٌ دون دمج.
+الإجمالي: **164** طلبُ دمجٍ (PR): **60** مدموج، و**99** مفتوح، و**5** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -165,6 +165,7 @@
 | [bootstrap](https://github.com/twbs/bootstrap) | ترجمة | Fix .grid-cols-subgrid on .grid: a query container cannot be a subgrid | [#43629](https://github.com/twbs/bootstrap/pull/43629) | مفتوح |
 | [obsidian-yolo](https://github.com/Lapis0x0/obsidian-yolo) | ترجمة | Arabic UI translation (ar), 2,193 strings | [#678](https://github.com/Lapis0x0/obsidian-yolo/pull/678) | مفتوح |
 | [chatGPTBox](https://github.com/ChatGPTBox-dev/chatGPTBox) | ترجمة | Arabic UI locale (177 strings) for the ChatGPTBox browser extension | [#1163](https://github.com/ChatGPTBox-dev/chatGPTBox/pull/1163) | مفتوح |
+| [dash](https://github.com/plotly/dash) | ترجمة | Fix moved components with ids ignoring setProps after a Patch delete (regression in 4.5.0) | [#4261](https://github.com/plotly/dash/pull/4261) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |
