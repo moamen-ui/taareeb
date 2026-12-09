@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **153** طلبُ دمجٍ (PR): **56** مدموج، و**92** مفتوح، و**5** مغلقٌ دون دمج.
+الإجمالي: **154** طلبُ دمجٍ (PR): **56** مدموج، و**93** مفتوح، و**5** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -155,6 +155,7 @@
 | [gridstack.js](https://github.com/gridstack/gridstack.js) | ترجمة | fix: updateOptions() ignores stale children during a drag/resize, so wrapper re-renders no longer snap the item back (#3474) | [#3488](https://github.com/gridstack/gridstack.js/pull/3488) | مفتوح |
 | [yopass](https://github.com/jhaals/yopass) | دعم RTL | Arabic UI translation (289 strings, six plural forms) on the existing RTL support | [#4318](https://github.com/jhaals/yopass/pull/4318) | مفتوح |
 | [open-codesign](https://github.com/OpenCoworkAI/open-codesign) | ترجمة | Adds Arabic (ar-EG) UI locale with six plural forms, language picker entry, and key-parity tests. | [#591](https://github.com/OpenCoworkAI/open-codesign/pull/591) | مفتوح |
+| [ifme](https://github.com/ifmeorg/ifme) | دعم RTL | Arabic UI locale (ar) with RTL layout for the if-me mental health app | [#2583](https://github.com/ifmeorg/ifme/pull/2583) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |

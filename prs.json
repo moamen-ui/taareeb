@@ -776,5 +776,10 @@
     "repo": "OpenCoworkAI/open-codesign",
     "pr": 591,
     "what": "Adds Arabic (ar-EG) UI locale with six plural forms, language picker entry, and key-parity tests."
+  },
+  {
+    "repo": "ifmeorg/ifme",
+    "pr": 2583,
+    "what": "Arabic UI locale (ar) with RTL layout for the if-me mental health app"
   }
 ]
