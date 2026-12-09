@@ -816,5 +816,10 @@
     "repo": "twbs/bootstrap",
     "pr": 43629,
     "what": "Fix .grid-cols-subgrid on .grid: a query container cannot be a subgrid"
+  },
+  {
+    "repo": "Lapis0x0/obsidian-yolo",
+    "pr": 678,
+    "what": "Arabic UI translation (ar), 2,193 strings"
   }
 ]

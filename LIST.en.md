@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **161** pull requests: **59** merged, **97** open, **5** closed without merge.
+Total: **162** pull requests: **59** merged, **98** open, **5** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -163,6 +163,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [pinsay-extension](https://github.com/pinsay-dev/pinsay-extension) | Docs | README.ar.md Arabic README and language switch | [#1](https://github.com/pinsay-dev/pinsay-extension/pull/1) | Open |
 | [pinsay-docs](https://github.com/pinsay-dev/pinsay-docs) | Translation | Arabic translation of all docs pages (ar/) | [#1](https://github.com/pinsay-dev/pinsay-docs/pull/1) | Open |
 | [bootstrap](https://github.com/twbs/bootstrap) | Translation | Fix .grid-cols-subgrid on .grid: a query container cannot be a subgrid | [#43629](https://github.com/twbs/bootstrap/pull/43629) | Open |
+| [obsidian-yolo](https://github.com/Lapis0x0/obsidian-yolo) | Translation | Arabic UI translation (ar), 2,193 strings | [#678](https://github.com/Lapis0x0/obsidian-yolo/pull/678) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |
