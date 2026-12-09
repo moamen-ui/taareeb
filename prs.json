@@ -781,5 +781,10 @@
     "repo": "ifmeorg/ifme",
     "pr": 2583,
     "what": "Arabic UI locale (ar) with RTL layout for the if-me mental health app"
+  },
+  {
+    "repo": "vuetifyjs/vuetify",
+    "pr": 23476,
+    "what": "Fix VSelect losing focus after picking an item inside a VDialog"
   }
 ]

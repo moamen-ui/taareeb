@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **154** طلبُ دمجٍ (PR): **56** مدموج، و**93** مفتوح، و**5** مغلقٌ دون دمج.
+الإجمالي: **155** طلبُ دمجٍ (PR): **58** مدموج، و**92** مفتوح، و**5** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -57,10 +57,12 @@
 | [cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | عام | Escape literal @ in 12 messages (en, zh, de, es, ja, pt-BR) so Vue I18n renders them; test renders all messages | [#1279](https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1279) | مدموج |
 | [pinsay-cli](https://github.com/pinsay-dev/pinsay-cli) | توثيق | Arabic README (README.ar.md) and language switch line in README.md | [#1](https://github.com/pinsay-dev/pinsay-cli/pull/1) | مدموج |
 | [hextra](https://github.com/imfing/hextra) | توثيق | README.ar.md Arabic README translation + Arabic entry in the language switcher of all READMEs (follows #1074) | [#1079](https://github.com/imfing/hextra/pull/1079) | مدموج |
+| [MaterialYouNewTab](https://github.com/prem-k-r/MaterialYouNewTab) | ترجمة | Complete Arabic (ar_SA) locale: 86 missing keys | [#302](https://github.com/prem-k-r/MaterialYouNewTab/pull/302) | مدموج |
 | [sokuji](https://github.com/kizuna-ai-lab/sokuji) | دعم RTL | RTL layout for Arabic: document dir from the UI language, logical spacing in the main panel footer and export menu | [#937](https://github.com/kizuna-ai-lab/sokuji/pull/937) | مدموج |
 | [chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) | دعم RTL | Arabic (ar) UI locale: 100 keys, registered like the Russian locale; translation only, no RTL layout | [#435](https://github.com/pionxzh/chatgpt-exporter/pull/435) | مدموج |
 | [dashbeam](https://github.com/tonyantony300/dashbeam) | ترجمة | Complete Arabic UI translation (169 missing keys + 17 untranslated) | [#388](https://github.com/tonyantony300/dashbeam/pull/388) | مدموج |
 | [NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) | ترجمة | Arabic UI locale ar-EG (296 strings, all keys) | [#356](https://github.com/gamosoft/NoteDiscovery/pull/356) | مدموج |
+| [MarkFlowy](https://github.com/drl990114/MarkFlowy) | ترجمة | Arabic localization (ar-EG): 1,335 desktop + 67 editor strings | [#1329](https://github.com/drl990114/MarkFlowy/pull/1329) | مدموج |
 | [FastGPT](https://github.com/labring/FastGPT) | توثيق | Arabic README (README_ar.md) and language-switcher link in all README files | [#8838](https://github.com/labring/FastGPT/pull/8838) | مدموج |
 | [mq](https://github.com/harehare/mq) | ترجمة | Streaming mode (mq --stream) reports invalid UTF-8 input with the same byte offset and hint as normal file and stdin input | [#3164](https://github.com/harehare/mq/pull/3164) | مدموج |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | دعم RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | مفتوح |
@@ -126,7 +128,6 @@
 | [hextra](https://github.com/imfing/hextra) | دعم RTL | logical Tailwind utilities (ms/me/ps/pe/start/end, border-s, text-start) replace physical and ltr/rtl pairs for RTL; LTR unchanged (follows #1074) | [#1080](https://github.com/imfing/hextra/pull/1080) | مفتوح |
 | [lektor](https://github.com/lektor/lektor) | ترجمة | Arabic admin UI translation | [#1311](https://github.com/lektor/lektor/pull/1311) | مفتوح |
 | [apostrophe](https://github.com/apostrophecms/apostrophe) | دعم RTL | RTL admin UI chrome (follow-up to #5844) | [#5845](https://github.com/apostrophecms/apostrophe/pull/5845) | مفتوح |
-| [MaterialYouNewTab](https://github.com/prem-k-r/MaterialYouNewTab) | ترجمة | Complete Arabic (ar_SA) locale: 86 missing keys | [#302](https://github.com/prem-k-r/MaterialYouNewTab/pull/302) | مفتوح |
 | [kiss-translator](https://github.com/fishjar/kiss-translator) | ترجمة | Arabic interface language, phase 1 (238 strings; rest later) | [#1481](https://github.com/fishjar/kiss-translator/pull/1481) | مفتوح |
 | [Sink](https://github.com/miantiao-me/Sink) | دعم RTL | Arabic (ar-SA) locale with RTL layout support | [#388](https://github.com/miantiao-me/Sink/pull/388) | مفتوح |
 | [excalidraw](https://github.com/excalidraw/excalidraw) | دعم RTL | Fix collaborator name drawn outside its badge in RTL (#6223) | [#12921](https://github.com/excalidraw/excalidraw/pull/12921) | مفتوح |
@@ -148,7 +149,6 @@
 | [vitepress](https://github.com/vuejs/vitepress) | ترجمة | perf fix: lastUpdated no longer spawns git once per untracked page (issue #5612) | [#5613](https://github.com/vuejs/vitepress/pull/5613) | مفتوح |
 | [sqladmin](https://github.com/smithyhq/sqladmin) | ترجمة | Arabic admin UI translation (60 gettext strings, ar catalog + tests) | [#1190](https://github.com/smithyhq/sqladmin/pull/1190) | مفتوح |
 | [buefy](https://github.com/buefy/buefy) | ترجمة | Fix Taginput adding a tag twice on Tab with allow-duplicates (#4378) | [#4423](https://github.com/buefy/buefy/pull/4423) | مفتوح |
-| [MarkFlowy](https://github.com/drl990114/MarkFlowy) | ترجمة | Arabic localization (ar-EG): 1,335 desktop + 67 editor strings | [#1329](https://github.com/drl990114/MarkFlowy/pull/1329) | مفتوح |
 | [lap](https://github.com/julyx10/lap) | ترجمة | Arabic UI locale ar (1,499 strings, all keys) | [#645](https://github.com/julyx10/lap/pull/645) | مفتوح |
 | [vega](https://github.com/vega/vega) | ترجمة | Fix crossfilter reinit on modify-only changesets (stale filtered points, #4448) | [#4449](https://github.com/vega/vega/pull/4449) | مفتوح |
 | [HuLa](https://github.com/HuLaSpark/HuLa) | ترجمة | new Arabic UI locale (ar-EG): 1,464 strings, language pickers, auto-detect, Naive UI and dayjs locales | [#554](https://github.com/HuLaSpark/HuLa/pull/554) | مفتوح |
@@ -156,6 +156,7 @@
 | [yopass](https://github.com/jhaals/yopass) | دعم RTL | Arabic UI translation (289 strings, six plural forms) on the existing RTL support | [#4318](https://github.com/jhaals/yopass/pull/4318) | مفتوح |
 | [open-codesign](https://github.com/OpenCoworkAI/open-codesign) | ترجمة | Adds Arabic (ar-EG) UI locale with six plural forms, language picker entry, and key-parity tests. | [#591](https://github.com/OpenCoworkAI/open-codesign/pull/591) | مفتوح |
 | [ifme](https://github.com/ifmeorg/ifme) | دعم RTL | Arabic UI locale (ar) with RTL layout for the if-me mental health app | [#2583](https://github.com/ifmeorg/ifme/pull/2583) | مفتوح |
+| [vuetify](https://github.com/vuetifyjs/vuetify) | ترجمة | Fix VSelect losing focus after picking an item inside a VDialog | [#23476](https://github.com/vuetifyjs/vuetify/pull/23476) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |
