@@ -836,5 +836,10 @@
     "repo": "ionic-team/ionic-framework",
     "pr": 31909,
     "what": "Keep ion-input/textarea/select height when the error text appears (#31030)"
+  },
+  {
+    "repo": "windingwind/zotero-pdf-translate",
+    "pr": 1517,
+    "what": "Arabic UI translation (ar) for all Fluent files"
   }
 ]
