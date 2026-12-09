@@ -796,5 +796,10 @@
     "repo": "unovue/reka-ui",
     "pr": 3617,
     "what": "Fix Dialog scroll lock when html or body has CSS containment"
+  },
+  {
+    "repo": "di-sukharev/opencommit",
+    "pr": 622,
+    "what": "Adds Arabic as a commit-message language (OCO_LANGUAGE ar_EG)"
   }
 ]

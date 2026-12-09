@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **157** pull requests: **59** merged, **93** open, **5** closed without merge.
+Total: **158** pull requests: **59** merged, **94** open, **5** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -159,6 +159,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [ifme](https://github.com/ifmeorg/ifme) | RTL | Arabic UI locale (ar) with RTL layout for the if-me mental health app | [#2583](https://github.com/ifmeorg/ifme/pull/2583) | Open |
 | [vuetify](https://github.com/vuetifyjs/vuetify) | Translation | Fix VSelect losing focus after picking an item inside a VDialog | [#23476](https://github.com/vuetifyjs/vuetify/pull/23476) | Open |
 | [reka-ui](https://github.com/unovue/reka-ui) | Translation | Fix Dialog scroll lock when html or body has CSS containment | [#3617](https://github.com/unovue/reka-ui/pull/3617) | Open |
+| [opencommit](https://github.com/di-sukharev/opencommit) | Translation | Adds Arabic as a commit-message language (OCO_LANGUAGE ar_EG) | [#622](https://github.com/di-sukharev/opencommit/pull/622) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |
