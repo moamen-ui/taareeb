@@ -716,5 +716,10 @@
     "repo": "vuejs/vitepress",
     "pr": 5613,
     "what": "perf fix: lastUpdated no longer spawns git once per untracked page (issue #5612)"
+  },
+  {
+    "repo": "smithyhq/sqladmin",
+    "pr": 1190,
+    "what": "Arabic admin UI translation (60 gettext strings, ar catalog + tests)"
   }
 ]
