@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **164** pull requests: **60** merged, **99** open, **5** closed without merge.
+Total: **165** pull requests: **60** merged, **100** open, **5** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -166,6 +166,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [obsidian-yolo](https://github.com/Lapis0x0/obsidian-yolo) | Translation | Arabic UI translation (ar), 2,193 strings | [#678](https://github.com/Lapis0x0/obsidian-yolo/pull/678) | Open |
 | [chatGPTBox](https://github.com/ChatGPTBox-dev/chatGPTBox) | Translation | Arabic UI locale (177 strings) for the ChatGPTBox browser extension | [#1163](https://github.com/ChatGPTBox-dev/chatGPTBox/pull/1163) | Open |
 | [dash](https://github.com/plotly/dash) | Translation | Fix moved components with ids ignoring setProps after a Patch delete (regression in 4.5.0) | [#4261](https://github.com/plotly/dash/pull/4261) | Open |
+| [ionic-framework](https://github.com/ionic-team/ionic-framework) | Translation | Keep ion-input/textarea/select height when the error text appears (#31030) | [#31909](https://github.com/ionic-team/ionic-framework/pull/31909) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

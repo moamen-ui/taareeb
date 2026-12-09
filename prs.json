@@ -831,5 +831,10 @@
     "repo": "plotly/dash",
     "pr": 4261,
     "what": "Fix moved components with ids ignoring setProps after a Patch delete (regression in 4.5.0)"
+  },
+  {
+    "repo": "ionic-team/ionic-framework",
+    "pr": 31909,
+    "what": "Keep ion-input/textarea/select height when the error text appears (#31030)"
   }
 ]
