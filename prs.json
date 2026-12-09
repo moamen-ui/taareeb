@@ -786,5 +786,10 @@
     "repo": "vuetifyjs/vuetify",
     "pr": 23476,
     "what": "Fix VSelect losing focus after picking an item inside a VDialog"
+  },
+  {
+    "repo": "mudkipme/MoeMemosAndroid",
+    "pr": 431,
+    "what": "Arabic UI translation (186 strings) + language picker entry"
   }
 ]
