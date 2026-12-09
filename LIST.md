@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **152** طلبُ دمجٍ (PR): **55** مدموج، و**92** مفتوح، و**5** مغلقٌ دون دمج.
+الإجمالي: **153** طلبُ دمجٍ (PR): **56** مدموج، و**92** مفتوح، و**5** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -62,6 +62,7 @@
 | [dashbeam](https://github.com/tonyantony300/dashbeam) | ترجمة | Complete Arabic UI translation (169 missing keys + 17 untranslated) | [#388](https://github.com/tonyantony300/dashbeam/pull/388) | مدموج |
 | [NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) | ترجمة | Arabic UI locale ar-EG (296 strings, all keys) | [#356](https://github.com/gamosoft/NoteDiscovery/pull/356) | مدموج |
 | [FastGPT](https://github.com/labring/FastGPT) | توثيق | Arabic README (README_ar.md) and language-switcher link in all README files | [#8838](https://github.com/labring/FastGPT/pull/8838) | مدموج |
+| [mq](https://github.com/harehare/mq) | ترجمة | Streaming mode (mq --stream) reports invalid UTF-8 input with the same byte offset and hint as normal file and stdin input | [#3164](https://github.com/harehare/mq/pull/3164) | مدموج |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | دعم RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | مفتوح |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | دعم RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | مفتوح |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | ترجمة | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | مفتوح |
@@ -153,7 +154,7 @@
 | [HuLa](https://github.com/HuLaSpark/HuLa) | ترجمة | new Arabic UI locale (ar-EG): 1,464 strings, language pickers, auto-detect, Naive UI and dayjs locales | [#554](https://github.com/HuLaSpark/HuLa/pull/554) | مفتوح |
 | [gridstack.js](https://github.com/gridstack/gridstack.js) | ترجمة | fix: updateOptions() ignores stale children during a drag/resize, so wrapper re-renders no longer snap the item back (#3474) | [#3488](https://github.com/gridstack/gridstack.js/pull/3488) | مفتوح |
 | [yopass](https://github.com/jhaals/yopass) | دعم RTL | Arabic UI translation (289 strings, six plural forms) on the existing RTL support | [#4318](https://github.com/jhaals/yopass/pull/4318) | مفتوح |
-| [mq](https://github.com/harehare/mq) | ترجمة | Streaming mode (mq --stream) reports invalid UTF-8 input with the same byte offset and hint as normal file and stdin input | [#3164](https://github.com/harehare/mq/pull/3164) | مفتوح |
+| [open-codesign](https://github.com/OpenCoworkAI/open-codesign) | ترجمة | Adds Arabic (ar-EG) UI locale with six plural forms, language picker entry, and key-parity tests. | [#591](https://github.com/OpenCoworkAI/open-codesign/pull/591) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |
