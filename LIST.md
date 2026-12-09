@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **162** طلبُ دمجٍ (PR): **59** مدموج، و**98** مفتوح، و**5** مغلقٌ دون دمج.
+الإجمالي: **163** طلبُ دمجٍ (PR): **60** مدموج، و**98** مفتوح، و**5** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -62,6 +62,7 @@
 | [chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) | دعم RTL | Arabic (ar) UI locale: 100 keys, registered like the Russian locale; translation only, no RTL layout | [#435](https://github.com/pionxzh/chatgpt-exporter/pull/435) | مدموج |
 | [dashbeam](https://github.com/tonyantony300/dashbeam) | ترجمة | Complete Arabic UI translation (169 missing keys + 17 untranslated) | [#388](https://github.com/tonyantony300/dashbeam/pull/388) | مدموج |
 | [NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) | ترجمة | Arabic UI locale ar-EG (296 strings, all keys) | [#356](https://github.com/gamosoft/NoteDiscovery/pull/356) | مدموج |
+| [buefy](https://github.com/buefy/buefy) | ترجمة | Fix Taginput adding a tag twice on Tab with allow-duplicates (#4378) | [#4423](https://github.com/buefy/buefy/pull/4423) | مدموج |
 | [MarkFlowy](https://github.com/drl990114/MarkFlowy) | ترجمة | Arabic localization (ar-EG): 1,335 desktop + 67 editor strings | [#1329](https://github.com/drl990114/MarkFlowy/pull/1329) | مدموج |
 | [FastGPT](https://github.com/labring/FastGPT) | توثيق | Arabic README (README_ar.md) and language-switcher link in all README files | [#8838](https://github.com/labring/FastGPT/pull/8838) | مدموج |
 | [mq](https://github.com/harehare/mq) | ترجمة | Streaming mode (mq --stream) reports invalid UTF-8 input with the same byte offset and hint as normal file and stdin input | [#3164](https://github.com/harehare/mq/pull/3164) | مدموج |
@@ -149,7 +150,6 @@
 | [Final2x](https://github.com/EutropicAI/Final2x) | دعم RTL | Arabic UI locale (24 strings) + dir=auto for the mixed-direction precision tooltip | [#736](https://github.com/EutropicAI/Final2x/pull/736) | مفتوح |
 | [vitepress](https://github.com/vuejs/vitepress) | ترجمة | perf fix: lastUpdated no longer spawns git once per untracked page (issue #5612) | [#5613](https://github.com/vuejs/vitepress/pull/5613) | مفتوح |
 | [sqladmin](https://github.com/smithyhq/sqladmin) | ترجمة | Arabic admin UI translation (60 gettext strings, ar catalog + tests) | [#1190](https://github.com/smithyhq/sqladmin/pull/1190) | مفتوح |
-| [buefy](https://github.com/buefy/buefy) | ترجمة | Fix Taginput adding a tag twice on Tab with allow-duplicates (#4378) | [#4423](https://github.com/buefy/buefy/pull/4423) | مفتوح |
 | [lap](https://github.com/julyx10/lap) | ترجمة | Arabic UI locale ar (1,499 strings, all keys) | [#645](https://github.com/julyx10/lap/pull/645) | مفتوح |
 | [vega](https://github.com/vega/vega) | ترجمة | Fix crossfilter reinit on modify-only changesets (stale filtered points, #4448) | [#4449](https://github.com/vega/vega/pull/4449) | مفتوح |
 | [HuLa](https://github.com/HuLaSpark/HuLa) | ترجمة | new Arabic UI locale (ar-EG): 1,464 strings, language pickers, auto-detect, Naive UI and dayjs locales | [#554](https://github.com/HuLaSpark/HuLa/pull/554) | مفتوح |
@@ -164,6 +164,7 @@
 | [pinsay-docs](https://github.com/pinsay-dev/pinsay-docs) | ترجمة | Arabic translation of all docs pages (ar/) | [#1](https://github.com/pinsay-dev/pinsay-docs/pull/1) | مفتوح |
 | [bootstrap](https://github.com/twbs/bootstrap) | ترجمة | Fix .grid-cols-subgrid on .grid: a query container cannot be a subgrid | [#43629](https://github.com/twbs/bootstrap/pull/43629) | مفتوح |
 | [obsidian-yolo](https://github.com/Lapis0x0/obsidian-yolo) | ترجمة | Arabic UI translation (ar), 2,193 strings | [#678](https://github.com/Lapis0x0/obsidian-yolo/pull/678) | مفتوح |
+| [chatGPTBox](https://github.com/ChatGPTBox-dev/chatGPTBox) | ترجمة | Arabic UI locale (177 strings) for the ChatGPTBox browser extension | [#1163](https://github.com/ChatGPTBox-dev/chatGPTBox/pull/1163) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |

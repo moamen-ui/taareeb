@@ -821,5 +821,10 @@
     "repo": "Lapis0x0/obsidian-yolo",
     "pr": 678,
     "what": "Arabic UI translation (ar), 2,193 strings"
+  },
+  {
+    "repo": "ChatGPTBox-dev/chatGPTBox",
+    "pr": 1163,
+    "what": "Arabic UI locale (177 strings) for the ChatGPTBox browser extension"
   }
 ]
