@@ -711,5 +711,10 @@
     "repo": "EutropicAI/Final2x",
     "pr": 736,
     "what": "Arabic UI locale (24 strings) + dir=auto for the mixed-direction precision tooltip"
+  },
+  {
+    "repo": "vuejs/vitepress",
+    "pr": 5613,
+    "what": "perf fix: lastUpdated no longer spawns git once per untracked page (issue #5612)"
   }
 ]
