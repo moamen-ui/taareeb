@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **146** pull requests: **53** merged, **88** open, **5** closed without merge.
+Total: **147** pull requests: **54** merged, **88** open, **5** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -60,6 +60,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [sokuji](https://github.com/kizuna-ai-lab/sokuji) | RTL | RTL layout for Arabic: document dir from the UI language, logical spacing in the main panel footer and export menu | [#937](https://github.com/kizuna-ai-lab/sokuji/pull/937) | Merged |
 | [chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) | RTL | Arabic (ar) UI locale: 100 keys, registered like the Russian locale; translation only, no RTL layout | [#435](https://github.com/pionxzh/chatgpt-exporter/pull/435) | Merged |
 | [dashbeam](https://github.com/tonyantony300/dashbeam) | Translation | Complete Arabic UI translation (169 missing keys + 17 untranslated) | [#388](https://github.com/tonyantony300/dashbeam/pull/388) | Merged |
+| [NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) | Translation | Arabic UI locale ar-EG (296 strings, all keys) | [#356](https://github.com/gamosoft/NoteDiscovery/pull/356) | Merged |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | Open |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | Open |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | Translation | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | Open |
@@ -144,10 +145,10 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [Final2x](https://github.com/EutropicAI/Final2x) | RTL | Arabic UI locale (24 strings) + dir=auto for the mixed-direction precision tooltip | [#736](https://github.com/EutropicAI/Final2x/pull/736) | Open |
 | [vitepress](https://github.com/vuejs/vitepress) | Translation | perf fix: lastUpdated no longer spawns git once per untracked page (issue #5612) | [#5613](https://github.com/vuejs/vitepress/pull/5613) | Open |
 | [sqladmin](https://github.com/smithyhq/sqladmin) | Translation | Arabic admin UI translation (60 gettext strings, ar catalog + tests) | [#1190](https://github.com/smithyhq/sqladmin/pull/1190) | Open |
-| [NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) | Translation | Arabic UI locale ar-EG (296 strings, all keys) | [#356](https://github.com/gamosoft/NoteDiscovery/pull/356) | Open |
 | [buefy](https://github.com/buefy/buefy) | Translation | Fix Taginput adding a tag twice on Tab with allow-duplicates (#4378) | [#4423](https://github.com/buefy/buefy/pull/4423) | Open |
 | [MarkFlowy](https://github.com/drl990114/MarkFlowy) | Translation | Arabic localization (ar-EG): 1,335 desktop + 67 editor strings | [#1329](https://github.com/drl990114/MarkFlowy/pull/1329) | Open |
 | [lap](https://github.com/julyx10/lap) | Translation | Arabic UI locale ar (1,499 strings, all keys) | [#645](https://github.com/julyx10/lap/pull/645) | Open |
+| [vega](https://github.com/vega/vega) | Translation | Fix crossfilter reinit on modify-only changesets (stale filtered points, #4448) | [#4449](https://github.com/vega/vega/pull/4449) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

@@ -741,5 +741,10 @@
     "repo": "julyx10/lap",
     "pr": 645,
     "what": "Arabic UI locale ar (1,499 strings, all keys)"
+  },
+  {
+    "repo": "vega/vega",
+    "pr": 4449,
+    "what": "Fix crossfilter reinit on modify-only changesets (stale filtered points, #4448)"
   }
 ]
