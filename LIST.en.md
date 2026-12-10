@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **179** pull requests: **69** merged, **105** open, **5** closed without merge.
+Total: **180** pull requests: **70** merged, **105** open, **5** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -67,6 +67,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) | Translation | Arabic UI locale ar-EG (296 strings, all keys) | [#356](https://github.com/gamosoft/NoteDiscovery/pull/356) | Merged |
 | [buefy](https://github.com/buefy/buefy) | Translation | Fix Taginput adding a tag twice on Tab with allow-duplicates (#4378) | [#4423](https://github.com/buefy/buefy/pull/4423) | Merged |
 | [MarkFlowy](https://github.com/drl990114/MarkFlowy) | Translation | Arabic localization (ar-EG): 1,335 desktop + 67 editor strings | [#1329](https://github.com/drl990114/MarkFlowy/pull/1329) | Merged |
+| [lap](https://github.com/julyx10/lap) | Translation | Arabic UI locale ar (1,499 strings, all keys) | [#645](https://github.com/julyx10/lap/pull/645) | Merged |
 | [FastGPT](https://github.com/labring/FastGPT) | Docs | Arabic README (README_ar.md) and language-switcher link in all README files | [#8838](https://github.com/labring/FastGPT/pull/8838) | Merged |
 | [HuLa](https://github.com/HuLaSpark/HuLa) | Translation | new Arabic UI locale (ar-EG): 1,464 strings, language pickers, auto-detect, Naive UI and dayjs locales | [#554](https://github.com/HuLaSpark/HuLa/pull/554) | Merged |
 | [mq](https://github.com/harehare/mq) | Translation | Streaming mode (mq --stream) reports invalid UTF-8 input with the same byte offset and hint as normal file and stdin input | [#3164](https://github.com/harehare/mq/pull/3164) | Merged |
@@ -156,7 +157,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [swagger-ui](https://github.com/swagger-api/swagger-ui) | Translation | Accessibility fix: Authorize and Logout buttons in the auth dialog use their visible text as accessible name (WCAG 2.5.3) | [#11179](https://github.com/swagger-api/swagger-ui/pull/11179) | Open |
 | [vitepress](https://github.com/vuejs/vitepress) | Translation | perf fix: lastUpdated no longer spawns git once per untracked page (issue #5612) | [#5613](https://github.com/vuejs/vitepress/pull/5613) | Open |
 | [sqladmin](https://github.com/smithyhq/sqladmin) | Translation | Arabic admin UI translation (60 gettext strings, ar catalog + tests) | [#1190](https://github.com/smithyhq/sqladmin/pull/1190) | Open |
-| [lap](https://github.com/julyx10/lap) | Translation | Arabic UI locale ar (1,499 strings, all keys) | [#645](https://github.com/julyx10/lap/pull/645) | Open |
 | [vega](https://github.com/vega/vega) | Translation | Fix crossfilter reinit on modify-only changesets (stale filtered points, #4448) | [#4449](https://github.com/vega/vega/pull/4449) | Open |
 | [gridstack.js](https://github.com/gridstack/gridstack.js) | Translation | fix: updateOptions() ignores stale children during a drag/resize, so wrapper re-renders no longer snap the item back (#3474) | [#3488](https://github.com/gridstack/gridstack.js/pull/3488) | Open |
 | [yopass](https://github.com/jhaals/yopass) | RTL | Arabic UI translation (289 strings, six plural forms) on the existing RTL support | [#4318](https://github.com/jhaals/yopass/pull/4318) | Open |
@@ -181,6 +181,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [gpui-kit](https://github.com/longbridge/gpui-kit) | Translation | Arabic (ar) for all 127 component UI strings | [#4603](https://github.com/longbridge/gpui-kit/pull/4603) | Open |
 | [career-ops](https://github.com/career-ops-hq/career-ops) | Translation | Fix web apply flow: fall back to the visible Apply control when the application link does not navigate | [#8952](https://github.com/career-ops-hq/career-ops/pull/8952) | Open |
 | [waline](https://github.com/walinejs/waline) | RTL | Arabic locale for the comment widget and server messages, RTL widget root | [#4127](https://github.com/walinejs/waline/pull/4127) | Open |
+| [recap](https://github.com/Scylark/recap) | Docs | Arabic README (README.ar.md) and language switch | [#5](https://github.com/Scylark/recap/pull/5) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

@@ -906,5 +906,10 @@
     "repo": "walinejs/waline",
     "pr": 4127,
     "what": "Arabic locale for the comment widget and server messages, RTL widget root"
+  },
+  {
+    "repo": "Scylark/recap",
+    "pr": 5,
+    "what": "Arabic README (README.ar.md) and language switch"
   }
 ]
