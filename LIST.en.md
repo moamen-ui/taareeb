@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **182** pull requests: **73** merged, **104** open, **5** closed without merge.
+Total: **183** pull requests: **73** merged, **105** open, **5** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -184,6 +184,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [recap](https://github.com/Scylark/recap) | Docs | Arabic README (README.ar.md) and language switch | [#5](https://github.com/Scylark/recap/pull/5) | Open |
 | [ha-bambulab](https://github.com/greghesp/ha-bambulab) | Translation | Arabic translation for the Bambu Lab Home Assistant integration (666 strings) | [#2468](https://github.com/greghesp/ha-bambulab/pull/2468) | Open |
 | [pontoon](https://github.com/mozilla/pontoon) | RTL | Mirrors the Fluent rich editor form in RTL locales (dir from locale, logical CSS) | [#4722](https://github.com/mozilla/pontoon/pull/4722) | Open |
+| [f2](https://github.com/ayoisaiah/f2) | Translation | Arabic translation of f2 CLI messages (help, errors, status, table) | [#152](https://github.com/ayoisaiah/f2/pull/152) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

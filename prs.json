@@ -921,5 +921,10 @@
     "repo": "mozilla/pontoon",
     "pr": 4722,
     "what": "Mirrors the Fluent rich editor form in RTL locales (dir from locale, logical CSS)"
+  },
+  {
+    "repo": "ayoisaiah/f2",
+    "pr": 152,
+    "what": "Arabic translation of f2 CLI messages (help, errors, status, table)"
   }
 ]
