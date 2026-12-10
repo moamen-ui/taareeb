@@ -841,5 +841,10 @@
     "repo": "windingwind/zotero-pdf-translate",
     "pr": 1517,
     "what": "Arabic UI translation (ar) for all Fluent files"
+  },
+  {
+    "repo": "twinnydotdev/twinny",
+    "pr": 601,
+    "what": "Arabic (ar-EG) webview locale, 547 strings with six plural forms, plus Arabic reading-order fix"
   }
 ]

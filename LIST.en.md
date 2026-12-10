@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **166** pull requests: **61** merged, **100** open, **5** closed without merge.
+Total: **167** pull requests: **62** merged, **100** open, **5** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -46,6 +46,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [pixez-flutter](https://github.com/Notsfsssf/pixez-flutter) | Translation | Arabic (ar) locale (338 strings), registered in the language list | [#1464](https://github.com/Notsfsssf/pixez-flutter/pull/1464) | Merged |
 | [Throne](https://github.com/throneproj/Throne) | Translation | Arabic (ar_SA) Qt translation (4,149 messages, six plural forms) + registration | [#2230](https://github.com/throneproj/Throne/pull/2230) | Merged |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Translation | Arabic UI translation (ar locale, 281 keys) | [#2005](https://github.com/nextai-translator/nextai-translator/pull/2005) | Merged |
+| [varlet](https://github.com/varletjs/varlet) | RTL | Arabic locale (ar-EG, 60 keys, MSA) registered like ja-JP; no RTL layout (library does not set dir); date header abbreviation bug noted for a follow-up | [#2049](https://github.com/varletjs/varlet/pull/2049) | Merged |
 | [fumadocs](https://github.com/fuma-nama/fumadocs) | RTL | Arabic (ar) UI preset in @fumadocs/language (398 keys, parity checked, changeset); issue-first #3993; dir=rtl left to the app | [#3994](https://github.com/fuma-nama/fumadocs/pull/3994) | Merged |
 | [plunk](https://github.com/useplunk/plunk) | Translation | Arabic translation (44 keys, email preference pages and footer) | [#629](https://github.com/useplunk/plunk/pull/629) | Merged |
 | [cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | RTL | Arabic (ar) interface locale (878 keys) with RTL layout, Arabic font and logical CSS; mail translation target added | [#1276](https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1276) | Merged |
@@ -113,7 +114,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [SwitchHosts](https://github.com/oldj/SwitchHosts) | RTL | Arabic UI translation (ar, 352 keys) with RTL layout | [#1078](https://github.com/oldj/SwitchHosts/pull/1078) | Open |
 | [sink](https://github.com/miantiao-me/sink) | RTL | Arabic UI translation (ar-SA, 439 keys) and RTL layout support; RTL dashboard fixes (sidebar side, centered overlays, mobile menu close, borders) | [#388](https://github.com/miantiao-me/sink/pull/388) | Open |
 | [pendulum](https://github.com/python-pendulum/pendulum) | Translation | Arabic locale (ar): month and day names, relative and duration phrases, six CLDR plural forms, tests | [#1111](https://github.com/python-pendulum/pendulum/pull/1111) | Open |
-| [varlet](https://github.com/varletjs/varlet) | RTL | Arabic locale (ar-EG, 60 keys, MSA) registered like ja-JP; no RTL layout (library does not set dir); date header abbreviation bug noted for a follow-up | [#2049](https://github.com/varletjs/varlet/pull/2049) | Open |
 | [opensource.guide](https://github.com/github/opensource.guide) | Translation | Arabic translation of the accessibility best practices guide (ar, last missing guide) | [#3770](https://github.com/github/opensource.guide/pull/3770) | Open |
 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | Docs | Arabic CONTRIBUTING-ar.md and CODE_OF_CONDUCT-ar.md (exact filenames; docs/README.md links) | [#13753](https://github.com/EbookFoundation/free-programming-books/pull/13753) | Open |
 | [frappe-ui](https://github.com/frappe/frappe-ui) | RTL | Reset letter-spacing for Arabic text (:lang(ar), :dir(rtl)) so letters join; fixes frappe/hrms#5423 root cause; 3 tests + changeset | [#1398](https://github.com/frappe/frappe-ui/pull/1398) | Open |
@@ -168,6 +168,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [dash](https://github.com/plotly/dash) | Translation | Fix moved components with ids ignoring setProps after a Patch delete (regression in 4.5.0) | [#4261](https://github.com/plotly/dash/pull/4261) | Open |
 | [ionic-framework](https://github.com/ionic-team/ionic-framework) | Translation | Keep ion-input/textarea/select height when the error text appears (#31030) | [#31909](https://github.com/ionic-team/ionic-framework/pull/31909) | Open |
 | [zotero-pdf-translate](https://github.com/windingwind/zotero-pdf-translate) | Translation | Arabic UI translation (ar) for all Fluent files | [#1517](https://github.com/windingwind/zotero-pdf-translate/pull/1517) | Open |
+| [twinny](https://github.com/twinnydotdev/twinny) | Translation | Arabic (ar-EG) webview locale, 547 strings with six plural forms, plus Arabic reading-order fix | [#601](https://github.com/twinnydotdev/twinny/pull/601) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **166** طلبُ دمجٍ (PR): **61** مدموج، و**100** مفتوح، و**5** مغلقٌ دون دمج.
+الإجمالي: **167** طلبُ دمجٍ (PR): **62** مدموج، و**100** مفتوح، و**5** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -46,6 +46,7 @@
 | [pixez-flutter](https://github.com/Notsfsssf/pixez-flutter) | ترجمة | Arabic (ar) locale (338 strings), registered in the language list | [#1464](https://github.com/Notsfsssf/pixez-flutter/pull/1464) | مدموج |
 | [Throne](https://github.com/throneproj/Throne) | ترجمة | Arabic (ar_SA) Qt translation (4,149 messages, six plural forms) + registration | [#2230](https://github.com/throneproj/Throne/pull/2230) | مدموج |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | ترجمة | Arabic UI translation (ar locale, 281 keys) | [#2005](https://github.com/nextai-translator/nextai-translator/pull/2005) | مدموج |
+| [varlet](https://github.com/varletjs/varlet) | دعم RTL | Arabic locale (ar-EG, 60 keys, MSA) registered like ja-JP; no RTL layout (library does not set dir); date header abbreviation bug noted for a follow-up | [#2049](https://github.com/varletjs/varlet/pull/2049) | مدموج |
 | [fumadocs](https://github.com/fuma-nama/fumadocs) | دعم RTL | Arabic (ar) UI preset in @fumadocs/language (398 keys, parity checked, changeset); issue-first #3993; dir=rtl left to the app | [#3994](https://github.com/fuma-nama/fumadocs/pull/3994) | مدموج |
 | [plunk](https://github.com/useplunk/plunk) | ترجمة | Arabic translation (44 keys, email preference pages and footer) | [#629](https://github.com/useplunk/plunk/pull/629) | مدموج |
 | [cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | دعم RTL | Arabic (ar) interface locale (878 keys) with RTL layout, Arabic font and logical CSS; mail translation target added | [#1276](https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1276) | مدموج |
@@ -113,7 +114,6 @@
 | [SwitchHosts](https://github.com/oldj/SwitchHosts) | دعم RTL | Arabic UI translation (ar, 352 keys) with RTL layout | [#1078](https://github.com/oldj/SwitchHosts/pull/1078) | مفتوح |
 | [sink](https://github.com/miantiao-me/sink) | دعم RTL | Arabic UI translation (ar-SA, 439 keys) and RTL layout support; RTL dashboard fixes (sidebar side, centered overlays, mobile menu close, borders) | [#388](https://github.com/miantiao-me/sink/pull/388) | مفتوح |
 | [pendulum](https://github.com/python-pendulum/pendulum) | ترجمة | Arabic locale (ar): month and day names, relative and duration phrases, six CLDR plural forms, tests | [#1111](https://github.com/python-pendulum/pendulum/pull/1111) | مفتوح |
-| [varlet](https://github.com/varletjs/varlet) | دعم RTL | Arabic locale (ar-EG, 60 keys, MSA) registered like ja-JP; no RTL layout (library does not set dir); date header abbreviation bug noted for a follow-up | [#2049](https://github.com/varletjs/varlet/pull/2049) | مفتوح |
 | [opensource.guide](https://github.com/github/opensource.guide) | ترجمة | Arabic translation of the accessibility best practices guide (ar, last missing guide) | [#3770](https://github.com/github/opensource.guide/pull/3770) | مفتوح |
 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | توثيق | Arabic CONTRIBUTING-ar.md and CODE_OF_CONDUCT-ar.md (exact filenames; docs/README.md links) | [#13753](https://github.com/EbookFoundation/free-programming-books/pull/13753) | مفتوح |
 | [frappe-ui](https://github.com/frappe/frappe-ui) | دعم RTL | Reset letter-spacing for Arabic text (:lang(ar), :dir(rtl)) so letters join; fixes frappe/hrms#5423 root cause; 3 tests + changeset | [#1398](https://github.com/frappe/frappe-ui/pull/1398) | مفتوح |
@@ -168,6 +168,7 @@
 | [dash](https://github.com/plotly/dash) | ترجمة | Fix moved components with ids ignoring setProps after a Patch delete (regression in 4.5.0) | [#4261](https://github.com/plotly/dash/pull/4261) | مفتوح |
 | [ionic-framework](https://github.com/ionic-team/ionic-framework) | ترجمة | Keep ion-input/textarea/select height when the error text appears (#31030) | [#31909](https://github.com/ionic-team/ionic-framework/pull/31909) | مفتوح |
 | [zotero-pdf-translate](https://github.com/windingwind/zotero-pdf-translate) | ترجمة | Arabic UI translation (ar) for all Fluent files | [#1517](https://github.com/windingwind/zotero-pdf-translate/pull/1517) | مفتوح |
+| [twinny](https://github.com/twinnydotdev/twinny) | ترجمة | Arabic (ar-EG) webview locale, 547 strings with six plural forms, plus Arabic reading-order fix | [#601](https://github.com/twinnydotdev/twinny/pull/601) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |
