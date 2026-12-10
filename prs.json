@@ -871,5 +871,10 @@
     "repo": "tabler/tabler",
     "pr": 3845,
     "what": "Fix blank page before long cards when printing"
+  },
+  {
+    "repo": "pinsay-dev/pinsay-figma-plugin",
+    "pr": 1,
+    "what": "Arabic README (README.ar.md) and language switch"
   }
 ]
