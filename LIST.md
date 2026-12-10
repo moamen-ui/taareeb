@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **185** طلبُ دمجٍ (PR): **74** مدموج، و**106** مفتوح، و**5** مغلقٌ دون دمج.
+الإجمالي: **186** طلبُ دمجٍ (PR): **74** مدموج، و**107** مفتوح، و**5** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -187,6 +187,7 @@
 | [f2](https://github.com/ayoisaiah/f2) | ترجمة | Arabic translation of f2 CLI messages (help, errors, status, table) | [#152](https://github.com/ayoisaiah/f2/pull/152) | مفتوح |
 | [Markpad](https://github.com/sftwrdotdev/Markpad) | ترجمة | Arabic interface language (479 strings) | [#1154](https://github.com/sftwrdotdev/Markpad/pull/1154) | مفتوح |
 | [neo](https://github.com/neomjs/neo) | ترجمة | Fixes the Getting Started build-all claim and documents the local production preview | [#23968](https://github.com/neomjs/neo/pull/23968) | مفتوح |
+| [FluentCleaner](https://github.com/builtbybel/FluentCleaner) | ترجمة | Arabic translation for the Modern (WinUI 3) app, ar-EG Resources.resw, 388 keys | [#300](https://github.com/builtbybel/FluentCleaner/pull/300) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |

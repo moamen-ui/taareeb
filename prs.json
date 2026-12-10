@@ -936,5 +936,10 @@
     "repo": "neomjs/neo",
     "pr": 23968,
     "what": "Fixes the Getting Started build-all claim and documents the local production preview"
+  },
+  {
+    "repo": "builtbybel/FluentCleaner",
+    "pr": 300,
+    "what": "Arabic translation for the Modern (WinUI 3) app, ar-EG Resources.resw, 388 keys"
   }
 ]
