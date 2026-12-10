@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **174** طلبُ دمجٍ (PR): **66** مدموج، و**103** مفتوح، و**5** مغلقٌ دون دمج.
+الإجمالي: **175** طلبُ دمجٍ (PR): **68** مدموج، و**102** مفتوح، و**5** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -73,6 +73,8 @@
 | [pinsay-extension](https://github.com/pinsay-dev/pinsay-extension) | توثيق | README.ar.md Arabic README and language switch | [#1](https://github.com/pinsay-dev/pinsay-extension/pull/1) | مدموج |
 | [pinsay-docs](https://github.com/pinsay-dev/pinsay-docs) | ترجمة | Arabic translation of all docs pages (ar/) | [#1](https://github.com/pinsay-dev/pinsay-docs/pull/1) | مدموج |
 | [nodewarden](https://github.com/shuaiplus/nodewarden) | دعم RTL | Arabic web-vault locale (1,542 strings) with RTL via logical CSS properties | [#455](https://github.com/shuaiplus/nodewarden/pull/455) | مدموج |
+| [pinsay-figma-plugin](https://github.com/pinsay-dev/pinsay-figma-plugin) | توثيق | Arabic README (README.ar.md) and language switch | [#1](https://github.com/pinsay-dev/pinsay-figma-plugin/pull/1) | مدموج |
+| [pinsay-claude-plugin](https://github.com/pinsay-dev/pinsay-claude-plugin) | توثيق | Arabic README (README.ar.md) and language switch | [#1](https://github.com/pinsay-dev/pinsay-claude-plugin/pull/1) | مدموج |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | دعم RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | مفتوح |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | دعم RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | مفتوح |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | ترجمة | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | مفتوح |
@@ -174,8 +176,7 @@
 | [Artalk](https://github.com/ArtalkJS/Artalk) | ترجمة | Arabic locale for the comment widget, dashboard and backend messages | [#1229](https://github.com/ArtalkJS/Artalk/pull/1229) | مفتوح |
 | [content](https://github.com/mdn/content) | ترجمة | Fix inverted summary sentence on String.prototype.endsWith() page | [#46972](https://github.com/mdn/content/pull/46972) | مفتوح |
 | [tabler](https://github.com/tabler/tabler) | ترجمة | Fix blank page before long cards when printing | [#3845](https://github.com/tabler/tabler/pull/3845) | مفتوح |
-| [pinsay-figma-plugin](https://github.com/pinsay-dev/pinsay-figma-plugin) | توثيق | Arabic README (README.ar.md) and language switch | [#1](https://github.com/pinsay-dev/pinsay-figma-plugin/pull/1) | مفتوح |
-| [pinsay-claude-plugin](https://github.com/pinsay-dev/pinsay-claude-plugin) | توثيق | Arabic README (README.ar.md) and language switch | [#1](https://github.com/pinsay-dev/pinsay-claude-plugin/pull/1) | مفتوح |
+| [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | توثيق | Arabic README (README_AR.md) and language switch | [#191](https://github.com/Vincentwei1021/video-shotcraft/pull/191) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |

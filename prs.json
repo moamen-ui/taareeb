@@ -881,5 +881,10 @@
     "repo": "pinsay-dev/pinsay-claude-plugin",
     "pr": 1,
     "what": "Arabic README (README.ar.md) and language switch"
+  },
+  {
+    "repo": "Vincentwei1021/video-shotcraft",
+    "pr": 191,
+    "what": "Arabic README (README_AR.md) and language switch"
   }
 ]
