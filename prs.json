@@ -886,5 +886,10 @@
     "repo": "Vincentwei1021/video-shotcraft",
     "pr": 191,
     "what": "Arabic README (README_AR.md) and language switch"
+  },
+  {
+    "repo": "perses/shared",
+    "pr": 491,
+    "what": "Table cells keep the row height while hovered (single-column rows collapsed)"
   }
 ]
