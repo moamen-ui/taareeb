@@ -876,5 +876,10 @@
     "repo": "pinsay-dev/pinsay-figma-plugin",
     "pr": 1,
     "what": "Arabic README (README.ar.md) and language switch"
+  },
+  {
+    "repo": "pinsay-dev/pinsay-claude-plugin",
+    "pr": 1,
+    "what": "Arabic README (README.ar.md) and language switch"
   }
 ]
