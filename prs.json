@@ -851,5 +851,10 @@
     "repo": "WGDashboard/WGDashboard",
     "pr": 1434,
     "what": "Stop the navbar's config-list polling after sign-out/session expiry (no repeated 401s or stacked intervals)"
+  },
+  {
+    "repo": "shuaiplus/nodewarden",
+    "pr": 455,
+    "what": "Arabic web-vault locale (1,542 strings) with RTL via logical CSS properties"
   }
 ]
