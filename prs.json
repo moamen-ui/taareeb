@@ -856,5 +856,10 @@
     "repo": "shuaiplus/nodewarden",
     "pr": 455,
     "what": "Arabic web-vault locale (1,542 strings) with RTL via logical CSS properties"
+  },
+  {
+    "repo": "ArtalkJS/Artalk",
+    "pr": 1229,
+    "what": "Arabic locale for the comment widget, dashboard and backend messages"
   }
 ]
