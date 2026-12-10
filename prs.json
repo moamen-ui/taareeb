@@ -931,5 +931,10 @@
     "repo": "sftwrdotdev/Markpad",
     "pr": 1154,
     "what": "Arabic interface language (479 strings)"
+  },
+  {
+    "repo": "neomjs/neo",
+    "pr": 23968,
+    "what": "Fixes the Getting Started build-all claim and documents the local production preview"
   }
 ]
