@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **186** pull requests: **74** merged, **107** open, **5** closed without merge.
+Total: **187** pull requests: **75** merged, **107** open, **5** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -81,6 +81,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [pinsay-figma-plugin](https://github.com/pinsay-dev/pinsay-figma-plugin) | Docs | Arabic README (README.ar.md) and language switch | [#1](https://github.com/pinsay-dev/pinsay-figma-plugin/pull/1) | Merged |
 | [pinsay-claude-plugin](https://github.com/pinsay-dev/pinsay-claude-plugin) | Docs | Arabic README (README.ar.md) and language switch | [#1](https://github.com/pinsay-dev/pinsay-claude-plugin/pull/1) | Merged |
 | [career-ops](https://github.com/career-ops-hq/career-ops) | Translation | Fix web apply flow: fall back to the visible Apply control when the application link does not navigate | [#8952](https://github.com/career-ops-hq/career-ops/pull/8952) | Merged |
+| [neo](https://github.com/neomjs/neo) | Translation | Fixes the Getting Started build-all claim and documents the local production preview | [#23968](https://github.com/neomjs/neo/pull/23968) | Merged |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | Open |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | Open |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | Translation | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | Open |
@@ -186,8 +187,8 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [pontoon](https://github.com/mozilla/pontoon) | RTL | Mirrors the Fluent rich editor form in RTL locales (dir from locale, logical CSS) | [#4722](https://github.com/mozilla/pontoon/pull/4722) | Open |
 | [f2](https://github.com/ayoisaiah/f2) | Translation | Arabic translation of f2 CLI messages (help, errors, status, table) | [#152](https://github.com/ayoisaiah/f2/pull/152) | Open |
 | [Markpad](https://github.com/sftwrdotdev/Markpad) | Translation | Arabic interface language (479 strings) | [#1154](https://github.com/sftwrdotdev/Markpad/pull/1154) | Open |
-| [neo](https://github.com/neomjs/neo) | Translation | Fixes the Getting Started build-all claim and documents the local production preview | [#23968](https://github.com/neomjs/neo/pull/23968) | Open |
 | [FluentCleaner](https://github.com/builtbybel/FluentCleaner) | Translation | Arabic translation for the Modern (WinUI 3) app, ar-EG Resources.resw, 388 keys | [#300](https://github.com/builtbybel/FluentCleaner/pull/300) | Open |
+| [neo](https://github.com/neomjs/neo) | Translation | Points the Home Brain cards and JSON-LD to first-party learn pages instead of GitHub | [#23972](https://github.com/neomjs/neo/pull/23972) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

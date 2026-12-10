@@ -941,5 +941,10 @@
     "repo": "builtbybel/FluentCleaner",
     "pr": 300,
     "what": "Arabic translation for the Modern (WinUI 3) app, ar-EG Resources.resw, 388 keys"
+  },
+  {
+    "repo": "neomjs/neo",
+    "pr": 23972,
+    "what": "Points the Home Brain cards and JSON-LD to first-party learn pages instead of GitHub"
   }
 ]
