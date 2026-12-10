@@ -866,5 +866,10 @@
     "repo": "mdn/content",
     "pr": 46972,
     "what": "Fix inverted summary sentence on String.prototype.endsWith() page"
+  },
+  {
+    "repo": "tabler/tabler",
+    "pr": 3845,
+    "what": "Fix blank page before long cards when printing"
   }
 ]
