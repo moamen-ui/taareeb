@@ -911,5 +911,10 @@
     "repo": "Scylark/recap",
     "pr": 5,
     "what": "Arabic README (README.ar.md) and language switch"
+  },
+  {
+    "repo": "greghesp/ha-bambulab",
+    "pr": 2468,
+    "what": "Arabic translation for the Bambu Lab Home Assistant integration (666 strings)"
   }
 ]
