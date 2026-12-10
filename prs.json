@@ -926,5 +926,10 @@
     "repo": "ayoisaiah/f2",
     "pr": 152,
     "what": "Arabic translation of f2 CLI messages (help, errors, status, table)"
+  },
+  {
+    "repo": "sftwrdotdev/Markpad",
+    "pr": 1154,
+    "what": "Arabic interface language (479 strings)"
   }
 ]
