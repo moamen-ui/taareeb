@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **169** طلبُ دمجٍ (PR): **62** مدموج، و**102** مفتوح، و**5** مغلقٌ دون دمج.
+الإجمالي: **169** طلبُ دمجٍ (PR): **64** مدموج، و**100** مفتوح، و**5** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -67,8 +67,10 @@
 | [buefy](https://github.com/buefy/buefy) | ترجمة | Fix Taginput adding a tag twice on Tab with allow-duplicates (#4378) | [#4423](https://github.com/buefy/buefy/pull/4423) | مدموج |
 | [MarkFlowy](https://github.com/drl990114/MarkFlowy) | ترجمة | Arabic localization (ar-EG): 1,335 desktop + 67 editor strings | [#1329](https://github.com/drl990114/MarkFlowy/pull/1329) | مدموج |
 | [FastGPT](https://github.com/labring/FastGPT) | توثيق | Arabic README (README_ar.md) and language-switcher link in all README files | [#8838](https://github.com/labring/FastGPT/pull/8838) | مدموج |
+| [HuLa](https://github.com/HuLaSpark/HuLa) | ترجمة | new Arabic UI locale (ar-EG): 1,464 strings, language pickers, auto-detect, Naive UI and dayjs locales | [#554](https://github.com/HuLaSpark/HuLa/pull/554) | مدموج |
 | [mq](https://github.com/harehare/mq) | ترجمة | Streaming mode (mq --stream) reports invalid UTF-8 input with the same byte offset and hint as normal file and stdin input | [#3164](https://github.com/harehare/mq/pull/3164) | مدموج |
 | [MoeMemosAndroid](https://github.com/mudkipme/MoeMemosAndroid) | ترجمة | Arabic UI translation (186 strings) + language picker entry | [#431](https://github.com/mudkipme/MoeMemosAndroid/pull/431) | مدموج |
+| [nodewarden](https://github.com/shuaiplus/nodewarden) | دعم RTL | Arabic web-vault locale (1,542 strings) with RTL via logical CSS properties | [#455](https://github.com/shuaiplus/nodewarden/pull/455) | مدموج |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | دعم RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | مفتوح |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | دعم RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | مفتوح |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | ترجمة | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | مفتوح |
@@ -152,7 +154,6 @@
 | [sqladmin](https://github.com/smithyhq/sqladmin) | ترجمة | Arabic admin UI translation (60 gettext strings, ar catalog + tests) | [#1190](https://github.com/smithyhq/sqladmin/pull/1190) | مفتوح |
 | [lap](https://github.com/julyx10/lap) | ترجمة | Arabic UI locale ar (1,499 strings, all keys) | [#645](https://github.com/julyx10/lap/pull/645) | مفتوح |
 | [vega](https://github.com/vega/vega) | ترجمة | Fix crossfilter reinit on modify-only changesets (stale filtered points, #4448) | [#4449](https://github.com/vega/vega/pull/4449) | مفتوح |
-| [HuLa](https://github.com/HuLaSpark/HuLa) | ترجمة | new Arabic UI locale (ar-EG): 1,464 strings, language pickers, auto-detect, Naive UI and dayjs locales | [#554](https://github.com/HuLaSpark/HuLa/pull/554) | مفتوح |
 | [gridstack.js](https://github.com/gridstack/gridstack.js) | ترجمة | fix: updateOptions() ignores stale children during a drag/resize, so wrapper re-renders no longer snap the item back (#3474) | [#3488](https://github.com/gridstack/gridstack.js/pull/3488) | مفتوح |
 | [yopass](https://github.com/jhaals/yopass) | دعم RTL | Arabic UI translation (289 strings, six plural forms) on the existing RTL support | [#4318](https://github.com/jhaals/yopass/pull/4318) | مفتوح |
 | [open-codesign](https://github.com/OpenCoworkAI/open-codesign) | ترجمة | Adds Arabic (ar-EG) UI locale with six plural forms, language picker entry, and key-parity tests. | [#591](https://github.com/OpenCoworkAI/open-codesign/pull/591) | مفتوح |
@@ -170,7 +171,6 @@
 | [zotero-pdf-translate](https://github.com/windingwind/zotero-pdf-translate) | ترجمة | Arabic UI translation (ar) for all Fluent files | [#1517](https://github.com/windingwind/zotero-pdf-translate/pull/1517) | مفتوح |
 | [twinny](https://github.com/twinnydotdev/twinny) | ترجمة | Arabic (ar-EG) webview locale, 547 strings with six plural forms, plus Arabic reading-order fix | [#601](https://github.com/twinnydotdev/twinny/pull/601) | مفتوح |
 | [WGDashboard](https://github.com/WGDashboard/WGDashboard) | ترجمة | Stop the navbar's config-list polling after sign-out/session expiry (no repeated 401s or stacked intervals) | [#1434](https://github.com/WGDashboard/WGDashboard/pull/1434) | مفتوح |
-| [nodewarden](https://github.com/shuaiplus/nodewarden) | دعم RTL | Arabic web-vault locale (1,542 strings) with RTL via logical CSS properties | [#455](https://github.com/shuaiplus/nodewarden/pull/455) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |
