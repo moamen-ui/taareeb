@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **176** طلبُ دمجٍ (PR): **68** مدموج، و**103** مفتوح، و**5** مغلقٌ دون دمج.
+الإجمالي: **177** طلبُ دمجٍ (PR): **69** مدموج، و**103** مفتوح، و**5** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -62,6 +62,7 @@
 | [sokuji](https://github.com/kizuna-ai-lab/sokuji) | دعم RTL | RTL layout for Arabic: document dir from the UI language, logical spacing in the main panel footer and export menu | [#937](https://github.com/kizuna-ai-lab/sokuji/pull/937) | مدموج |
 | [chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) | دعم RTL | Arabic (ar) UI locale: 100 keys, registered like the Russian locale; translation only, no RTL layout | [#435](https://github.com/pionxzh/chatgpt-exporter/pull/435) | مدموج |
 | [dashbeam](https://github.com/tonyantony300/dashbeam) | ترجمة | Complete Arabic UI translation (169 missing keys + 17 untranslated) | [#388](https://github.com/tonyantony300/dashbeam/pull/388) | مدموج |
+| [ComfyUI-Lora-Manager](https://github.com/willmiao/ComfyUI-Lora-Manager) | ترجمة | New Arabic UI locale: 2,676 strings, language registered in the settings select | [#1257](https://github.com/willmiao/ComfyUI-Lora-Manager/pull/1257) | مدموج |
 | [Final2x](https://github.com/EutropicAI/Final2x) | دعم RTL | Arabic UI locale (24 strings) + dir=auto for the mixed-direction precision tooltip | [#736](https://github.com/EutropicAI/Final2x/pull/736) | مدموج |
 | [NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) | ترجمة | Arabic UI locale ar-EG (296 strings, all keys) | [#356](https://github.com/gamosoft/NoteDiscovery/pull/356) | مدموج |
 | [buefy](https://github.com/buefy/buefy) | ترجمة | Fix Taginput adding a tag twice on Tab with allow-duplicates (#4378) | [#4423](https://github.com/buefy/buefy/pull/4423) | مدموج |
@@ -151,7 +152,6 @@
 | [hermes-agent](https://github.com/NousResearch/hermes-agent) | دعم RTL | Fix RTL titlebar reservations so the Settings button stays clickable in Arabic (#136275) | [#166249](https://github.com/NousResearch/hermes-agent/pull/166249) | مفتوح |
 | [RapidRAW](https://github.com/CyberTimon/RapidRAW) | ترجمة | Arabic interface translation (ar-EG, 2,961 keys with six plural forms) and language picker entry | [#2431](https://github.com/CyberTimon/RapidRAW/pull/2431) | مفتوح |
 | [swiper](https://github.com/nolimits4web/swiper) | دعم RTL | RTL fix: mousewheel with loop and freeMode no longer jumps when slides are moved (issue 7797), with regression test | [#8292](https://github.com/nolimits4web/swiper/pull/8292) | مفتوح |
-| [ComfyUI-Lora-Manager](https://github.com/willmiao/ComfyUI-Lora-Manager) | ترجمة | New Arabic UI locale: 2,676 strings, language registered in the settings select | [#1257](https://github.com/willmiao/ComfyUI-Lora-Manager/pull/1257) | مفتوح |
 | [x18n](https://github.com/x18n-dev/x18n) | ترجمة | New Arabic locale for the x18n UI (225 messages) and VS Code extension (128 strings) | [#189](https://github.com/x18n-dev/x18n/pull/189) | مفتوح |
 | [swagger-ui](https://github.com/swagger-api/swagger-ui) | ترجمة | Accessibility fix: Authorize and Logout buttons in the auth dialog use their visible text as accessible name (WCAG 2.5.3) | [#11179](https://github.com/swagger-api/swagger-ui/pull/11179) | مفتوح |
 | [vitepress](https://github.com/vuejs/vitepress) | ترجمة | perf fix: lastUpdated no longer spawns git once per untracked page (issue #5612) | [#5613](https://github.com/vuejs/vitepress/pull/5613) | مفتوح |
@@ -178,6 +178,7 @@
 | [tabler](https://github.com/tabler/tabler) | ترجمة | Fix blank page before long cards when printing | [#3845](https://github.com/tabler/tabler/pull/3845) | مفتوح |
 | [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | توثيق | Arabic README (README_AR.md) and language switch | [#191](https://github.com/Vincentwei1021/video-shotcraft/pull/191) | مفتوح |
 | [shared](https://github.com/perses/shared) | ترجمة | Table cells keep the row height while hovered (single-column rows collapsed) | [#491](https://github.com/perses/shared/pull/491) | مفتوح |
+| [gpui-kit](https://github.com/longbridge/gpui-kit) | ترجمة | Arabic (ar) for all 127 component UI strings | [#4603](https://github.com/longbridge/gpui-kit/pull/4603) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |

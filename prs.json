@@ -891,5 +891,10 @@
     "repo": "perses/shared",
     "pr": 491,
     "what": "Table cells keep the row height while hovered (single-column rows collapsed)"
+  },
+  {
+    "repo": "longbridge/gpui-kit",
+    "pr": 4603,
+    "what": "Arabic (ar) for all 127 component UI strings"
   }
 ]
