@@ -861,5 +861,10 @@
     "repo": "ArtalkJS/Artalk",
     "pr": 1229,
     "what": "Arabic locale for the comment widget, dashboard and backend messages"
+  },
+  {
+    "repo": "mdn/content",
+    "pr": 46972,
+    "what": "Fix inverted summary sentence on String.prototype.endsWith() page"
   }
 ]
