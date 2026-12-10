@@ -916,5 +916,10 @@
     "repo": "greghesp/ha-bambulab",
     "pr": 2468,
     "what": "Arabic translation for the Bambu Lab Home Assistant integration (666 strings)"
+  },
+  {
+    "repo": "mozilla/pontoon",
+    "pr": 4722,
+    "what": "Mirrors the Fluent rich editor form in RTL locales (dir from locale, logical CSS)"
   }
 ]

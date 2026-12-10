@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **181** pull requests: **70** merged, **106** open, **5** closed without merge.
+Total: **182** pull requests: **73** merged, **104** open, **5** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -13,6 +13,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [docmd](https://github.com/docmd-io/docmd) | RTL | CSS logical properties and Arabic font for RTL | [#318](https://github.com/docmd-io/docmd/pull/318) | Merged |
 | [docmd](https://github.com/docmd-io/docmd) | RTL | Fix RTL dir attribute escaping (RTL did not work on pages) | [#319](https://github.com/docmd-io/docmd/pull/319) | Merged |
 | [maxun](https://github.com/getmaxun/maxun) | Translation | Arabic translation | [#1327](https://github.com/getmaxun/maxun/pull/1327) | Merged |
+| [metacubexd](https://github.com/MetaCubeX/metacubexd) | Translation | Arabic translation | [#2297](https://github.com/MetaCubeX/metacubexd/pull/2297) | Merged |
 | [dozzle](https://github.com/amir20/dozzle) | Translation | Arabic translation with CLDR plural rule | [#5782](https://github.com/amir20/dozzle/pull/5782) | Merged |
 | [editor](https://github.com/mdx-editor/editor) | Translation | Arabic translation | [#1005](https://github.com/mdx-editor/editor/pull/1005) | Merged |
 | [django-jazzmin](https://github.com/farridav/django-jazzmin) | Translation | Arabic translation | [#705](https://github.com/farridav/django-jazzmin/pull/705) | Merged |
@@ -70,10 +71,12 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [lap](https://github.com/julyx10/lap) | Translation | Arabic UI locale ar (1,499 strings, all keys) | [#645](https://github.com/julyx10/lap/pull/645) | Merged |
 | [FastGPT](https://github.com/labring/FastGPT) | Docs | Arabic README (README_ar.md) and language-switcher link in all README files | [#8838](https://github.com/labring/FastGPT/pull/8838) | Merged |
 | [HuLa](https://github.com/HuLaSpark/HuLa) | Translation | new Arabic UI locale (ar-EG): 1,464 strings, language pickers, auto-detect, Naive UI and dayjs locales | [#554](https://github.com/HuLaSpark/HuLa/pull/554) | Merged |
+| [yopass](https://github.com/jhaals/yopass) | RTL | Arabic UI translation (289 strings, six plural forms) on the existing RTL support | [#4318](https://github.com/jhaals/yopass/pull/4318) | Merged |
 | [mq](https://github.com/harehare/mq) | Translation | Streaming mode (mq --stream) reports invalid UTF-8 input with the same byte offset and hint as normal file and stdin input | [#3164](https://github.com/harehare/mq/pull/3164) | Merged |
 | [MoeMemosAndroid](https://github.com/mudkipme/MoeMemosAndroid) | Translation | Arabic UI translation (186 strings) + language picker entry | [#431](https://github.com/mudkipme/MoeMemosAndroid/pull/431) | Merged |
 | [pinsay-extension](https://github.com/pinsay-dev/pinsay-extension) | Docs | README.ar.md Arabic README and language switch | [#1](https://github.com/pinsay-dev/pinsay-extension/pull/1) | Merged |
 | [pinsay-docs](https://github.com/pinsay-dev/pinsay-docs) | Translation | Arabic translation of all docs pages (ar/) | [#1](https://github.com/pinsay-dev/pinsay-docs/pull/1) | Merged |
+| [WGDashboard](https://github.com/WGDashboard/WGDashboard) | Translation | Stop the navbar's config-list polling after sign-out/session expiry (no repeated 401s or stacked intervals) | [#1434](https://github.com/WGDashboard/WGDashboard/pull/1434) | Merged |
 | [nodewarden](https://github.com/shuaiplus/nodewarden) | RTL | Arabic web-vault locale (1,542 strings) with RTL via logical CSS properties | [#455](https://github.com/shuaiplus/nodewarden/pull/455) | Merged |
 | [pinsay-figma-plugin](https://github.com/pinsay-dev/pinsay-figma-plugin) | Docs | Arabic README (README.ar.md) and language switch | [#1](https://github.com/pinsay-dev/pinsay-figma-plugin/pull/1) | Merged |
 | [pinsay-claude-plugin](https://github.com/pinsay-dev/pinsay-claude-plugin) | Docs | Arabic README (README.ar.md) and language switch | [#1](https://github.com/pinsay-dev/pinsay-claude-plugin/pull/1) | Merged |
@@ -86,7 +89,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [plane](https://github.com/makeplane/plane) | Translation | Arabic translation | [#10473](https://github.com/makeplane/plane/pull/10473) | Open |
 | [bytebase](https://github.com/bytebase/bytebase) | Translation | Arabic translation | [#22329](https://github.com/bytebase/bytebase/pull/22329) | Open |
 | [dyad](https://github.com/dyad-sh/dyad) | Translation | Arabic translation | [#5117](https://github.com/dyad-sh/dyad/pull/5117) | Open |
-| [metacubexd](https://github.com/MetaCubeX/metacubexd) | Translation | Arabic translation | [#2297](https://github.com/MetaCubeX/metacubexd/pull/2297) | Open |
 | [vscode-project-manager](https://github.com/alefragnani/vscode-project-manager) | Translation | Arabic localization | [#1011](https://github.com/alefragnani/vscode-project-manager/pull/1011) | Open |
 | [kener](https://github.com/rajnandan1/kener) | Translation | Arabic translation and count-format fixes | [#960](https://github.com/rajnandan1/kener/pull/960) | Open |
 | [datatable](https://github.com/frappe/datatable) | Translation | Arabic translation | [#275](https://github.com/frappe/datatable/pull/275) | Open |
@@ -159,7 +161,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [sqladmin](https://github.com/smithyhq/sqladmin) | Translation | Arabic admin UI translation (60 gettext strings, ar catalog + tests) | [#1190](https://github.com/smithyhq/sqladmin/pull/1190) | Open |
 | [vega](https://github.com/vega/vega) | Translation | Fix crossfilter reinit on modify-only changesets (stale filtered points, #4448) | [#4449](https://github.com/vega/vega/pull/4449) | Open |
 | [gridstack.js](https://github.com/gridstack/gridstack.js) | Translation | fix: updateOptions() ignores stale children during a drag/resize, so wrapper re-renders no longer snap the item back (#3474) | [#3488](https://github.com/gridstack/gridstack.js/pull/3488) | Open |
-| [yopass](https://github.com/jhaals/yopass) | RTL | Arabic UI translation (289 strings, six plural forms) on the existing RTL support | [#4318](https://github.com/jhaals/yopass/pull/4318) | Open |
 | [open-codesign](https://github.com/OpenCoworkAI/open-codesign) | Translation | Adds Arabic (ar-EG) UI locale with six plural forms, language picker entry, and key-parity tests. | [#591](https://github.com/OpenCoworkAI/open-codesign/pull/591) | Open |
 | [ifme](https://github.com/ifmeorg/ifme) | RTL | Arabic UI locale (ar) with RTL layout for the if-me mental health app | [#2583](https://github.com/ifmeorg/ifme/pull/2583) | Open |
 | [vuetify](https://github.com/vuetifyjs/vuetify) | Translation | Fix VSelect losing focus after picking an item inside a VDialog | [#23476](https://github.com/vuetifyjs/vuetify/pull/23476) | Open |
@@ -172,7 +173,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [ionic-framework](https://github.com/ionic-team/ionic-framework) | Translation | Keep ion-input/textarea/select height when the error text appears (#31030) | [#31909](https://github.com/ionic-team/ionic-framework/pull/31909) | Open |
 | [zotero-pdf-translate](https://github.com/windingwind/zotero-pdf-translate) | Translation | Arabic UI translation (ar) for all Fluent files | [#1517](https://github.com/windingwind/zotero-pdf-translate/pull/1517) | Open |
 | [twinny](https://github.com/twinnydotdev/twinny) | Translation | Arabic (ar-EG) webview locale, 547 strings with six plural forms, plus Arabic reading-order fix | [#601](https://github.com/twinnydotdev/twinny/pull/601) | Open |
-| [WGDashboard](https://github.com/WGDashboard/WGDashboard) | Translation | Stop the navbar's config-list polling after sign-out/session expiry (no repeated 401s or stacked intervals) | [#1434](https://github.com/WGDashboard/WGDashboard/pull/1434) | Open |
 | [Artalk](https://github.com/ArtalkJS/Artalk) | Translation | Arabic locale for the comment widget, dashboard and backend messages | [#1229](https://github.com/ArtalkJS/Artalk/pull/1229) | Open |
 | [content](https://github.com/mdn/content) | Translation | Fix inverted summary sentence on String.prototype.endsWith() page | [#46972](https://github.com/mdn/content/pull/46972) | Open |
 | [tabler](https://github.com/tabler/tabler) | Translation | Fix blank page before long cards when printing | [#3845](https://github.com/tabler/tabler/pull/3845) | Open |
@@ -183,6 +183,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [waline](https://github.com/walinejs/waline) | RTL | Arabic locale for the comment widget and server messages, RTL widget root | [#4127](https://github.com/walinejs/waline/pull/4127) | Open |
 | [recap](https://github.com/Scylark/recap) | Docs | Arabic README (README.ar.md) and language switch | [#5](https://github.com/Scylark/recap/pull/5) | Open |
 | [ha-bambulab](https://github.com/greghesp/ha-bambulab) | Translation | Arabic translation for the Bambu Lab Home Assistant integration (666 strings) | [#2468](https://github.com/greghesp/ha-bambulab/pull/2468) | Open |
+| [pontoon](https://github.com/mozilla/pontoon) | RTL | Mirrors the Fluent rich editor form in RTL locales (dir from locale, logical CSS) | [#4722](https://github.com/mozilla/pontoon/pull/4722) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |
