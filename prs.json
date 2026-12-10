@@ -846,5 +846,10 @@
     "repo": "twinnydotdev/twinny",
     "pr": 601,
     "what": "Arabic (ar-EG) webview locale, 547 strings with six plural forms, plus Arabic reading-order fix"
+  },
+  {
+    "repo": "WGDashboard/WGDashboard",
+    "pr": 1434,
+    "what": "Stop the navbar's config-list polling after sign-out/session expiry (no repeated 401s or stacked intervals)"
   }
 ]
