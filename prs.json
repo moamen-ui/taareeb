@@ -901,5 +901,10 @@
     "repo": "career-ops-hq/career-ops",
     "pr": 8952,
     "what": "Fix web apply flow: fall back to the visible Apply control when the application link does not navigate"
+  },
+  {
+    "repo": "walinejs/waline",
+    "pr": 4127,
+    "what": "Arabic locale for the comment widget and server messages, RTL widget root"
   }
 ]
