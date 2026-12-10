@@ -896,5 +896,10 @@
     "repo": "longbridge/gpui-kit",
     "pr": 4603,
     "what": "Arabic (ar) for all 127 component UI strings"
+  },
+  {
+    "repo": "career-ops-hq/career-ops",
+    "pr": 8952,
+    "what": "Fix web apply flow: fall back to the visible Apply control when the application link does not navigate"
   }
 ]
