@@ -966,5 +966,10 @@
     "repo": "blakeblackshear/frigate-hass-integration",
     "pr": 1201,
     "what": "Arabic translation for the Frigate Home Assistant integration (config, options, repairs, profile state)"
+  },
+  {
+    "repo": "Scylark/playback",
+    "pr": 5,
+    "what": "Arabic README"
   }
 ]

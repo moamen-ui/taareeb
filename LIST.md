@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **191** طلبُ دمجٍ (PR): **77** مدموج، و**109** مفتوح، و**5** مغلقٌ دون دمج.
+الإجمالي: **192** طلبُ دمجٍ (PR): **77** مدموج، و**110** مفتوح، و**5** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -193,6 +193,7 @@
 | [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | ترجمة | Fix hide-voice-button CSS rule dropped by nested :has() | [#560](https://github.com/WhiteBr1ck/agy-powertools/pull/560) | مفتوح |
 | [PolyStrata](https://github.com/simplexai-labs/PolyStrata) | دعم RTL | Arabic web UI locale (55 strings) + RTL registration | [#642](https://github.com/simplexai-labs/PolyStrata/pull/642) | مفتوح |
 | [frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) | ترجمة | Arabic translation for the Frigate Home Assistant integration (config, options, repairs, profile state) | [#1201](https://github.com/blakeblackshear/frigate-hass-integration/pull/1201) | مفتوح |
+| [playback](https://github.com/Scylark/playback) | توثيق | Arabic README | [#5](https://github.com/Scylark/playback/pull/5) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |
