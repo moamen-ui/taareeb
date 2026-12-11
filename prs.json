@@ -951,5 +951,10 @@
     "repo": "zhitongblog/solomd",
     "pr": 853,
     "what": "Arabic UI locale (2,303 keys) for the SoloMD Markdown editor"
+  },
+  {
+    "repo": "WhiteBr1ck/agy-powertools",
+    "pr": 560,
+    "what": "Fix hide-voice-button CSS rule dropped by nested :has()"
   }
 ]
