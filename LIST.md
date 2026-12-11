@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **200** طلبُ دمجٍ (PR): **83** مدموج، و**111** مفتوح، و**6** مغلقٌ دون دمج.
+الإجمالي: **201** طلبُ دمجٍ (PR): **83** مدموج، و**112** مفتوح، و**6** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -201,6 +201,7 @@
 | [Millennium](https://github.com/SteamClientHomebrew/Millennium) | ترجمة | New Arabic locale (301/301 strings) for the Steam client mod framework | [#1025](https://github.com/SteamClientHomebrew/Millennium/pull/1025) | مفتوح |
 | [aider-desk](https://github.com/magiksoft/aider-desk) | ترجمة | Arabic UI locale (2091 strings, six plural forms) | [#1039](https://github.com/magiksoft/aider-desk/pull/1039) | مفتوح |
 | [Netcatty](https://github.com/binaricat/Netcatty) | ترجمة | Fix: send IP targets with SOCKS5 IPv4/IPv6 address types (#4791) | [#4795](https://github.com/binaricat/Netcatty/pull/4795) | مفتوح |
+| [discord.js](https://github.com/discordjs/discord.js) | ترجمة | Fix docs site joining words across line breaks in doc comments | [#11753](https://github.com/discordjs/discord.js/pull/11753) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |

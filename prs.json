@@ -1011,5 +1011,10 @@
     "repo": "binaricat/Netcatty",
     "pr": 4795,
     "what": "Fix: send IP targets with SOCKS5 IPv4/IPv6 address types (#4791)"
+  },
+  {
+    "repo": "discordjs/discord.js",
+    "pr": 11753,
+    "what": "Fix docs site joining words across line breaks in doc comments"
   }
 ]
