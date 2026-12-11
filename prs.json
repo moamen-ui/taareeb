@@ -986,5 +986,10 @@
     "repo": "academico-sis/academico",
     "pr": 508,
     "what": "Arabic translation: lang/ar.json (911 keys), Laravel framework files, RTL student layout"
+  },
+  {
+    "repo": "crimx/ext-saladict",
+    "pr": 2380,
+    "what": "Adds Arabic (ar) UI translation: options, popup, panel, manifest, 34 dictionaries, 5 sync services, language wiring"
   }
 ]
