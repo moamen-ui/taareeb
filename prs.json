@@ -981,5 +981,10 @@
     "repo": "jigjoy-ai/hronika",
     "pr": 35,
     "what": "Arabic README"
+  },
+  {
+    "repo": "academico-sis/academico",
+    "pr": 508,
+    "what": "Arabic translation: lang/ar.json (911 keys), Laravel framework files, RTL student layout"
   }
 ]

@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **194** pull requests: **81** merged, **108** open, **5** closed without merge.
+Total: **195** pull requests: **81** merged, **109** open, **5** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -196,6 +196,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [playback](https://github.com/Scylark/playback) | Docs | Arabic README | [#5](https://github.com/Scylark/playback/pull/5) | Open |
 | [obsidian-commander](https://github.com/jsmorabito/obsidian-commander) | Translation | Arabic translation of the plugin UI (145 strings) | [#231](https://github.com/jsmorabito/obsidian-commander/pull/231) | Open |
 | [hronika](https://github.com/jigjoy-ai/hronika) | Docs | Arabic README | [#35](https://github.com/jigjoy-ai/hronika/pull/35) | Open |
+| [academico](https://github.com/academico-sis/academico) | RTL | Arabic translation: lang/ar.json (911 keys), Laravel framework files, RTL student layout | [#508](https://github.com/academico-sis/academico/pull/508) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |
