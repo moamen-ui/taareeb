@@ -1001,5 +1001,10 @@
     "repo": "SteamClientHomebrew/Millennium",
     "pr": 1025,
     "what": "New Arabic locale (301/301 strings) for the Steam client mod framework"
+  },
+  {
+    "repo": "magiksoft/aider-desk",
+    "pr": 1039,
+    "what": "Arabic UI locale (2091 strings, six plural forms)"
   }
 ]

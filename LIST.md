@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **198** طلبُ دمجٍ (PR): **83** مدموج، و**109** مفتوح، و**6** مغلقٌ دون دمج.
+الإجمالي: **199** طلبُ دمجٍ (PR): **83** مدموج، و**110** مفتوح، و**6** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -199,6 +199,7 @@
 | [academico](https://github.com/academico-sis/academico) | دعم RTL | Arabic translation: lang/ar.json (911 keys), Laravel framework files, RTL student layout | [#508](https://github.com/academico-sis/academico/pull/508) | مفتوح |
 | [ext-saladict](https://github.com/crimx/ext-saladict) | ترجمة | Adds Arabic (ar) UI translation: options, popup, panel, manifest, 34 dictionaries, 5 sync services, language wiring | [#2380](https://github.com/crimx/ext-saladict/pull/2380) | مفتوح |
 | [Millennium](https://github.com/SteamClientHomebrew/Millennium) | ترجمة | New Arabic locale (301/301 strings) for the Steam client mod framework | [#1025](https://github.com/SteamClientHomebrew/Millennium/pull/1025) | مفتوح |
+| [aider-desk](https://github.com/magiksoft/aider-desk) | ترجمة | Arabic UI locale (2091 strings, six plural forms) | [#1039](https://github.com/magiksoft/aider-desk/pull/1039) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |
