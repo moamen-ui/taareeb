@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **201** pull requests: **83** merged, **112** open, **6** closed without merge.
+Total: **202** pull requests: **84** merged, **112** open, **6** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -89,6 +89,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [FluentCleaner](https://github.com/builtbybel/FluentCleaner) | Translation | Arabic translation for the Modern (WinUI 3) app, ar-EG Resources.resw, 388 keys | [#300](https://github.com/builtbybel/FluentCleaner/pull/300) | Merged |
 | [neo](https://github.com/neomjs/neo) | Translation | Points the Home Brain cards and JSON-LD to first-party learn pages instead of GitHub | [#23972](https://github.com/neomjs/neo/pull/23972) | Merged |
 | [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | Translation | Fix hide-voice-button CSS rule dropped by nested :has() | [#560](https://github.com/WhiteBr1ck/agy-powertools/pull/560) | Merged |
+| [obsidian-commander](https://github.com/jsmorabito/obsidian-commander) | Translation | Arabic translation of the plugin UI (145 strings) | [#231](https://github.com/jsmorabito/obsidian-commander/pull/231) | Merged |
 | [hatchzip](https://github.com/xevrion/hatchzip) | Translation | Arabic catalog for the desktop app (258 messages, six plural forms) and Arabic in the language picker | [#344](https://github.com/xevrion/hatchzip/pull/344) | Merged |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | Open |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | Open |
@@ -194,7 +195,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [PolyStrata](https://github.com/simplexai-labs/PolyStrata) | RTL | Arabic web UI locale (55 strings) + RTL registration | [#642](https://github.com/simplexai-labs/PolyStrata/pull/642) | Open |
 | [frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) | Translation | Arabic translation for the Frigate Home Assistant integration (config, options, repairs, profile state) | [#1201](https://github.com/blakeblackshear/frigate-hass-integration/pull/1201) | Open |
 | [playback](https://github.com/Scylark/playback) | Docs | Arabic README | [#5](https://github.com/Scylark/playback/pull/5) | Open |
-| [obsidian-commander](https://github.com/jsmorabito/obsidian-commander) | Translation | Arabic translation of the plugin UI (145 strings) | [#231](https://github.com/jsmorabito/obsidian-commander/pull/231) | Open |
 | [hronika](https://github.com/jigjoy-ai/hronika) | Docs | Arabic README | [#35](https://github.com/jigjoy-ai/hronika/pull/35) | Open |
 | [academico](https://github.com/academico-sis/academico) | RTL | Arabic translation: lang/ar.json (911 keys), Laravel framework files, RTL student layout | [#508](https://github.com/academico-sis/academico/pull/508) | Open |
 | [ext-saladict](https://github.com/crimx/ext-saladict) | Translation | Adds Arabic (ar) UI translation: options, popup, panel, manifest, 34 dictionaries, 5 sync services, language wiring | [#2380](https://github.com/crimx/ext-saladict/pull/2380) | Open |
@@ -202,6 +202,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [aider-desk](https://github.com/magiksoft/aider-desk) | Translation | Arabic UI locale (2091 strings, six plural forms) | [#1039](https://github.com/magiksoft/aider-desk/pull/1039) | Open |
 | [Netcatty](https://github.com/binaricat/Netcatty) | Translation | Fix: send IP targets with SOCKS5 IPv4/IPv6 address types (#4791) | [#4795](https://github.com/binaricat/Netcatty/pull/4795) | Open |
 | [discord.js](https://github.com/discordjs/discord.js) | Translation | Fix docs site joining words across line breaks in doc comments | [#11753](https://github.com/discordjs/discord.js/pull/11753) | Open |
+| [Girru](https://github.com/Dpro-at/Girru) | Translation | Arabic (ar) draft language with the sign-in area (125 strings) | [#421](https://github.com/Dpro-at/Girru/pull/421) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **201** طلبُ دمجٍ (PR): **83** مدموج، و**112** مفتوح، و**6** مغلقٌ دون دمج.
+الإجمالي: **202** طلبُ دمجٍ (PR): **84** مدموج، و**112** مفتوح، و**6** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -89,6 +89,7 @@
 | [FluentCleaner](https://github.com/builtbybel/FluentCleaner) | ترجمة | Arabic translation for the Modern (WinUI 3) app, ar-EG Resources.resw, 388 keys | [#300](https://github.com/builtbybel/FluentCleaner/pull/300) | مدموج |
 | [neo](https://github.com/neomjs/neo) | ترجمة | Points the Home Brain cards and JSON-LD to first-party learn pages instead of GitHub | [#23972](https://github.com/neomjs/neo/pull/23972) | مدموج |
 | [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | ترجمة | Fix hide-voice-button CSS rule dropped by nested :has() | [#560](https://github.com/WhiteBr1ck/agy-powertools/pull/560) | مدموج |
+| [obsidian-commander](https://github.com/jsmorabito/obsidian-commander) | ترجمة | Arabic translation of the plugin UI (145 strings) | [#231](https://github.com/jsmorabito/obsidian-commander/pull/231) | مدموج |
 | [hatchzip](https://github.com/xevrion/hatchzip) | ترجمة | Arabic catalog for the desktop app (258 messages, six plural forms) and Arabic in the language picker | [#344](https://github.com/xevrion/hatchzip/pull/344) | مدموج |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | دعم RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | مفتوح |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | دعم RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | مفتوح |
@@ -194,7 +195,6 @@
 | [PolyStrata](https://github.com/simplexai-labs/PolyStrata) | دعم RTL | Arabic web UI locale (55 strings) + RTL registration | [#642](https://github.com/simplexai-labs/PolyStrata/pull/642) | مفتوح |
 | [frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) | ترجمة | Arabic translation for the Frigate Home Assistant integration (config, options, repairs, profile state) | [#1201](https://github.com/blakeblackshear/frigate-hass-integration/pull/1201) | مفتوح |
 | [playback](https://github.com/Scylark/playback) | توثيق | Arabic README | [#5](https://github.com/Scylark/playback/pull/5) | مفتوح |
-| [obsidian-commander](https://github.com/jsmorabito/obsidian-commander) | ترجمة | Arabic translation of the plugin UI (145 strings) | [#231](https://github.com/jsmorabito/obsidian-commander/pull/231) | مفتوح |
 | [hronika](https://github.com/jigjoy-ai/hronika) | توثيق | Arabic README | [#35](https://github.com/jigjoy-ai/hronika/pull/35) | مفتوح |
 | [academico](https://github.com/academico-sis/academico) | دعم RTL | Arabic translation: lang/ar.json (911 keys), Laravel framework files, RTL student layout | [#508](https://github.com/academico-sis/academico/pull/508) | مفتوح |
 | [ext-saladict](https://github.com/crimx/ext-saladict) | ترجمة | Adds Arabic (ar) UI translation: options, popup, panel, manifest, 34 dictionaries, 5 sync services, language wiring | [#2380](https://github.com/crimx/ext-saladict/pull/2380) | مفتوح |
@@ -202,6 +202,7 @@
 | [aider-desk](https://github.com/magiksoft/aider-desk) | ترجمة | Arabic UI locale (2091 strings, six plural forms) | [#1039](https://github.com/magiksoft/aider-desk/pull/1039) | مفتوح |
 | [Netcatty](https://github.com/binaricat/Netcatty) | ترجمة | Fix: send IP targets with SOCKS5 IPv4/IPv6 address types (#4791) | [#4795](https://github.com/binaricat/Netcatty/pull/4795) | مفتوح |
 | [discord.js](https://github.com/discordjs/discord.js) | ترجمة | Fix docs site joining words across line breaks in doc comments | [#11753](https://github.com/discordjs/discord.js/pull/11753) | مفتوح |
+| [Girru](https://github.com/Dpro-at/Girru) | ترجمة | Arabic (ar) draft language with the sign-in area (125 strings) | [#421](https://github.com/Dpro-at/Girru/pull/421) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |
