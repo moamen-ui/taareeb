@@ -976,5 +976,10 @@
     "repo": "jsmorabito/obsidian-commander",
     "pr": 231,
     "what": "Arabic translation of the plugin UI (145 strings)"
+  },
+  {
+    "repo": "jigjoy-ai/hronika",
+    "pr": 35,
+    "what": "Arabic README"
   }
 ]
