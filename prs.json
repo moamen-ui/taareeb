@@ -961,5 +961,10 @@
     "repo": "simplexai-labs/PolyStrata",
     "pr": 642,
     "what": "Arabic web UI locale (55 strings) + RTL registration"
+  },
+  {
+    "repo": "blakeblackshear/frigate-hass-integration",
+    "pr": 1201,
+    "what": "Arabic translation for the Frigate Home Assistant integration (config, options, repairs, profile state)"
   }
 ]
