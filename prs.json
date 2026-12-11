@@ -1021,5 +1021,10 @@
     "repo": "Dpro-at/Girru",
     "pr": 421,
     "what": "Arabic (ar) draft language with the sign-in area (125 strings)"
+  },
+  {
+    "repo": "Eugeny/tabby",
+    "pr": 12029,
+    "what": "Keep the preference order of SSH algorithm lists (stronger KEX/ciphers/MACs preferred)"
   }
 ]

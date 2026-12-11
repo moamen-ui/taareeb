@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **202** طلبُ دمجٍ (PR): **84** مدموج، و**112** مفتوح، و**6** مغلقٌ دون دمج.
+الإجمالي: **203** طلبُ دمجٍ (PR): **85** مدموج، و**112** مفتوح، و**6** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -73,6 +73,7 @@
 | [HuLa](https://github.com/HuLaSpark/HuLa) | ترجمة | new Arabic UI locale (ar-EG): 1,464 strings, language pickers, auto-detect, Naive UI and dayjs locales | [#554](https://github.com/HuLaSpark/HuLa/pull/554) | مدموج |
 | [yopass](https://github.com/jhaals/yopass) | دعم RTL | Arabic UI translation (289 strings, six plural forms) on the existing RTL support | [#4318](https://github.com/jhaals/yopass/pull/4318) | مدموج |
 | [mq](https://github.com/harehare/mq) | ترجمة | Streaming mode (mq --stream) reports invalid UTF-8 input with the same byte offset and hint as normal file and stdin input | [#3164](https://github.com/harehare/mq/pull/3164) | مدموج |
+| [ifme](https://github.com/ifmeorg/ifme) | دعم RTL | Arabic UI locale (ar) with RTL layout for the if-me mental health app | [#2583](https://github.com/ifmeorg/ifme/pull/2583) | مدموج |
 | [MoeMemosAndroid](https://github.com/mudkipme/MoeMemosAndroid) | ترجمة | Arabic UI translation (186 strings) + language picker entry | [#431](https://github.com/mudkipme/MoeMemosAndroid/pull/431) | مدموج |
 | [pinsay-extension](https://github.com/pinsay-dev/pinsay-extension) | توثيق | README.ar.md Arabic README and language switch | [#1](https://github.com/pinsay-dev/pinsay-extension/pull/1) | مدموج |
 | [pinsay-docs](https://github.com/pinsay-dev/pinsay-docs) | ترجمة | Arabic translation of all docs pages (ar/) | [#1](https://github.com/pinsay-dev/pinsay-docs/pull/1) | مدموج |
@@ -173,7 +174,6 @@
 | [vega](https://github.com/vega/vega) | ترجمة | Fix crossfilter reinit on modify-only changesets (stale filtered points, #4448) | [#4449](https://github.com/vega/vega/pull/4449) | مفتوح |
 | [gridstack.js](https://github.com/gridstack/gridstack.js) | ترجمة | fix: updateOptions() ignores stale children during a drag/resize, so wrapper re-renders no longer snap the item back (#3474) | [#3488](https://github.com/gridstack/gridstack.js/pull/3488) | مفتوح |
 | [open-codesign](https://github.com/OpenCoworkAI/open-codesign) | ترجمة | Adds Arabic (ar-EG) UI locale with six plural forms, language picker entry, and key-parity tests. | [#591](https://github.com/OpenCoworkAI/open-codesign/pull/591) | مفتوح |
-| [ifme](https://github.com/ifmeorg/ifme) | دعم RTL | Arabic UI locale (ar) with RTL layout for the if-me mental health app | [#2583](https://github.com/ifmeorg/ifme/pull/2583) | مفتوح |
 | [vuetify](https://github.com/vuetifyjs/vuetify) | ترجمة | Fix VSelect losing focus after picking an item inside a VDialog | [#23476](https://github.com/vuetifyjs/vuetify/pull/23476) | مفتوح |
 | [reka-ui](https://github.com/unovue/reka-ui) | ترجمة | Fix Dialog scroll lock when html or body has CSS containment | [#3617](https://github.com/unovue/reka-ui/pull/3617) | مفتوح |
 | [opencommit](https://github.com/di-sukharev/opencommit) | ترجمة | Adds Arabic as a commit-message language (OCO_LANGUAGE ar_EG) | [#622](https://github.com/di-sukharev/opencommit/pull/622) | مفتوح |
@@ -203,6 +203,7 @@
 | [Netcatty](https://github.com/binaricat/Netcatty) | ترجمة | Fix: send IP targets with SOCKS5 IPv4/IPv6 address types (#4791) | [#4795](https://github.com/binaricat/Netcatty/pull/4795) | مفتوح |
 | [discord.js](https://github.com/discordjs/discord.js) | ترجمة | Fix docs site joining words across line breaks in doc comments | [#11753](https://github.com/discordjs/discord.js/pull/11753) | مفتوح |
 | [Girru](https://github.com/Dpro-at/Girru) | ترجمة | Arabic (ar) draft language with the sign-in area (125 strings) | [#421](https://github.com/Dpro-at/Girru/pull/421) | مفتوح |
+| [tabby](https://github.com/Eugeny/tabby) | ترجمة | Keep the preference order of SSH algorithm lists (stronger KEX/ciphers/MACs preferred) | [#12029](https://github.com/Eugeny/tabby/pull/12029) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |
