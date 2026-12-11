@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **197** طلبُ دمجٍ (PR): **81** مدموج، و**111** مفتوح، و**5** مغلقٌ دون دمج.
+الإجمالي: **198** طلبُ دمجٍ (PR): **83** مدموج، و**109** مفتوح، و**6** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -84,10 +84,12 @@
 | [gpui-kit](https://github.com/longbridge/gpui-kit) | ترجمة | Arabic (ar) for all 127 component UI strings | [#4603](https://github.com/longbridge/gpui-kit/pull/4603) | مدموج |
 | [career-ops](https://github.com/career-ops-hq/career-ops) | ترجمة | Fix web apply flow: fall back to the visible Apply control when the application link does not navigate | [#8952](https://github.com/career-ops-hq/career-ops/pull/8952) | مدموج |
 | [waline](https://github.com/walinejs/waline) | دعم RTL | Arabic locale for the comment widget and server messages, RTL widget root | [#4127](https://github.com/walinejs/waline/pull/4127) | مدموج |
+| [pontoon](https://github.com/mozilla/pontoon) | دعم RTL | Mirrors the Fluent rich editor form in RTL locales (dir from locale, logical CSS) | [#4722](https://github.com/mozilla/pontoon/pull/4722) | مدموج |
 | [neo](https://github.com/neomjs/neo) | ترجمة | Fixes the Getting Started build-all claim and documents the local production preview | [#23968](https://github.com/neomjs/neo/pull/23968) | مدموج |
 | [FluentCleaner](https://github.com/builtbybel/FluentCleaner) | ترجمة | Arabic translation for the Modern (WinUI 3) app, ar-EG Resources.resw, 388 keys | [#300](https://github.com/builtbybel/FluentCleaner/pull/300) | مدموج |
 | [neo](https://github.com/neomjs/neo) | ترجمة | Points the Home Brain cards and JSON-LD to first-party learn pages instead of GitHub | [#23972](https://github.com/neomjs/neo/pull/23972) | مدموج |
 | [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | ترجمة | Fix hide-voice-button CSS rule dropped by nested :has() | [#560](https://github.com/WhiteBr1ck/agy-powertools/pull/560) | مدموج |
+| [hatchzip](https://github.com/xevrion/hatchzip) | ترجمة | Arabic catalog for the desktop app (258 messages, six plural forms) and Arabic in the language picker | [#344](https://github.com/xevrion/hatchzip/pull/344) | مدموج |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | دعم RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | مفتوح |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | دعم RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | مفتوح |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | ترجمة | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | مفتوح |
@@ -187,9 +189,7 @@
 | [shared](https://github.com/perses/shared) | ترجمة | Table cells keep the row height while hovered (single-column rows collapsed) | [#491](https://github.com/perses/shared/pull/491) | مفتوح |
 | [recap](https://github.com/Scylark/recap) | توثيق | Arabic README (README.ar.md) and language switch | [#5](https://github.com/Scylark/recap/pull/5) | مفتوح |
 | [ha-bambulab](https://github.com/greghesp/ha-bambulab) | ترجمة | Arabic translation for the Bambu Lab Home Assistant integration (666 strings) | [#2468](https://github.com/greghesp/ha-bambulab/pull/2468) | مفتوح |
-| [pontoon](https://github.com/mozilla/pontoon) | دعم RTL | Mirrors the Fluent rich editor form in RTL locales (dir from locale, logical CSS) | [#4722](https://github.com/mozilla/pontoon/pull/4722) | مفتوح |
 | [f2](https://github.com/ayoisaiah/f2) | ترجمة | Arabic translation of f2 CLI messages (help, errors, status, table) | [#152](https://github.com/ayoisaiah/f2/pull/152) | مفتوح |
-| [Markpad](https://github.com/sftwrdotdev/Markpad) | ترجمة | Arabic interface language (479 strings) | [#1154](https://github.com/sftwrdotdev/Markpad/pull/1154) | مفتوح |
 | [solomd](https://github.com/zhitongblog/solomd) | ترجمة | Arabic UI locale (2,303 keys) for the SoloMD Markdown editor | [#853](https://github.com/zhitongblog/solomd/pull/853) | مفتوح |
 | [PolyStrata](https://github.com/simplexai-labs/PolyStrata) | دعم RTL | Arabic web UI locale (55 strings) + RTL registration | [#642](https://github.com/simplexai-labs/PolyStrata/pull/642) | مفتوح |
 | [frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) | ترجمة | Arabic translation for the Frigate Home Assistant integration (config, options, repairs, profile state) | [#1201](https://github.com/blakeblackshear/frigate-hass-integration/pull/1201) | مفتوح |
@@ -198,11 +198,12 @@
 | [hronika](https://github.com/jigjoy-ai/hronika) | توثيق | Arabic README | [#35](https://github.com/jigjoy-ai/hronika/pull/35) | مفتوح |
 | [academico](https://github.com/academico-sis/academico) | دعم RTL | Arabic translation: lang/ar.json (911 keys), Laravel framework files, RTL student layout | [#508](https://github.com/academico-sis/academico/pull/508) | مفتوح |
 | [ext-saladict](https://github.com/crimx/ext-saladict) | ترجمة | Adds Arabic (ar) UI translation: options, popup, panel, manifest, 34 dictionaries, 5 sync services, language wiring | [#2380](https://github.com/crimx/ext-saladict/pull/2380) | مفتوح |
-| [hatchzip](https://github.com/xevrion/hatchzip) | ترجمة | Arabic catalog for the desktop app (258 messages, six plural forms) and Arabic in the language picker | [#344](https://github.com/xevrion/hatchzip/pull/344) | مفتوح |
+| [Millennium](https://github.com/SteamClientHomebrew/Millennium) | ترجمة | New Arabic locale (301/301 strings) for the Steam client mod framework | [#1025](https://github.com/SteamClientHomebrew/Millennium/pull/1025) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |
 | [i18n](https://github.com/nuxt-modules/i18n) | عام | Docs: recommend reactive getters for useSeoMeta | [#4245](https://github.com/nuxt-modules/i18n/pull/4245) | مغلق |
 | [element-plus](https://github.com/element-plus/element-plus) | دعم RTL | RTL fix: el-scrollbar horizontal thumb drag and track click now scroll correctly in RTL (issue 16343), with regression tests | [#25210](https://github.com/element-plus/element-plus/pull/25210) | مغلق |
+| [Markpad](https://github.com/sftwrdotdev/Markpad) | ترجمة | Arabic interface language (479 strings) | [#1154](https://github.com/sftwrdotdev/Markpad/pull/1154) | مغلق |
 
 تريد إضافةَ مشروعٍ إلى القائمة؟ راجعْ [دليل المشاركة](CONTRIBUTING.md).
