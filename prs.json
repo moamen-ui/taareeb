@@ -971,5 +971,10 @@
     "repo": "Scylark/playback",
     "pr": 5,
     "what": "Arabic README"
+  },
+  {
+    "repo": "jsmorabito/obsidian-commander",
+    "pr": 231,
+    "what": "Arabic translation of the plugin UI (145 strings)"
   }
 ]

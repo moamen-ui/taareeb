@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **192** طلبُ دمجٍ (PR): **77** مدموج، و**110** مفتوح، و**5** مغلقٌ دون دمج.
+الإجمالي: **193** طلبُ دمجٍ (PR): **80** مدموج، و**108** مفتوح، و**5** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -76,13 +76,16 @@
 | [MoeMemosAndroid](https://github.com/mudkipme/MoeMemosAndroid) | ترجمة | Arabic UI translation (186 strings) + language picker entry | [#431](https://github.com/mudkipme/MoeMemosAndroid/pull/431) | مدموج |
 | [pinsay-extension](https://github.com/pinsay-dev/pinsay-extension) | توثيق | README.ar.md Arabic README and language switch | [#1](https://github.com/pinsay-dev/pinsay-extension/pull/1) | مدموج |
 | [pinsay-docs](https://github.com/pinsay-dev/pinsay-docs) | ترجمة | Arabic translation of all docs pages (ar/) | [#1](https://github.com/pinsay-dev/pinsay-docs/pull/1) | مدموج |
+| [obsidian-yolo](https://github.com/Lapis0x0/obsidian-yolo) | ترجمة | Arabic UI translation (ar), 2,193 strings | [#678](https://github.com/Lapis0x0/obsidian-yolo/pull/678) | مدموج |
 | [WGDashboard](https://github.com/WGDashboard/WGDashboard) | ترجمة | Stop the navbar's config-list polling after sign-out/session expiry (no repeated 401s or stacked intervals) | [#1434](https://github.com/WGDashboard/WGDashboard/pull/1434) | مدموج |
 | [nodewarden](https://github.com/shuaiplus/nodewarden) | دعم RTL | Arabic web-vault locale (1,542 strings) with RTL via logical CSS properties | [#455](https://github.com/shuaiplus/nodewarden/pull/455) | مدموج |
 | [pinsay-figma-plugin](https://github.com/pinsay-dev/pinsay-figma-plugin) | توثيق | Arabic README (README.ar.md) and language switch | [#1](https://github.com/pinsay-dev/pinsay-figma-plugin/pull/1) | مدموج |
 | [pinsay-claude-plugin](https://github.com/pinsay-dev/pinsay-claude-plugin) | توثيق | Arabic README (README.ar.md) and language switch | [#1](https://github.com/pinsay-dev/pinsay-claude-plugin/pull/1) | مدموج |
 | [gpui-kit](https://github.com/longbridge/gpui-kit) | ترجمة | Arabic (ar) for all 127 component UI strings | [#4603](https://github.com/longbridge/gpui-kit/pull/4603) | مدموج |
 | [career-ops](https://github.com/career-ops-hq/career-ops) | ترجمة | Fix web apply flow: fall back to the visible Apply control when the application link does not navigate | [#8952](https://github.com/career-ops-hq/career-ops/pull/8952) | مدموج |
+| [waline](https://github.com/walinejs/waline) | دعم RTL | Arabic locale for the comment widget and server messages, RTL widget root | [#4127](https://github.com/walinejs/waline/pull/4127) | مدموج |
 | [neo](https://github.com/neomjs/neo) | ترجمة | Fixes the Getting Started build-all claim and documents the local production preview | [#23968](https://github.com/neomjs/neo/pull/23968) | مدموج |
+| [FluentCleaner](https://github.com/builtbybel/FluentCleaner) | ترجمة | Arabic translation for the Modern (WinUI 3) app, ar-EG Resources.resw, 388 keys | [#300](https://github.com/builtbybel/FluentCleaner/pull/300) | مدموج |
 | [neo](https://github.com/neomjs/neo) | ترجمة | Points the Home Brain cards and JSON-LD to first-party learn pages instead of GitHub | [#23972](https://github.com/neomjs/neo/pull/23972) | مدموج |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | دعم RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | مفتوح |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | دعم RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | مفتوح |
@@ -171,7 +174,6 @@
 | [reka-ui](https://github.com/unovue/reka-ui) | ترجمة | Fix Dialog scroll lock when html or body has CSS containment | [#3617](https://github.com/unovue/reka-ui/pull/3617) | مفتوح |
 | [opencommit](https://github.com/di-sukharev/opencommit) | ترجمة | Adds Arabic as a commit-message language (OCO_LANGUAGE ar_EG) | [#622](https://github.com/di-sukharev/opencommit/pull/622) | مفتوح |
 | [bootstrap](https://github.com/twbs/bootstrap) | ترجمة | Fix .grid-cols-subgrid on .grid: a query container cannot be a subgrid | [#43629](https://github.com/twbs/bootstrap/pull/43629) | مفتوح |
-| [obsidian-yolo](https://github.com/Lapis0x0/obsidian-yolo) | ترجمة | Arabic UI translation (ar), 2,193 strings | [#678](https://github.com/Lapis0x0/obsidian-yolo/pull/678) | مفتوح |
 | [chatGPTBox](https://github.com/ChatGPTBox-dev/chatGPTBox) | ترجمة | Arabic UI locale (177 strings) for the ChatGPTBox browser extension | [#1163](https://github.com/ChatGPTBox-dev/chatGPTBox/pull/1163) | مفتوح |
 | [dash](https://github.com/plotly/dash) | ترجمة | Fix moved components with ids ignoring setProps after a Patch delete (regression in 4.5.0) | [#4261](https://github.com/plotly/dash/pull/4261) | مفتوح |
 | [ionic-framework](https://github.com/ionic-team/ionic-framework) | ترجمة | Keep ion-input/textarea/select height when the error text appears (#31030) | [#31909](https://github.com/ionic-team/ionic-framework/pull/31909) | مفتوح |
@@ -182,18 +184,17 @@
 | [tabler](https://github.com/tabler/tabler) | ترجمة | Fix blank page before long cards when printing | [#3845](https://github.com/tabler/tabler/pull/3845) | مفتوح |
 | [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | توثيق | Arabic README (README_AR.md) and language switch | [#191](https://github.com/Vincentwei1021/video-shotcraft/pull/191) | مفتوح |
 | [shared](https://github.com/perses/shared) | ترجمة | Table cells keep the row height while hovered (single-column rows collapsed) | [#491](https://github.com/perses/shared/pull/491) | مفتوح |
-| [waline](https://github.com/walinejs/waline) | دعم RTL | Arabic locale for the comment widget and server messages, RTL widget root | [#4127](https://github.com/walinejs/waline/pull/4127) | مفتوح |
 | [recap](https://github.com/Scylark/recap) | توثيق | Arabic README (README.ar.md) and language switch | [#5](https://github.com/Scylark/recap/pull/5) | مفتوح |
 | [ha-bambulab](https://github.com/greghesp/ha-bambulab) | ترجمة | Arabic translation for the Bambu Lab Home Assistant integration (666 strings) | [#2468](https://github.com/greghesp/ha-bambulab/pull/2468) | مفتوح |
 | [pontoon](https://github.com/mozilla/pontoon) | دعم RTL | Mirrors the Fluent rich editor form in RTL locales (dir from locale, logical CSS) | [#4722](https://github.com/mozilla/pontoon/pull/4722) | مفتوح |
 | [f2](https://github.com/ayoisaiah/f2) | ترجمة | Arabic translation of f2 CLI messages (help, errors, status, table) | [#152](https://github.com/ayoisaiah/f2/pull/152) | مفتوح |
 | [Markpad](https://github.com/sftwrdotdev/Markpad) | ترجمة | Arabic interface language (479 strings) | [#1154](https://github.com/sftwrdotdev/Markpad/pull/1154) | مفتوح |
-| [FluentCleaner](https://github.com/builtbybel/FluentCleaner) | ترجمة | Arabic translation for the Modern (WinUI 3) app, ar-EG Resources.resw, 388 keys | [#300](https://github.com/builtbybel/FluentCleaner/pull/300) | مفتوح |
 | [solomd](https://github.com/zhitongblog/solomd) | ترجمة | Arabic UI locale (2,303 keys) for the SoloMD Markdown editor | [#853](https://github.com/zhitongblog/solomd/pull/853) | مفتوح |
 | [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | ترجمة | Fix hide-voice-button CSS rule dropped by nested :has() | [#560](https://github.com/WhiteBr1ck/agy-powertools/pull/560) | مفتوح |
 | [PolyStrata](https://github.com/simplexai-labs/PolyStrata) | دعم RTL | Arabic web UI locale (55 strings) + RTL registration | [#642](https://github.com/simplexai-labs/PolyStrata/pull/642) | مفتوح |
 | [frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) | ترجمة | Arabic translation for the Frigate Home Assistant integration (config, options, repairs, profile state) | [#1201](https://github.com/blakeblackshear/frigate-hass-integration/pull/1201) | مفتوح |
 | [playback](https://github.com/Scylark/playback) | توثيق | Arabic README | [#5](https://github.com/Scylark/playback/pull/5) | مفتوح |
+| [obsidian-commander](https://github.com/jsmorabito/obsidian-commander) | ترجمة | Arabic translation of the plugin UI (145 strings) | [#231](https://github.com/jsmorabito/obsidian-commander/pull/231) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |
