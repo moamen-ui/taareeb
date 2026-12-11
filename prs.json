@@ -946,5 +946,10 @@
     "repo": "neomjs/neo",
     "pr": 23972,
     "what": "Points the Home Brain cards and JSON-LD to first-party learn pages instead of GitHub"
+  },
+  {
+    "repo": "zhitongblog/solomd",
+    "pr": 853,
+    "what": "Arabic UI locale (2,303 keys) for the SoloMD Markdown editor"
   }
 ]
