@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **196** pull requests: **81** merged, **110** open, **5** closed without merge.
+Total: **197** pull requests: **81** merged, **111** open, **5** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -198,6 +198,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [hronika](https://github.com/jigjoy-ai/hronika) | Docs | Arabic README | [#35](https://github.com/jigjoy-ai/hronika/pull/35) | Open |
 | [academico](https://github.com/academico-sis/academico) | RTL | Arabic translation: lang/ar.json (911 keys), Laravel framework files, RTL student layout | [#508](https://github.com/academico-sis/academico/pull/508) | Open |
 | [ext-saladict](https://github.com/crimx/ext-saladict) | Translation | Adds Arabic (ar) UI translation: options, popup, panel, manifest, 34 dictionaries, 5 sync services, language wiring | [#2380](https://github.com/crimx/ext-saladict/pull/2380) | Open |
+| [hatchzip](https://github.com/xevrion/hatchzip) | Translation | Arabic catalog for the desktop app (258 messages, six plural forms) and Arabic in the language picker | [#344](https://github.com/xevrion/hatchzip/pull/344) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

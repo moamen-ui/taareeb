@@ -991,5 +991,10 @@
     "repo": "crimx/ext-saladict",
     "pr": 2380,
     "what": "Adds Arabic (ar) UI translation: options, popup, panel, manifest, 34 dictionaries, 5 sync services, language wiring"
+  },
+  {
+    "repo": "xevrion/hatchzip",
+    "pr": 344,
+    "what": "Arabic catalog for the desktop app (258 messages, six plural forms) and Arabic in the language picker"
   }
 ]
