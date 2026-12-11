@@ -956,5 +956,10 @@
     "repo": "WhiteBr1ck/agy-powertools",
     "pr": 560,
     "what": "Fix hide-voice-button CSS rule dropped by nested :has()"
+  },
+  {
+    "repo": "simplexai-labs/PolyStrata",
+    "pr": 642,
+    "what": "Arabic web UI locale (55 strings) + RTL registration"
   }
 ]
