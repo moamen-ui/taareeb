@@ -1006,5 +1006,10 @@
     "repo": "magiksoft/aider-desk",
     "pr": 1039,
     "what": "Arabic UI locale (2091 strings, six plural forms)"
+  },
+  {
+    "repo": "binaricat/Netcatty",
+    "pr": 4795,
+    "what": "Fix: send IP targets with SOCKS5 IPv4/IPv6 address types (#4791)"
   }
 ]
