@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **207** pull requests: **86** merged, **115** open, **6** closed without merge.
+Total: **208** pull requests: **87** merged, **115** open, **6** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -93,6 +93,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | Translation | Fix hide-voice-button CSS rule dropped by nested :has() | [#560](https://github.com/WhiteBr1ck/agy-powertools/pull/560) | Merged |
 | [obsidian-commander](https://github.com/jsmorabito/obsidian-commander) | Translation | Arabic translation of the plugin UI (145 strings) | [#231](https://github.com/jsmorabito/obsidian-commander/pull/231) | Merged |
 | [hatchzip](https://github.com/xevrion/hatchzip) | Translation | Arabic catalog for the desktop app (258 messages, six plural forms) and Arabic in the language picker | [#344](https://github.com/xevrion/hatchzip/pull/344) | Merged |
+| [Girru](https://github.com/Dpro-at/Girru) | Translation | Arabic (ar) draft language with the sign-in area (125 strings) | [#421](https://github.com/Dpro-at/Girru/pull/421) | Merged |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | Open |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | Open |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | Translation | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | Open |
@@ -202,12 +203,12 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [aider-desk](https://github.com/magiksoft/aider-desk) | Translation | Arabic UI locale (2091 strings, six plural forms) | [#1039](https://github.com/magiksoft/aider-desk/pull/1039) | Open |
 | [Netcatty](https://github.com/binaricat/Netcatty) | Translation | Fix: send IP targets with SOCKS5 IPv4/IPv6 address types (#4791) | [#4795](https://github.com/binaricat/Netcatty/pull/4795) | Open |
 | [discord.js](https://github.com/discordjs/discord.js) | Translation | Fix docs site joining words across line breaks in doc comments | [#11753](https://github.com/discordjs/discord.js/pull/11753) | Open |
-| [Girru](https://github.com/Dpro-at/Girru) | Translation | Arabic (ar) draft language with the sign-in area (125 strings) | [#421](https://github.com/Dpro-at/Girru/pull/421) | Open |
 | [tabby](https://github.com/Eugeny/tabby) | Translation | Keep the preference order of SSH algorithm lists (stronger KEX/ciphers/MACs preferred) | [#12029](https://github.com/Eugeny/tabby/pull/12029) | Open |
 | [open-dronelog](https://github.com/arpanghosh8453/open-dronelog) | Translation | Arabic UI translation (1,113 keys, six plural forms) + language option | [#254](https://github.com/arpanghosh8453/open-dronelog/pull/254) | Open |
 | [en-croissant](https://github.com/franciscoBSalgueiro/en-croissant) | Translation | Arabic (ar-EG) UI localization, 719 strings with six plural forms | [#1170](https://github.com/franciscoBSalgueiro/en-croissant/pull/1170) | Open |
 | [FUXA](https://github.com/frangoteam/FUXA) | Translation | Adds a full Arabic UI translation (2,200 strings) to the FUXA SCADA/HMI web editor | [#2835](https://github.com/frangoteam/FUXA/pull/2835) | Open |
 | [GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager) | RTL | Adds Arabic (ar) UI language: 2,697 strings in 14 namespaces, RTL dir, date-fns, tray menu | [#665](https://github.com/AmintaCCCP/GithubStarsManager/pull/665) | Open |
+| [marktext](https://github.com/marktext/marktext) | Translation | Fixes Mermaid PNG/SVG export showing HTML tags like <b> as text in labels | [#6231](https://github.com/marktext/marktext/pull/6231) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |
