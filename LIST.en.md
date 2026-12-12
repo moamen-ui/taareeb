@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **208** pull requests: **87** merged, **115** open, **6** closed without merge.
+Total: **209** pull requests: **88** merged, **115** open, **6** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -64,6 +64,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) | RTL | Arabic (ar) UI locale: 100 keys, registered like the Russian locale; translation only, no RTL layout | [#435](https://github.com/pionxzh/chatgpt-exporter/pull/435) | Merged |
 | [dashbeam](https://github.com/tonyantony300/dashbeam) | Translation | Complete Arabic UI translation (169 missing keys + 17 untranslated) | [#388](https://github.com/tonyantony300/dashbeam/pull/388) | Merged |
 | [ComfyUI-Lora-Manager](https://github.com/willmiao/ComfyUI-Lora-Manager) | Translation | New Arabic UI locale: 2,676 strings, language registered in the settings select | [#1257](https://github.com/willmiao/ComfyUI-Lora-Manager/pull/1257) | Merged |
+| [x18n](https://github.com/x18n-dev/x18n) | Translation | New Arabic locale for the x18n UI (225 messages) and VS Code extension (128 strings) | [#189](https://github.com/x18n-dev/x18n/pull/189) | Merged |
 | [Final2x](https://github.com/EutropicAI/Final2x) | RTL | Arabic UI locale (24 strings) + dir=auto for the mixed-direction precision tooltip | [#736](https://github.com/EutropicAI/Final2x/pull/736) | Merged |
 | [NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) | Translation | Arabic UI locale ar-EG (296 strings, all keys) | [#356](https://github.com/gamosoft/NoteDiscovery/pull/356) | Merged |
 | [buefy](https://github.com/buefy/buefy) | Translation | Fix Taginput adding a tag twice on Tab with allow-duplicates (#4378) | [#4423](https://github.com/buefy/buefy/pull/4423) | Merged |
@@ -169,7 +170,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [hermes-agent](https://github.com/NousResearch/hermes-agent) | RTL | Fix RTL titlebar reservations so the Settings button stays clickable in Arabic (#136275) | [#166249](https://github.com/NousResearch/hermes-agent/pull/166249) | Open |
 | [RapidRAW](https://github.com/CyberTimon/RapidRAW) | Translation | Arabic interface translation (ar-EG, 2,961 keys with six plural forms) and language picker entry | [#2431](https://github.com/CyberTimon/RapidRAW/pull/2431) | Open |
 | [swiper](https://github.com/nolimits4web/swiper) | RTL | RTL fix: mousewheel with loop and freeMode no longer jumps when slides are moved (issue 7797), with regression test | [#8292](https://github.com/nolimits4web/swiper/pull/8292) | Open |
-| [x18n](https://github.com/x18n-dev/x18n) | Translation | New Arabic locale for the x18n UI (225 messages) and VS Code extension (128 strings) | [#189](https://github.com/x18n-dev/x18n/pull/189) | Open |
 | [swagger-ui](https://github.com/swagger-api/swagger-ui) | Translation | Accessibility fix: Authorize and Logout buttons in the auth dialog use their visible text as accessible name (WCAG 2.5.3) | [#11179](https://github.com/swagger-api/swagger-ui/pull/11179) | Open |
 | [vitepress](https://github.com/vuejs/vitepress) | Translation | perf fix: lastUpdated no longer spawns git once per untracked page (issue #5612) | [#5613](https://github.com/vuejs/vitepress/pull/5613) | Open |
 | [sqladmin](https://github.com/smithyhq/sqladmin) | Translation | Arabic admin UI translation (60 gettext strings, ar catalog + tests) | [#1190](https://github.com/smithyhq/sqladmin/pull/1190) | Open |
@@ -209,6 +209,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [FUXA](https://github.com/frangoteam/FUXA) | Translation | Adds a full Arabic UI translation (2,200 strings) to the FUXA SCADA/HMI web editor | [#2835](https://github.com/frangoteam/FUXA/pull/2835) | Open |
 | [GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager) | RTL | Adds Arabic (ar) UI language: 2,697 strings in 14 namespaces, RTL dir, date-fns, tray menu | [#665](https://github.com/AmintaCCCP/GithubStarsManager/pull/665) | Open |
 | [marktext](https://github.com/marktext/marktext) | Translation | Fixes Mermaid PNG/SVG export showing HTML tags like <b> as text in labels | [#6231](https://github.com/marktext/marktext/pull/6231) | Open |
+| [claudecodeui](https://github.com/siteboon/claudecodeui) | Translation | Arabic UI locale (8 namespaces, 2,014 keys, six plural forms) + Arabic voice for spoken session names | [#1980](https://github.com/siteboon/claudecodeui/pull/1980) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

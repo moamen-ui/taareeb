@@ -1051,5 +1051,10 @@
     "repo": "marktext/marktext",
     "pr": 6231,
     "what": "Fixes Mermaid PNG/SVG export showing HTML tags like <b> as text in labels"
+  },
+  {
+    "repo": "siteboon/claudecodeui",
+    "pr": 1980,
+    "what": "Arabic UI locale (8 namespaces, 2,014 keys, six plural forms) + Arabic voice for spoken session names"
   }
 ]
