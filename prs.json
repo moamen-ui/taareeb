@@ -1036,5 +1036,10 @@
     "repo": "franciscoBSalgueiro/en-croissant",
     "pr": 1170,
     "what": "Arabic (ar-EG) UI localization, 719 strings with six plural forms"
+  },
+  {
+    "repo": "frangoteam/FUXA",
+    "pr": 2835,
+    "what": "Adds a full Arabic UI translation (2,200 strings) to the FUXA SCADA/HMI web editor"
   }
 ]
