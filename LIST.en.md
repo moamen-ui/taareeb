@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **206** pull requests: **86** merged, **114** open, **6** closed without merge.
+Total: **207** pull requests: **86** merged, **115** open, **6** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -207,6 +207,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [open-dronelog](https://github.com/arpanghosh8453/open-dronelog) | Translation | Arabic UI translation (1,113 keys, six plural forms) + language option | [#254](https://github.com/arpanghosh8453/open-dronelog/pull/254) | Open |
 | [en-croissant](https://github.com/franciscoBSalgueiro/en-croissant) | Translation | Arabic (ar-EG) UI localization, 719 strings with six plural forms | [#1170](https://github.com/franciscoBSalgueiro/en-croissant/pull/1170) | Open |
 | [FUXA](https://github.com/frangoteam/FUXA) | Translation | Adds a full Arabic UI translation (2,200 strings) to the FUXA SCADA/HMI web editor | [#2835](https://github.com/frangoteam/FUXA/pull/2835) | Open |
+| [GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager) | RTL | Adds Arabic (ar) UI language: 2,697 strings in 14 namespaces, RTL dir, date-fns, tray menu | [#665](https://github.com/AmintaCCCP/GithubStarsManager/pull/665) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

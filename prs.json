@@ -1041,5 +1041,10 @@
     "repo": "frangoteam/FUXA",
     "pr": 2835,
     "what": "Adds a full Arabic UI translation (2,200 strings) to the FUXA SCADA/HMI web editor"
+  },
+  {
+    "repo": "AmintaCCCP/GithubStarsManager",
+    "pr": 665,
+    "what": "Adds Arabic (ar) UI language: 2,697 strings in 14 namespaces, RTL dir, date-fns, tray menu"
   }
 ]
