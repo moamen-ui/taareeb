@@ -1026,5 +1026,10 @@
     "repo": "Eugeny/tabby",
     "pr": 12029,
     "what": "Keep the preference order of SSH algorithm lists (stronger KEX/ciphers/MACs preferred)"
+  },
+  {
+    "repo": "arpanghosh8453/open-dronelog",
+    "pr": 254,
+    "what": "Arabic UI translation (1,113 keys, six plural forms) + language option"
   }
 ]
