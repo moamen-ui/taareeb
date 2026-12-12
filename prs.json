@@ -1056,5 +1056,10 @@
     "repo": "siteboon/claudecodeui",
     "pr": 1980,
     "what": "Arabic UI locale (8 namespaces, 2,014 keys, six plural forms) + Arabic voice for spoken session names"
+  },
+  {
+    "repo": "qianyiai/KuroCat",
+    "pr": 285,
+    "what": "New Arabic (ar-EG) UI language, 688 strings, RTL settings window"
   }
 ]
