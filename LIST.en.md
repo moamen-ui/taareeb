@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **204** pull requests: **85** merged, **113** open, **6** closed without merge.
+Total: **205** pull requests: **86** merged, **113** open, **6** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -85,6 +85,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [gpui-kit](https://github.com/longbridge/gpui-kit) | Translation | Arabic (ar) for all 127 component UI strings | [#4603](https://github.com/longbridge/gpui-kit/pull/4603) | Merged |
 | [career-ops](https://github.com/career-ops-hq/career-ops) | Translation | Fix web apply flow: fall back to the visible Apply control when the application link does not navigate | [#8952](https://github.com/career-ops-hq/career-ops/pull/8952) | Merged |
 | [waline](https://github.com/walinejs/waline) | RTL | Arabic locale for the comment widget and server messages, RTL widget root | [#4127](https://github.com/walinejs/waline/pull/4127) | Merged |
+| [ha-bambulab](https://github.com/greghesp/ha-bambulab) | Translation | Arabic translation for the Bambu Lab Home Assistant integration (666 strings) | [#2468](https://github.com/greghesp/ha-bambulab/pull/2468) | Merged |
 | [pontoon](https://github.com/mozilla/pontoon) | RTL | Mirrors the Fluent rich editor form in RTL locales (dir from locale, logical CSS) | [#4722](https://github.com/mozilla/pontoon/pull/4722) | Merged |
 | [neo](https://github.com/neomjs/neo) | Translation | Fixes the Getting Started build-all claim and documents the local production preview | [#23968](https://github.com/neomjs/neo/pull/23968) | Merged |
 | [FluentCleaner](https://github.com/builtbybel/FluentCleaner) | Translation | Arabic translation for the Modern (WinUI 3) app, ar-EG Resources.resw, 388 keys | [#300](https://github.com/builtbybel/FluentCleaner/pull/300) | Merged |
@@ -189,7 +190,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Docs | Arabic README (README_AR.md) and language switch | [#191](https://github.com/Vincentwei1021/video-shotcraft/pull/191) | Open |
 | [shared](https://github.com/perses/shared) | Translation | Table cells keep the row height while hovered (single-column rows collapsed) | [#491](https://github.com/perses/shared/pull/491) | Open |
 | [recap](https://github.com/Scylark/recap) | Docs | Arabic README (README.ar.md) and language switch | [#5](https://github.com/Scylark/recap/pull/5) | Open |
-| [ha-bambulab](https://github.com/greghesp/ha-bambulab) | Translation | Arabic translation for the Bambu Lab Home Assistant integration (666 strings) | [#2468](https://github.com/greghesp/ha-bambulab/pull/2468) | Open |
 | [f2](https://github.com/ayoisaiah/f2) | Translation | Arabic translation of f2 CLI messages (help, errors, status, table) | [#152](https://github.com/ayoisaiah/f2/pull/152) | Open |
 | [solomd](https://github.com/zhitongblog/solomd) | Translation | Arabic UI locale (2,303 keys) for the SoloMD Markdown editor | [#853](https://github.com/zhitongblog/solomd/pull/853) | Open |
 | [PolyStrata](https://github.com/simplexai-labs/PolyStrata) | RTL | Arabic web UI locale (55 strings) + RTL registration | [#642](https://github.com/simplexai-labs/PolyStrata/pull/642) | Open |
@@ -205,6 +205,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [Girru](https://github.com/Dpro-at/Girru) | Translation | Arabic (ar) draft language with the sign-in area (125 strings) | [#421](https://github.com/Dpro-at/Girru/pull/421) | Open |
 | [tabby](https://github.com/Eugeny/tabby) | Translation | Keep the preference order of SSH algorithm lists (stronger KEX/ciphers/MACs preferred) | [#12029](https://github.com/Eugeny/tabby/pull/12029) | Open |
 | [open-dronelog](https://github.com/arpanghosh8453/open-dronelog) | Translation | Arabic UI translation (1,113 keys, six plural forms) + language option | [#254](https://github.com/arpanghosh8453/open-dronelog/pull/254) | Open |
+| [en-croissant](https://github.com/franciscoBSalgueiro/en-croissant) | Translation | Arabic (ar-EG) UI localization, 719 strings with six plural forms | [#1170](https://github.com/franciscoBSalgueiro/en-croissant/pull/1170) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Closed |

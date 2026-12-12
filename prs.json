@@ -1031,5 +1031,10 @@
     "repo": "arpanghosh8453/open-dronelog",
     "pr": 254,
     "what": "Arabic UI translation (1,113 keys, six plural forms) + language option"
+  },
+  {
+    "repo": "franciscoBSalgueiro/en-croissant",
+    "pr": 1170,
+    "what": "Arabic (ar-EG) UI localization, 719 strings with six plural forms"
   }
 ]
