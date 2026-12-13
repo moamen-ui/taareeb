@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **169** pull requests: **75** merged, **94** open.
+Total: **174** pull requests: **80** merged, **94** open.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -82,6 +82,11 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [hatchzip](https://github.com/xevrion/hatchzip) | Translation | Arabic catalog for the desktop app (258 messages, six plural forms) and Arabic in the language picker | [#344](https://github.com/xevrion/hatchzip/pull/344) | Merged |
 | [Girru](https://github.com/Dpro-at/Girru) | Translation | Arabic (ar) draft language with the sign-in area (125 strings) | [#421](https://github.com/Dpro-at/Girru/pull/421) | Merged |
 | [KuroCat](https://github.com/qianyiai/KuroCat) | RTL | New Arabic (ar-EG) UI language, 688 strings, RTL settings window | [#285](https://github.com/qianyiai/KuroCat/pull/285) | Merged |
+| [pinsay-cli](https://github.com/pinsay-dev/pinsay-cli) | Docs | Arabic README (README.ar.md) and language switch line in README.md | [#1](https://github.com/pinsay-dev/pinsay-cli/pull/1) | Merged |
+| [pinsay-extension](https://github.com/pinsay-dev/pinsay-extension) | Docs | README.ar.md Arabic README and language switch | [#1](https://github.com/pinsay-dev/pinsay-extension/pull/1) | Merged |
+| [pinsay-docs](https://github.com/pinsay-dev/pinsay-docs) | Translation | Arabic translation of all docs pages (ar/) | [#1](https://github.com/pinsay-dev/pinsay-docs/pull/1) | Merged |
+| [pinsay-figma-plugin](https://github.com/pinsay-dev/pinsay-figma-plugin) | Docs | Arabic README (README.ar.md) and language switch | [#1](https://github.com/pinsay-dev/pinsay-figma-plugin/pull/1) | Merged |
+| [pinsay-claude-plugin](https://github.com/pinsay-dev/pinsay-claude-plugin) | Docs | Arabic README (README.ar.md) and language switch | [#1](https://github.com/pinsay-dev/pinsay-claude-plugin/pull/1) | Merged |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | Open |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | Open |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | Translation | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | Open |

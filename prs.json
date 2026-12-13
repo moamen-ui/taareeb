@@ -846,5 +846,31 @@
     "repo": "homeassistant-ai/ha-mcp",
     "pr": 3401,
     "what": "Arabic (ar, RTL) on all four surfaces: settings UI, tool names, integration and app options"
+  },
+  {
+    "repo": "pinsay-dev/pinsay-cli",
+    "pr": 1,
+    "what": "Arabic README (README.ar.md) and language switch line in README.md",
+    "kind": "docs"
+  },
+  {
+    "repo": "pinsay-dev/pinsay-extension",
+    "pr": 1,
+    "what": "README.ar.md Arabic README and language switch"
+  },
+  {
+    "repo": "pinsay-dev/pinsay-docs",
+    "pr": 1,
+    "what": "Arabic translation of all docs pages (ar/)"
+  },
+  {
+    "repo": "pinsay-dev/pinsay-figma-plugin",
+    "pr": 1,
+    "what": "Arabic README (README.ar.md) and language switch"
+  },
+  {
+    "repo": "pinsay-dev/pinsay-claude-plugin",
+    "pr": 1,
+    "what": "Arabic README (README.ar.md) and language switch"
   }
 ]
