@@ -120,11 +120,6 @@
     "what": "Arabic translation"
   },
   {
-    "repo": "Hufe921/canvas-editor",
-    "pr": 1533,
-    "what": "Arabic translation"
-  },
-  {
     "repo": "xifangczy/cat-catch",
     "pr": 1121,
     "what": "Arabic translation"
@@ -163,11 +158,6 @@
     "repo": "dbgate/dbgate",
     "pr": 1651,
     "what": "Arabic translation (1601 keys)"
-  },
-  {
-    "repo": "moonshine-software/moonshine",
-    "pr": 2114,
-    "what": "Arabic language files"
   },
   {
     "repo": "scriptscat/scriptcat",
@@ -283,11 +273,6 @@
     "repo": "mayswind/ezbookkeeping",
     "pr": 788,
     "what": "Arabic translation"
-  },
-  {
-    "repo": "tw93/MiaoYan",
-    "pr": 592,
-    "what": "Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms)"
   },
   {
     "repo": "hackjutsu/Lepton",
@@ -495,48 +480,6 @@
     "what": "Arabic RTL layout for the UI (follow-up to #2005): translated status labels, source input follows its text direction"
   },
   {
-    "repo": "nextai-translator/nextai-translator",
-    "pr": 2007,
-    "what": "Keep the options page Save bar from covering the settings",
-    "kind": "general"
-  },
-  {
-    "repo": "WeWorker/WeWorker",
-    "pr": 475,
-    "what": "Reset exploration endpoint when switching providers",
-    "kind": "general"
-  },
-  {
-    "repo": "React95/React95",
-    "pr": 638,
-    "what": "Stop emitting rainbow-sprinkles internal type paths",
-    "kind": "general"
-  },
-  {
-    "repo": "Redocly/redoc",
-    "pr": 2917,
-    "what": "Expose expanded state on nested field toggles (a11y)",
-    "kind": "general"
-  },
-  {
-    "repo": "lingdojo/kana-dojo",
-    "pr": 34971,
-    "what": "Fix relative links in .github docs",
-    "kind": "general"
-  },
-  {
-    "repo": "suitenumerique/docs",
-    "pr": 3110,
-    "what": "Explain that Ctrl/Cmd+S saves automatically",
-    "kind": "general"
-  },
-  {
-    "repo": "nuxt-modules/i18n",
-    "pr": 4245,
-    "what": "Docs: recommend reactive getters for useSeoMeta",
-    "kind": "general"
-  },
-  {
     "repo": "iOfficeAI/AionUi",
     "pr": 4408,
     "what": "Arabic (ar-SA) locale and RTL layout"
@@ -548,27 +491,9 @@
   },
   {
     "repo": "cairophp/docs",
-    "pr": 106,
-    "what": "Site: a folder of pages per language, English as the fallback (general, locale support)",
-    "kind": "general"
-  },
-  {
-    "repo": "cairophp/docs",
     "pr": 107,
     "what": "Arabic: the whole docs site, all 62 pages in Arabic (MSA, RTL, Noto Sans Arabic, inline code LTR); draft, depends on #106",
     "kind": "translation"
-  },
-  {
-    "repo": "dreamhunter2333/cloudflare_temp_email",
-    "pr": 1279,
-    "what": "Escape literal @ in 12 messages (en, zh, de, es, ja, pt-BR) so Vue I18n renders them; test renders all messages",
-    "kind": "general"
-  },
-  {
-    "repo": "pinsay-dev/pinsay-cli",
-    "pr": 1,
-    "what": "Arabic README (README.ar.md) and language switch line in README.md",
-    "kind": "docs"
   },
   {
     "repo": "refactoringhq/tolaria",
@@ -633,11 +558,6 @@
     "what": "Complete Arabic UI translation (169 missing keys + 17 untranslated)"
   },
   {
-    "repo": "apache/echarts",
-    "pr": 21912,
-    "what": "Fix short fractional seconds (.1, .09) parsed as milliseconds in time parsing (#21911)"
-  },
-  {
     "repo": "Tencent/BrowserSkill",
     "pr": 884,
     "what": "Arabic (ar-EG) translation of the extension UI (707 strings), six Arabic plural forms, plural-aware parity test"
@@ -656,11 +576,6 @@
     "repo": "nexu-io/open-design",
     "pr": 9844,
     "what": "Arabic UI strings: complete ar.ts (1,483 strings translated, English left for brands and prompts)"
-  },
-  {
-    "repo": "nexu-io/codex-slides",
-    "pr": 12,
-    "what": "fix plugin version sync that breaks check:skill"
   },
   {
     "repo": "nexu-io/html-video",
@@ -693,29 +608,14 @@
     "what": "New Arabic UI locale: 2,676 strings, language registered in the settings select"
   },
   {
-    "repo": "element-plus/element-plus",
-    "pr": 25210,
-    "what": "RTL fix: el-scrollbar horizontal thumb drag and track click now scroll correctly in RTL (issue 16343), with regression tests"
-  },
-  {
     "repo": "x18n-dev/x18n",
     "pr": 189,
     "what": "New Arabic locale for the x18n UI (225 messages) and VS Code extension (128 strings)"
   },
   {
-    "repo": "swagger-api/swagger-ui",
-    "pr": 11179,
-    "what": "Accessibility fix: Authorize and Logout buttons in the auth dialog use their visible text as accessible name (WCAG 2.5.3)"
-  },
-  {
     "repo": "EutropicAI/Final2x",
     "pr": 736,
     "what": "Arabic UI locale (24 strings) + dir=auto for the mixed-direction precision tooltip"
-  },
-  {
-    "repo": "vuejs/vitepress",
-    "pr": 5613,
-    "what": "perf fix: lastUpdated no longer spawns git once per untracked page (issue #5612)"
   },
   {
     "repo": "smithyhq/sqladmin",
@@ -728,11 +628,6 @@
     "what": "Arabic UI locale ar-EG (296 strings, all keys)"
   },
   {
-    "repo": "buefy/buefy",
-    "pr": 4423,
-    "what": "Fix Taginput adding a tag twice on Tab with allow-duplicates (#4378)"
-  },
-  {
     "repo": "drl990114/MarkFlowy",
     "pr": 1329,
     "what": "Arabic localization (ar-EG): 1,335 desktop + 67 editor strings"
@@ -741,11 +636,6 @@
     "repo": "julyx10/lap",
     "pr": 645,
     "what": "Arabic UI locale ar (1,499 strings, all keys)"
-  },
-  {
-    "repo": "vega/vega",
-    "pr": 4449,
-    "what": "Fix crossfilter reinit on modify-only changesets (stale filtered points, #4448)"
   },
   {
     "repo": "labring/FastGPT",
@@ -758,19 +648,9 @@
     "what": "new Arabic UI locale (ar-EG): 1,464 strings, language pickers, auto-detect, Naive UI and dayjs locales"
   },
   {
-    "repo": "gridstack/gridstack.js",
-    "pr": 3488,
-    "what": "fix: updateOptions() ignores stale children during a drag/resize, so wrapper re-renders no longer snap the item back (#3474)"
-  },
-  {
     "repo": "jhaals/yopass",
     "pr": 4318,
     "what": "Arabic UI translation (289 strings, six plural forms) on the existing RTL support"
-  },
-  {
-    "repo": "harehare/mq",
-    "pr": 3164,
-    "what": "Streaming mode (mq --stream) reports invalid UTF-8 input with the same byte offset and hint as normal file and stdin input"
   },
   {
     "repo": "OpenCoworkAI/open-codesign",
@@ -783,39 +663,14 @@
     "what": "Arabic UI locale (ar) with RTL layout for the if-me mental health app"
   },
   {
-    "repo": "vuetifyjs/vuetify",
-    "pr": 23476,
-    "what": "Fix VSelect losing focus after picking an item inside a VDialog"
-  },
-  {
     "repo": "mudkipme/MoeMemosAndroid",
     "pr": 431,
     "what": "Arabic UI translation (186 strings) + language picker entry"
   },
   {
-    "repo": "unovue/reka-ui",
-    "pr": 3617,
-    "what": "Fix Dialog scroll lock when html or body has CSS containment"
-  },
-  {
     "repo": "di-sukharev/opencommit",
     "pr": 622,
     "what": "Adds Arabic as a commit-message language (OCO_LANGUAGE ar_EG)"
-  },
-  {
-    "repo": "pinsay-dev/pinsay-extension",
-    "pr": 1,
-    "what": "README.ar.md Arabic README and language switch"
-  },
-  {
-    "repo": "pinsay-dev/pinsay-docs",
-    "pr": 1,
-    "what": "Arabic translation of all docs pages (ar/)"
-  },
-  {
-    "repo": "twbs/bootstrap",
-    "pr": 43629,
-    "what": "Fix .grid-cols-subgrid on .grid: a query container cannot be a subgrid"
   },
   {
     "repo": "Lapis0x0/obsidian-yolo",
@@ -828,16 +683,6 @@
     "what": "Arabic UI locale (177 strings) for the ChatGPTBox browser extension"
   },
   {
-    "repo": "plotly/dash",
-    "pr": 4261,
-    "what": "Fix moved components with ids ignoring setProps after a Patch delete (regression in 4.5.0)"
-  },
-  {
-    "repo": "ionic-team/ionic-framework",
-    "pr": 31909,
-    "what": "Keep ion-input/textarea/select height when the error text appears (#31030)"
-  },
-  {
     "repo": "windingwind/zotero-pdf-translate",
     "pr": 1517,
     "what": "Arabic UI translation (ar) for all Fluent files"
@@ -846,11 +691,6 @@
     "repo": "twinnydotdev/twinny",
     "pr": 601,
     "what": "Arabic (ar-EG) webview locale, 547 strings with six plural forms, plus Arabic reading-order fix"
-  },
-  {
-    "repo": "WGDashboard/WGDashboard",
-    "pr": 1434,
-    "what": "Stop the navbar's config-list polling after sign-out/session expiry (no repeated 401s or stacked intervals)"
   },
   {
     "repo": "shuaiplus/nodewarden",
@@ -863,44 +703,14 @@
     "what": "Arabic locale for the comment widget, dashboard and backend messages"
   },
   {
-    "repo": "mdn/content",
-    "pr": 46972,
-    "what": "Fix inverted summary sentence on String.prototype.endsWith() page"
-  },
-  {
-    "repo": "tabler/tabler",
-    "pr": 3845,
-    "what": "Fix blank page before long cards when printing"
-  },
-  {
-    "repo": "pinsay-dev/pinsay-figma-plugin",
-    "pr": 1,
-    "what": "Arabic README (README.ar.md) and language switch"
-  },
-  {
-    "repo": "pinsay-dev/pinsay-claude-plugin",
-    "pr": 1,
-    "what": "Arabic README (README.ar.md) and language switch"
-  },
-  {
     "repo": "Vincentwei1021/video-shotcraft",
     "pr": 191,
     "what": "Arabic README (README_AR.md) and language switch"
   },
   {
-    "repo": "perses/shared",
-    "pr": 491,
-    "what": "Table cells keep the row height while hovered (single-column rows collapsed)"
-  },
-  {
     "repo": "longbridge/gpui-kit",
     "pr": 4603,
     "what": "Arabic (ar) for all 127 component UI strings"
-  },
-  {
-    "repo": "career-ops-hq/career-ops",
-    "pr": 8952,
-    "what": "Fix web apply flow: fall back to the visible Apply control when the application link does not navigate"
   },
   {
     "repo": "walinejs/waline",
@@ -928,39 +738,14 @@
     "what": "Arabic translation of f2 CLI messages (help, errors, status, table)"
   },
   {
-    "repo": "sftwrdotdev/Markpad",
-    "pr": 1154,
-    "what": "Arabic interface language (479 strings)"
-  },
-  {
-    "repo": "neomjs/neo",
-    "pr": 23968,
-    "what": "Fixes the Getting Started build-all claim and documents the local production preview"
-  },
-  {
     "repo": "builtbybel/FluentCleaner",
     "pr": 300,
     "what": "Arabic translation for the Modern (WinUI 3) app, ar-EG Resources.resw, 388 keys"
   },
   {
-    "repo": "neomjs/neo",
-    "pr": 23972,
-    "what": "Points the Home Brain cards and JSON-LD to first-party learn pages instead of GitHub"
-  },
-  {
     "repo": "zhitongblog/solomd",
     "pr": 853,
     "what": "Arabic UI locale (2,303 keys) for the SoloMD Markdown editor"
-  },
-  {
-    "repo": "WhiteBr1ck/agy-powertools",
-    "pr": 560,
-    "what": "Fix hide-voice-button CSS rule dropped by nested :has()"
-  },
-  {
-    "repo": "simplexai-labs/PolyStrata",
-    "pr": 642,
-    "what": "Arabic web UI locale (55 strings) + RTL registration"
   },
   {
     "repo": "blakeblackshear/frigate-hass-integration",
@@ -1008,29 +793,9 @@
     "what": "Arabic UI locale (2091 strings, six plural forms)"
   },
   {
-    "repo": "binaricat/Netcatty",
-    "pr": 4795,
-    "what": "Fix: send IP targets with SOCKS5 IPv4/IPv6 address types (#4791)"
-  },
-  {
-    "repo": "discordjs/discord.js",
-    "pr": 11753,
-    "what": "Fix docs site joining words across line breaks in doc comments"
-  },
-  {
     "repo": "Dpro-at/Girru",
     "pr": 421,
     "what": "Arabic (ar) draft language with the sign-in area (125 strings)"
-  },
-  {
-    "repo": "Eugeny/tabby",
-    "pr": 12029,
-    "what": "Keep the preference order of SSH algorithm lists (stronger KEX/ciphers/MACs preferred)"
-  },
-  {
-    "repo": "arpanghosh8453/open-dronelog",
-    "pr": 254,
-    "what": "Arabic UI translation (1,113 keys, six plural forms) + language option"
   },
   {
     "repo": "franciscoBSalgueiro/en-croissant",
@@ -1046,11 +811,6 @@
     "repo": "AmintaCCCP/GithubStarsManager",
     "pr": 665,
     "what": "Adds Arabic (ar) UI language: 2,697 strings in 14 namespaces, RTL dir, date-fns, tray menu"
-  },
-  {
-    "repo": "marktext/marktext",
-    "pr": 6231,
-    "what": "Fixes Mermaid PNG/SVG export showing HTML tags like <b> as text in labels"
   },
   {
     "repo": "siteboon/claudecodeui",

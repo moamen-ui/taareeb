@@ -34,6 +34,8 @@ ORDER = {"MERGED": 0, "OPEN": 1, "CLOSED": 2, "UNKNOWN": 3}
 items = []
 for p in prs:
     items.append({**p, "state": state(p["repo"], p["pr"]), "kind": p.get("kind") or kind(p["what"])})
+# Closed-without-merge PRs are not listed.
+items = [i for i in items if i["state"] != "CLOSED"]
 items.sort(key=lambda x: ORDER[x["state"]])
 total = len(items)
 merged = sum(i["state"] == "MERGED" for i in items)
@@ -57,7 +59,7 @@ LIST_AR = f"""# قائمةُ المساهمات
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **{total}** طلبُ دمجٍ (PR): **{merged}** مدموج، و**{opened}** مفتوح، و**{closed}** مغلقٌ دون دمج.
+الإجمالي: **{total}** طلبُ دمجٍ (PR): **{merged}** مدموج، و**{opened}** مفتوح.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 {table(True)}
@@ -68,7 +70,7 @@ LIST_EN = f"""# All contributions
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **{total}** pull requests: **{merged}** merged, **{opened}** open, **{closed}** closed without merge.
+Total: **{total}** pull requests: **{merged}** merged, **{opened}** open.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 {table(False)}
@@ -164,4 +166,4 @@ Translations are prepared with AI tools and checked by independent reviews, but 
 (root / "LIST.en.md").write_text(LIST_EN)
 (root / "README.md").write_text(README_AR)
 (root / "README.en.md").write_text(README_EN)
-print(f"{total} PRs, {merged} merged, {opened} open, {closed} closed")
+print(f"{total} PRs, {merged} merged, {opened} open")
