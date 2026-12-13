@@ -1071,5 +1071,10 @@
     "repo": "KartoffelToby/better_thermostat",
     "pr": 3096,
     "what": "Arabic translation of the Home Assistant integration (474 strings)"
+  },
+  {
+    "repo": "tracedraw/tracedraw",
+    "pr": 6208,
+    "what": "PDF import: Arabic/Hebrew line drawn word by word comes in as one text"
   }
 ]

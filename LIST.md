@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **212** طلبُ دمجٍ (PR): **90** مدموج، و**114** مفتوح، و**8** مغلقٌ دون دمج.
+الإجمالي: **213** طلبُ دمجٍ (PR): **90** مدموج، و**115** مفتوح، و**8** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -211,6 +211,7 @@
 | [claudecodeui](https://github.com/siteboon/claudecodeui) | ترجمة | Arabic UI locale (8 namespaces, 2,014 keys, six plural forms) + Arabic voice for spoken session names | [#1980](https://github.com/siteboon/claudecodeui/pull/1980) | مفتوح |
 | [calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) | دعم RTL | Arabic card and to-do strings, RTL registration, Intl relative times | [#1343](https://github.com/alexpfau/calendar-card-pro/pull/1343) | مفتوح |
 | [better_thermostat](https://github.com/KartoffelToby/better_thermostat) | ترجمة | Arabic translation of the Home Assistant integration (474 strings) | [#3096](https://github.com/KartoffelToby/better_thermostat/pull/3096) | مفتوح |
+| [tracedraw](https://github.com/tracedraw/tracedraw) | ترجمة | PDF import: Arabic/Hebrew line drawn word by word comes in as one text | [#6208](https://github.com/tracedraw/tracedraw/pull/6208) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |
