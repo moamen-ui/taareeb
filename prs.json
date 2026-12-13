@@ -1066,5 +1066,10 @@
     "repo": "alexpfau/calendar-card-pro",
     "pr": 1343,
     "what": "Arabic card and to-do strings, RTL registration, Intl relative times"
+  },
+  {
+    "repo": "KartoffelToby/better_thermostat",
+    "pr": 3096,
+    "what": "Arabic translation of the Home Assistant integration (474 strings)"
   }
 ]

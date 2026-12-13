@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **211** طلبُ دمجٍ (PR): **89** مدموج، و**114** مفتوح، و**8** مغلقٌ دون دمج.
+الإجمالي: **212** طلبُ دمجٍ (PR): **90** مدموج، و**114** مفتوح، و**8** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -96,6 +96,7 @@
 | [hronika](https://github.com/jigjoy-ai/hronika) | توثيق | Arabic README | [#35](https://github.com/jigjoy-ai/hronika/pull/35) | مدموج |
 | [hatchzip](https://github.com/xevrion/hatchzip) | ترجمة | Arabic catalog for the desktop app (258 messages, six plural forms) and Arabic in the language picker | [#344](https://github.com/xevrion/hatchzip/pull/344) | مدموج |
 | [Girru](https://github.com/Dpro-at/Girru) | ترجمة | Arabic (ar) draft language with the sign-in area (125 strings) | [#421](https://github.com/Dpro-at/Girru/pull/421) | مدموج |
+| [KuroCat](https://github.com/qianyiai/KuroCat) | دعم RTL | New Arabic (ar-EG) UI language, 688 strings, RTL settings window | [#285](https://github.com/qianyiai/KuroCat/pull/285) | مدموج |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | دعم RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | مفتوح |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | دعم RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | مفتوح |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | ترجمة | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | مفتوح |
@@ -208,8 +209,8 @@
 | [GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager) | دعم RTL | Adds Arabic (ar) UI language: 2,697 strings in 14 namespaces, RTL dir, date-fns, tray menu | [#665](https://github.com/AmintaCCCP/GithubStarsManager/pull/665) | مفتوح |
 | [marktext](https://github.com/marktext/marktext) | ترجمة | Fixes Mermaid PNG/SVG export showing HTML tags like <b> as text in labels | [#6231](https://github.com/marktext/marktext/pull/6231) | مفتوح |
 | [claudecodeui](https://github.com/siteboon/claudecodeui) | ترجمة | Arabic UI locale (8 namespaces, 2,014 keys, six plural forms) + Arabic voice for spoken session names | [#1980](https://github.com/siteboon/claudecodeui/pull/1980) | مفتوح |
-| [KuroCat](https://github.com/qianyiai/KuroCat) | دعم RTL | New Arabic (ar-EG) UI language, 688 strings, RTL settings window | [#285](https://github.com/qianyiai/KuroCat/pull/285) | مفتوح |
 | [calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) | دعم RTL | Arabic card and to-do strings, RTL registration, Intl relative times | [#1343](https://github.com/alexpfau/calendar-card-pro/pull/1343) | مفتوح |
+| [better_thermostat](https://github.com/KartoffelToby/better_thermostat) | ترجمة | Arabic translation of the Home Assistant integration (474 strings) | [#3096](https://github.com/KartoffelToby/better_thermostat/pull/3096) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مغلق |
