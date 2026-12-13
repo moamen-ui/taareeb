@@ -36,6 +36,12 @@ Projects waiting for Arabic: [candidate projects](CANDIDATES.en.md).
 5. **Screenshots** of our testing on every UI PR. RTL has to be seen.
 6. **A free Arabic font** (Noto Sans Arabic, SIL OFL) in its own commit that maintainers can drop.
 
+## Support the project
+
+If you like the project, press **Star** at the top of this page. It is the simplest way to help, and it helps others find the project.
+
+<p align="center"><img src="assets/star.gif" alt="Press Star at the top of the page" width="480"></p>
+
 ## Note
 
 Translations are prepared with AI tools and checked by independent reviews, but a native speaker's review always helps. If you see a wrong term, open an issue or a PR.

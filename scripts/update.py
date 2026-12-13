@@ -127,6 +127,12 @@ README_AR = """# تعريب
 5. **لقطات شاشة** لاختباراتنا في كل طلب يمسّ الواجهة، فاتجاه الكتابة لا بدّ أن يُرى.
 6. **خط عربي مجاني** (Noto Sans Arabic، برخصة SIL OFL) في إيداع (commit) منفصل يستطيع المشرف حذفه بسهولة.
 
+## ادعم المبادرة
+
+إن أعجبتك المبادرة فاضغط **Star** أعلى هذه الصفحة. هذا أبسط دعم، ويساعد غيرك على الوصول إلى المشروع.
+
+<p align="center"><img src="assets/star.gif" alt="اضغط Star أعلى الصفحة" width="480"></p>
+
 ## تنبيه
 
 تُعَدّ الترجمات بمساعدة أدوات الذكاء الاصطناعي وتُراجَع مراجعة مستقلة، لكن مراجعة متحدّث أصلي مفيدة دائمًا. إن وجدت مصطلحًا خاطئًا فافتح issue أو PR.
@@ -169,6 +175,12 @@ Projects waiting for Arabic: [candidate projects](CANDIDATES.en.md).
 4. **RTL with CSS logical properties** (`margin-inline-start`, not `margin-left`), not a separate RTL stylesheet.
 5. **Screenshots** of our testing on every UI PR. RTL has to be seen.
 6. **A free Arabic font** (Noto Sans Arabic, SIL OFL) in its own commit that maintainers can drop.
+
+## Support the project
+
+If you like the project, press **Star** at the top of this page. It is the simplest way to help, and it helps others find the project.
+
+<p align="center"><img src="assets/star.gif" alt="Press Star at the top of the page" width="480"></p>
 
 ## Note
 
