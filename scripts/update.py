@@ -17,6 +17,14 @@ def state(repo, n):
         return "UNKNOWN"
     return json.loads(out.stdout)["state"]
 
+_stars = {}
+def stars(repo):
+    if repo not in _stars:
+        out = subprocess.run(["gh", "api", f"repos/{repo}", "-q", ".stargazers_count"],
+                             capture_output=True, text=True)
+        _stars[repo] = int(out.stdout.strip()) if out.returncode == 0 and out.stdout.strip().isdigit() else None
+    return _stars[repo]
+
 def kind(what):
     w = what.lower()
     if "readme" in w:
@@ -33,10 +41,10 @@ ORDER = {"MERGED": 0, "OPEN": 1, "CLOSED": 2, "UNKNOWN": 3}
 
 items = []
 for p in prs:
-    items.append({**p, "state": state(p["repo"], p["pr"]), "kind": p.get("kind") or kind(p["what"])})
+    items.append({**p, "stars": stars(p["repo"]), "state": state(p["repo"], p["pr"]), "kind": p.get("kind") or kind(p["what"])})
 # Closed-without-merge PRs are not listed.
 items = [i for i in items if i["state"] != "CLOSED"]
-items.sort(key=lambda x: ORDER[x["state"]])
+items.sort(key=lambda x: (ORDER[x["state"]], -(x["stars"] or 0)))
 total = len(items)
 merged = sum(i["state"] == "MERGED" for i in items)
 opened = sum(i["state"] == "OPEN" for i in items)
@@ -46,12 +54,13 @@ def row(i, ar):
     name = i["repo"].split("/")[1]
     k = (KIND_AR if ar else KIND_EN)[i["kind"]]
     s = (ST_AR if ar else ST_EN)[i["state"]]
-    return (f"| [{name}](https://github.com/{i['repo']}) | {k} | {i['what']} | "
+    st = f"{i['stars']:,}" if i["stars"] is not None else "?"
+    return (f"| [{name}](https://github.com/{i['repo']}) | {st} | {k} | {i['what']} | "
             f"[#{i['pr']}](https://github.com/{i['repo']}/pull/{i['pr']}) | {s} |")
 
 def table(ar, only=None):
-    head = ("| المشروع | النوع | التفاصيل | الـPR | الحالة |\n|---|---|---|---|---|\n" if ar else
-            "| Project | Type | Details | PR | Status |\n|---|---|---|---|---|\n")
+    head = ("| المشروع | النجوم | النوع | التفاصيل | الـPR | الحالة |\n|---|---|---|---|---|---|\n" if ar else
+            "| Project | Stars | Type | Details | PR | Status |\n|---|---|---|---|---|---|\n")
     rows = [row(i, ar) for i in items if only is None or i["state"] == only]
     return head + "\n".join(rows) + "\n"
 
