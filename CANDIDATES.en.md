@@ -17,6 +17,7 @@ We checked these projects on **2026-12-13**. They have no Arabic yet (UI transla
 | [erxes](https://github.com/erxes/erxes) | 4,117 | UI translation | an old Arabic request was closed in 2022: read it first |
 | [bbs-go](https://github.com/mlogclub/bbs-go) | 3,514 | UI translation | open an issue first for larger changes |
 | [mcphub](https://github.com/samanhappy/mcphub) | 2,877 | README / docs |  |
+| [core](https://github.com/module-federation/core) | 2,698 | Docs (about 180 pages, Rspress) | We opened a [proposal issue](https://github.com/module-federation/core/issues/5400): ask there first. A German translation is open from someone else |
 | [puppyone](https://github.com/puppyone-ai/puppyone) | 1,886 | UI translation |  |
 | [headereditor](https://github.com/firefoxbar/headereditor) | 1,349 | UI translation |  |
 | [voxtmini](https://github.com/hehehai/voxtmini) | 951 | UI translation |  |

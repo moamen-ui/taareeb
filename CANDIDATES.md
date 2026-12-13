@@ -17,6 +17,7 @@
 | [erxes](https://github.com/erxes/erxes) | 4,117 | ترجمة واجهة | طلب عربي قديم أُغلق عام 2022: اقرأ سببه أولًا |
 | [bbs-go](https://github.com/mlogclub/bbs-go) | 3,514 | ترجمة واجهة | افتح issue أولًا للتغييرات الكبيرة |
 | [mcphub](https://github.com/samanhappy/mcphub) | 2,877 | README / توثيق |  |
+| [core](https://github.com/module-federation/core) | 2,698 | توثيق (حوالي 180 صفحة، Rspress) | فتحنا [issue](https://github.com/module-federation/core/issues/5400) لاقتراح العربية: اسأل هناك أولًا. ترجمة ألمانية مفتوحة من غيرنا |
 | [puppyone](https://github.com/puppyone-ai/puppyone) | 1,886 | ترجمة واجهة |  |
 | [headereditor](https://github.com/firefoxbar/headereditor) | 1,349 | ترجمة واجهة |  |
 | [voxtmini](https://github.com/hehehai/voxtmini) | 951 | ترجمة واجهة |  |
