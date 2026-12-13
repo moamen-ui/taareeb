@@ -872,5 +872,10 @@
     "repo": "pinsay-dev/pinsay-claude-plugin",
     "pr": 1,
     "what": "Arabic README (README.ar.md) and language switch"
+  },
+  {
+    "repo": "samanhappy/mcphub",
+    "pr": 1802,
+    "what": "Arabic dashboard locale (2,073 strings, six plural forms) with RTL layout shell"
   }
 ]
