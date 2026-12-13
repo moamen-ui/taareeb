@@ -110,6 +110,8 @@ README_AR = """# تعريب
 
 القائمة الكاملة للمشاريع والإحصائيات في صفحة واحدة: [القائمة](LIST.md).
 
+مشاريع تنتظر من يعرّبها: [المشاريع المرشحة](CANDIDATES.md).
+
 ## كيف تشارك
 
 - جرّب [المُوجِّه الجاهز (Prompt)](PROMPT.md): يجعل مساعد الذكاء الاصطناعي لديك يقرأ سياسة المشروع أولًا، ويقرّر هل تُقبل المساهمة، ثم يُعِدّ طلب الدمج بالطريقة التي نعمل بها.
@@ -150,6 +152,8 @@ Many programs people use every day have no Arabic, or have Arabic without correc
 Localize the popular and large projects, and any project likely to be useful to people in general, and submit the work to the upstream projects as complete pull requests that are easy to review.
 
 The full list of projects and the statistics are on one page: [the list](LIST.en.md).
+
+Projects waiting for Arabic: [candidate projects](CANDIDATES.en.md).
 
 ## How to take part
 

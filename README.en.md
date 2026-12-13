@@ -19,6 +19,8 @@ Localize the popular and large projects, and any project likely to be useful to 
 
 The full list of projects and the statistics are on one page: [the list](LIST.en.md).
 
+Projects waiting for Arabic: [candidate projects](CANDIDATES.en.md).
+
 ## How to take part
 
 - Try the [ready-made prompt](PROMPT.md): it makes your AI assistant read the project's policy first, decide whether a contribution is welcome, and then prepare the PR the way we do.

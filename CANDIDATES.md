@@ -1,0 +1,31 @@
+# مشاريع تنتظر من يعرّبها
+
+[English](CANDIDATES.en.md) · [الرئيسية](README.md) · [القائمة الكاملة للمساهمات](LIST.md)
+
+هذه مشاريع فحصناها بتاريخ **2026-12-13**، وهي بلا عربية بعد (ترجمة واجهة أو README)، ونشطة، ويقبل مشرفوها مساهمات من الخارج. لم نفتح فيها أي طلب دمج بعد.
+
+## قبل أن تبدأ
+
+1. افتح [issue هنا](../../issues/new?template=suggest-repo.yml) تقول فيه إنك ستعمل على مشروع معيّن، حتى لا يعمل اثنان على مشروع واحد.
+2. اقرأ سياسة المشروع بنفسك: CONTRIBUTING، وAGENTS.md، وقالب الـPR، وأي شرط خاص بالذكاء الاصطناعي. الفحص الذي أجريناه آلي، وقد تتغير الأمور بعد التاريخ أعلاه.
+3. استخدم [المُوجِّه الجاهز](PROMPT.md) و[دليل الأسلوب](STYLE-GUIDE.md).
+
+| المشروع | النجوم | المطلوب | ملاحظة |
+|---|---|---|---|
+| [new-api](https://github.com/quantumnous/new-api) | 53,411 | ترجمة واجهة | يجب أن يذكر وصف الـPR استخدام الذكاء الاصطناعي (نحن نفصح عنه دائمًا) |
+| [maxkb](https://github.com/1panel-dev/maxkb) | 23,303 | ترجمة واجهة |  |
+| [erxes](https://github.com/erxes/erxes) | 4,117 | ترجمة واجهة | طلب عربي قديم أُغلق عام 2022: اقرأ سببه أولًا |
+| [bbs-go](https://github.com/mlogclub/bbs-go) | 3,514 | ترجمة واجهة | افتح issue أولًا للتغييرات الكبيرة |
+| [mcphub](https://github.com/samanhappy/mcphub) | 2,877 | README / توثيق |  |
+| [puppyone](https://github.com/puppyone-ai/puppyone) | 1,886 | ترجمة واجهة |  |
+| [headereditor](https://github.com/firefoxbar/headereditor) | 1,349 | ترجمة واجهة |  |
+| [voxtmini](https://github.com/hehehai/voxtmini) | 951 | ترجمة واجهة |  |
+| [pebble](https://github.com/qingj01/pebble) | 623 | README / توثيق |  |
+| [laravel-crm](https://github.com/venturedrake/laravel-crm) | 478 | ترجمة واجهة |  |
+| [dub-studio](https://github.com/timoncool/dub-studio) | 347 | ترجمة واجهة |  |
+| [mailx](https://github.com/guqiermcl/mailx) | 311 | ترجمة واجهة |  |
+| [commerce](https://github.com/craftcms/commerce) | 242 | ترجمة واجهة |  |
+| [core](https://github.com/cachethq/core) | 228 | ترجمة واجهة |  |
+| [invoice-as-a-service](https://github.com/samber/invoice-as-a-service) | 217 | ترجمة واجهة |  |
+| [i18next-gitbook](https://github.com/i18next/i18next-gitbook) | 170 | README / توثيق |  |
+| [uptimepolaris](https://github.com/xinglingqaq/uptimepolaris) | 119 | README / توثيق |  |

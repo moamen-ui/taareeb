@@ -1,0 +1,31 @@
+# Projects waiting for Arabic
+
+[العربية](CANDIDATES.md) · [Home](README.en.md) · [Full list of contributions](LIST.en.md)
+
+We checked these projects on **2026-12-13**. They have no Arabic yet (UI translation or README), they are active, and their maintainers merge outside contributions. We have not opened a pull request in any of them.
+
+## Before you start
+
+1. Open an [issue here](../../issues/new?template=suggest-repo.yml) saying which project you are taking, so two people do not work on the same one.
+2. Read the project's policy yourself: CONTRIBUTING, AGENTS.md, the PR template and any AI rule. Our check was automated and things may have changed since the date above.
+3. Use the [ready-made prompt](PROMPT.md) and the [style guide](STYLE-GUIDE.md).
+
+| Project | Stars | Needed | Note |
+|---|---|---|---|
+| [new-api](https://github.com/quantumnous/new-api) | 53,411 | UI translation | the PR body must state AI use (we disclose it anyway) |
+| [maxkb](https://github.com/1panel-dev/maxkb) | 23,303 | UI translation |  |
+| [erxes](https://github.com/erxes/erxes) | 4,117 | UI translation | an old Arabic request was closed in 2022: read it first |
+| [bbs-go](https://github.com/mlogclub/bbs-go) | 3,514 | UI translation | open an issue first for larger changes |
+| [mcphub](https://github.com/samanhappy/mcphub) | 2,877 | README / docs |  |
+| [puppyone](https://github.com/puppyone-ai/puppyone) | 1,886 | UI translation |  |
+| [headereditor](https://github.com/firefoxbar/headereditor) | 1,349 | UI translation |  |
+| [voxtmini](https://github.com/hehehai/voxtmini) | 951 | UI translation |  |
+| [pebble](https://github.com/qingj01/pebble) | 623 | README / docs |  |
+| [laravel-crm](https://github.com/venturedrake/laravel-crm) | 478 | UI translation |  |
+| [dub-studio](https://github.com/timoncool/dub-studio) | 347 | UI translation |  |
+| [mailx](https://github.com/guqiermcl/mailx) | 311 | UI translation |  |
+| [commerce](https://github.com/craftcms/commerce) | 242 | UI translation |  |
+| [core](https://github.com/cachethq/core) | 228 | UI translation |  |
+| [invoice-as-a-service](https://github.com/samber/invoice-as-a-service) | 217 | UI translation |  |
+| [i18next-gitbook](https://github.com/i18next/i18next-gitbook) | 170 | README / docs |  |
+| [uptimepolaris](https://github.com/xinglingqaq/uptimepolaris) | 119 | README / docs |  |
