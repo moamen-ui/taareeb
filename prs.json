@@ -1076,5 +1076,10 @@
     "repo": "tracedraw/tracedraw",
     "pr": 6208,
     "what": "PDF import: Arabic/Hebrew line drawn word by word comes in as one text"
+  },
+  {
+    "repo": "Xoshbin/asyar",
+    "pr": 1174,
+    "what": "Arabic (ar) UI translation: 2102 strings, tray/window titles, resolution tests"
   }
 ]
