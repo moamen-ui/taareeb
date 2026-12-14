@@ -882,5 +882,10 @@
     "repo": "builtbybel/FluentCleaner",
     "pr": 310,
     "what": "Arabic README (README_AR.md) and language link in all READMEs"
+  },
+  {
+    "repo": "venturedrake/laravel-crm",
+    "pr": 170,
+    "what": "Arabic (ar) translation files: UI strings, auth, validation, passwords, pagination"
   }
 ]
