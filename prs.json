@@ -887,5 +887,10 @@
     "repo": "venturedrake/laravel-crm",
     "pr": 170,
     "what": "Arabic (ar) translation files: UI strings, auth, validation, passwords, pagination"
+  },
+  {
+    "repo": "GOODBOY008/r-shell",
+    "pr": 420,
+    "what": "Arabic (ar-EG) UI localization for the R-Shell SSH/SFTP/RDP client"
   }
 ]
