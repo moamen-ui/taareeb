@@ -897,5 +897,10 @@
     "repo": "BaaRai/ARTEX",
     "pr": 1512,
     "what": "Arabic (ar-EG) UI locale, 2945 strings, plus RTL document direction"
+  },
+  {
+    "repo": "omegaee/my-fingerprint",
+    "pr": 138,
+    "what": "Arabic (ar-EG) popup UI locale with RTL direction"
   }
 ]
