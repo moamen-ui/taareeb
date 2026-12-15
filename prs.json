@@ -892,5 +892,10 @@
     "repo": "GOODBOY008/r-shell",
     "pr": 420,
     "what": "Arabic (ar-EG) UI localization for the R-Shell SSH/SFTP/RDP client"
+  },
+  {
+    "repo": "BaaRai/ARTEX",
+    "pr": 1512,
+    "what": "Arabic (ar-EG) UI locale, 2945 strings, plus RTL document direction"
   }
 ]
