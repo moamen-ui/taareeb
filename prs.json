@@ -912,5 +912,10 @@
     "repo": "oldj/SwitchHosts",
     "pr": 1081,
     "what": "Arabic README (README.ar.md) + language switcher links"
+  },
+  {
+    "repo": "jason5ng32/MyIP",
+    "pr": 606,
+    "what": "Arabic README (README_AR.md) + language switcher links"
   }
 ]
