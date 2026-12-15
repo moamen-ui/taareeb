@@ -902,5 +902,10 @@
     "repo": "omegaee/my-fingerprint",
     "pr": 138,
     "what": "Arabic (ar-EG) popup UI locale with RTL direction"
+  },
+  {
+    "repo": "jamiebrynes7/obsidian-todoist-plugin",
+    "pr": 517,
+    "what": "Arabic translation of the Obsidian Todoist plugin UI (ar)"
   }
 ]
