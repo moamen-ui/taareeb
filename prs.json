@@ -907,5 +907,10 @@
     "repo": "jamiebrynes7/obsidian-todoist-plugin",
     "pr": 517,
     "what": "Arabic translation of the Obsidian Todoist plugin UI (ar)"
+  },
+  {
+    "repo": "oldj/SwitchHosts",
+    "pr": 1081,
+    "what": "Arabic README (README.ar.md) + language switcher links"
   }
 ]
