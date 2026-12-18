@@ -2,7 +2,7 @@
 
 [English](CANDIDATES.en.md) · [الرئيسية](README.md) · [القائمة الكاملة للمساهمات](LIST.md)
 
-هذه مشاريع فحصناها بتاريخ **2026-12-13**، وهي بلا عربية بعد (ترجمة واجهة أو README)، ونشطة، ويقبل مشرفوها مساهمات من الخارج. لم نفتح فيها أي طلب دمج بعد.
+هذه مشاريع فحصناها بتاريخ **2026-12-19**، وهي بلا عربية بعد (ترجمة واجهة أو README)، ونشطة، ويقبل مشرفوها مساهمات من الخارج. لم نفتح فيها أي طلب دمج بعد.
 
 ## قبل أن تبدأ
 
@@ -14,6 +14,7 @@
 |---|---|---|---|
 | [new-api](https://github.com/quantumnous/new-api) | 53,411 | ترجمة واجهة | يجب أن يذكر وصف الـPR استخدام الذكاء الاصطناعي (نحن نفصح عنه دائمًا) |
 | [maxkb](https://github.com/1panel-dev/maxkb) | 23,303 | ترجمة واجهة |  |
+| [ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 10,740 | ترجمة واجهة (موجود: en وzh وth؛ `src/i18n` و`data/i18n`) | ترخيص MIT ونشط؛ لا يوجد CONTRIBUTING: اقرأ آخر الطلبات أولًا (فُحص 2026-12-19) |
 | [erxes](https://github.com/erxes/erxes) | 4,117 | ترجمة واجهة | طلب عربي قديم أُغلق عام 2022: اقرأ سببه أولًا |
 | [bbs-go](https://github.com/mlogclub/bbs-go) | 3,514 | ترجمة واجهة | افتح issue أولًا للتغييرات الكبيرة |
 | [mcphub](https://github.com/samanhappy/mcphub) | 2,877 | README / توثيق |  |
@@ -22,9 +23,7 @@
 | [headereditor](https://github.com/firefoxbar/headereditor) | 1,349 | ترجمة واجهة |  |
 | [voxtmini](https://github.com/hehehai/voxtmini) | 951 | ترجمة واجهة |  |
 | [pebble](https://github.com/qingj01/pebble) | 623 | README / توثيق |  |
-| [laravel-crm](https://github.com/venturedrake/laravel-crm) | 478 | ترجمة واجهة |  |
 | [dub-studio](https://github.com/timoncool/dub-studio) | 347 | ترجمة واجهة |  |
-| [mailx](https://github.com/guqiermcl/mailx) | 311 | ترجمة واجهة |  |
 | [commerce](https://github.com/craftcms/commerce) | 242 | ترجمة واجهة |  |
 | [core](https://github.com/cachethq/core) | 228 | ترجمة واجهة |  |
 | [invoice-as-a-service](https://github.com/samber/invoice-as-a-service) | 217 | ترجمة واجهة |  |
