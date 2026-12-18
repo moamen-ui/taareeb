@@ -917,5 +917,10 @@
     "repo": "jason5ng32/MyIP",
     "pr": 606,
     "what": "Arabic README (README_AR.md) + language switcher links"
+  },
+  {
+    "repo": "aaif-goose/goose",
+    "pr": 14319,
+    "what": "RTL: follow the locale's text direction in the shared desktop layout (dir/lang, sidebar, settings nav, dialogs, menus)"
   }
 ]

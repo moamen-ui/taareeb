@@ -1,9 +1,9 @@
 # تعريب
 
-<p align="center">
-  <img src="assets/taareeb-lockup.svg#gh-light-mode-only" alt="شعار تعريب" width="380">
-  <img src="assets/taareeb-lockup-white.svg#gh-dark-mode-only" alt="شعار تعريب" width="380">
-</p>
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/taareeb-lockup-white.svg">
+  <img src="assets/taareeb-lockup.svg" alt="شعار تعريب" width="380">
+</picture></p>
 
 [English](README.en.md)
 
