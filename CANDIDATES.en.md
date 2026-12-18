@@ -30,3 +30,4 @@ We checked these projects on **2026-12-13**. They have no Arabic yet (UI transla
 | [invoice-as-a-service](https://github.com/samber/invoice-as-a-service) | 217 | UI translation |  |
 | [i18next-gitbook](https://github.com/i18next/i18next-gitbook) | 170 | README / docs |  |
 | [uptimepolaris](https://github.com/xinglingqaq/uptimepolaris) | 119 | README / docs |  |
+| [WebHand](https://github.com/MMF/WebHand) | 1 | UI translation (not yet confirmed to lack Arabic) | 3 days old and no license (2026-12-18): ask the owner about a license before any PR |
