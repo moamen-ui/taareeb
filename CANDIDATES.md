@@ -20,6 +20,7 @@
 | [core](https://github.com/module-federation/core) | 2,698 | توثيق (حوالي 180 صفحة، Rspress) | فتحنا [issue](https://github.com/module-federation/core/issues/5400) لاقتراح العربية: اسأل هناك أولًا. ترجمة ألمانية مفتوحة من غيرنا |
 | [puppyone](https://github.com/puppyone-ai/puppyone) | 1,886 | ترجمة واجهة |  |
 | [headereditor](https://github.com/firefoxbar/headereditor) | 1,349 | ترجمة واجهة |  |
+| [safe-anything](https://github.com/erkamyaman/safe-anything) | 1,300 | README / docs | MIT، نشط جدًا، دُمج 39 من آخر 40 PR من خارج الفريق، ولا يوجد CLA؛ لا توجد ترجمات بعد وREADME يتغير كثيرًا فليكن الملف العربي صغيرًا؛ اقرأ CONTRIBUTING أولًا (فُحص 2026-12-19) |
 | [voxtmini](https://github.com/hehehai/voxtmini) | 951 | ترجمة واجهة |  |
 | [pebble](https://github.com/qingj01/pebble) | 623 | README / توثيق |  |
 | [dub-studio](https://github.com/timoncool/dub-studio) | 347 | ترجمة واجهة |  |

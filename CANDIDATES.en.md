@@ -20,6 +20,7 @@ We checked these projects on **2026-12-19**. They have no Arabic yet (UI transla
 | [core](https://github.com/module-federation/core) | 2,698 | Docs (about 180 pages, Rspress) | We opened a [proposal issue](https://github.com/module-federation/core/issues/5400): ask there first. A German translation is open from someone else |
 | [puppyone](https://github.com/puppyone-ai/puppyone) | 1,886 | UI translation |  |
 | [headereditor](https://github.com/firefoxbar/headereditor) | 1,349 | UI translation |  |
+| [safe-anything](https://github.com/erkamyaman/safe-anything) | 1,300 | README / docs | MIT, very active, outsiders merged 39 of the last 40 PRs, no CLA found; no translations yet and its README changes often, so keep the Arabic README small; read CONTRIBUTING first (checked 2026-12-19) |
 | [voxtmini](https://github.com/hehehai/voxtmini) | 951 | UI translation |  |
 | [pebble](https://github.com/qingj01/pebble) | 623 | README / docs |  |
 | [dub-studio](https://github.com/timoncool/dub-studio) | 347 | UI translation |  |
