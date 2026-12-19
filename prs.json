@@ -972,5 +972,10 @@
     "repo": "DayuanJiang/next-ai-draw-io",
     "pr": 1120,
     "what": "Arabic README (docs/ar/README_AR.md) and language links"
+  },
+  {
+    "repo": "HKUDS/LightRAG",
+    "pr": 5458,
+    "what": "Arabic README (README-ar.md), line-aligned with README.md, plus language badges"
   }
 ]
