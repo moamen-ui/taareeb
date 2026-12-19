@@ -977,5 +977,10 @@
     "repo": "HKUDS/LightRAG",
     "pr": 5458,
     "what": "Arabic README (README-ar.md), line-aligned with README.md, plus language badges"
+  },
+  {
+    "repo": "game1024/OpenSpeedy",
+    "pr": 330,
+    "what": "Arabic README (README.ar-EG.md) + Arabic link in 12 README language bars"
   }
 ]
