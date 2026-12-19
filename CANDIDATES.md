@@ -14,6 +14,7 @@
 |---|---|---|---|
 | [new-api](https://github.com/quantumnous/new-api) | 53,411 | ترجمة واجهة | يجب أن يذكر وصف الـPR استخدام الذكاء الاصطناعي (نحن نفصح عنه دائمًا) |
 | [maxkb](https://github.com/1panel-dev/maxkb) | 23,303 | ترجمة واجهة |  |
+| [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 3,373 | ترجمة الواجهة (`crates/app-base/locales`، 15 لغة بلا عربية؛ نحو 2,760 سطرًا في `en.yml`) | MIT، نشط جدًا، دُمج 21 من آخر 28 PR خارجي؛ الذكاء الاصطناعي مرحّب به لكن يجب ذكر الموديل ومراجعتين مستقلتين؛ توجد مشكلة RTL مفتوحة #295؛ اقرأ قسم Translations في CONTRIBUTING (فُحص 2026-12-19) |
 | [erxes](https://github.com/erxes/erxes) | 4,117 | ترجمة واجهة | طلب عربي قديم أُغلق عام 2022: اقرأ سببه أولًا |
 | [bbs-go](https://github.com/mlogclub/bbs-go) | 3,514 | ترجمة واجهة | افتح issue أولًا للتغييرات الكبيرة |
 | [mcphub](https://github.com/samanhappy/mcphub) | 2,877 | README / توثيق |  |
