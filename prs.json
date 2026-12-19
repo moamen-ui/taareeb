@@ -952,5 +952,10 @@
     "repo": "bytedance/deer-flow",
     "pr": 9514,
     "what": "Arabic README (README_ar.md) and language links"
+  },
+  {
+    "repo": "CursorTouch/Windows-MCP",
+    "pr": 757,
+    "what": "Arabic README (README.ar.md) + language switcher links"
   }
 ]
