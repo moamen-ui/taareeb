@@ -922,5 +922,10 @@
     "repo": "aaif-goose/goose",
     "pr": 14319,
     "what": "RTL: follow the locale's text direction in the shared desktop layout (dir/lang, sidebar, settings nav, dialogs, menus)"
+  },
+  {
+    "repo": "langbot-app/LangBot",
+    "pr": 3776,
+    "what": "Arabic README (README_AR.md) + language links in all READMEs"
   }
 ]
