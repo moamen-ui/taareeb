@@ -14,7 +14,6 @@
 |---|---|---|---|
 | [new-api](https://github.com/quantumnous/new-api) | 53,411 | ترجمة واجهة | يجب أن يذكر وصف الـPR استخدام الذكاء الاصطناعي (نحن نفصح عنه دائمًا) |
 | [maxkb](https://github.com/1panel-dev/maxkb) | 23,303 | ترجمة واجهة |  |
-| [ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 10,740 | ترجمة واجهة (موجود: en وzh وth؛ `src/i18n` و`data/i18n`) | ترخيص MIT ونشط؛ لا يوجد CONTRIBUTING: اقرأ آخر الطلبات أولًا (فُحص 2026-12-19) |
 | [erxes](https://github.com/erxes/erxes) | 4,117 | ترجمة واجهة | طلب عربي قديم أُغلق عام 2022: اقرأ سببه أولًا |
 | [bbs-go](https://github.com/mlogclub/bbs-go) | 3,514 | ترجمة واجهة | افتح issue أولًا للتغييرات الكبيرة |
 | [mcphub](https://github.com/samanhappy/mcphub) | 2,877 | README / توثيق |  |
