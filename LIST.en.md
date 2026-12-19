@@ -2,12 +2,12 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **191** pull requests: **109** merged, **82** open.
+Total: **192** pull requests: **109** merged, **83** open.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Stars | Type | Details | PR | Status |
 |---|---|---|---|---|---|
-| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 165,690 | Docs | Arabic README | [#640](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/640) | Merged |
+| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 165,693 | Docs | Arabic README | [#640](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/640) | Merged |
 | [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 148,583 | Translation | New agent skill arabic-text-doctor: checks and fixes hidden Arabic text problems (12 rules, offline tests) | [#1444](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1444) | Merged |
 | [v2rayN](https://github.com/2dust/v2rayN) | 123,227 | Translation | Arabic translation (623 keys) | [#10759](https://github.com/2dust/v2rayN/pull/10759) | Merged |
 | [jadx](https://github.com/skylot/jadx) | 52,395 | Translation | Arabic translation (539 keys) | [#3121](https://github.com/skylot/jadx/pull/3121) | Merged |
@@ -46,10 +46,10 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [heyform](https://github.com/heyform/heyform) | 9,116 | RTL | Arabic UI translation and RTL layout | [#449](https://github.com/heyform/heyform/pull/449) | Merged |
 | [Throne](https://github.com/throneproj/Throne) | 9,092 | Translation | Arabic (ar_SA) Qt translation (4,149 messages, six plural forms) + registration | [#2230](https://github.com/throneproj/Throne/pull/2230) | Merged |
 | [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 8,494 | RTL | Arabic (ar, RTL) on all four surfaces: settings UI, tool names, integration and app options | [#3401](https://github.com/homeassistant-ai/ha-mcp/pull/3401) | Merged |
-| [FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,386 | Translation | Arabic translation for the Modern (WinUI 3) app, ar-EG Resources.resw, 388 keys | [#300](https://github.com/builtbybel/FluentCleaner/pull/300) | Merged |
-| [FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,386 | Docs | Arabic README (README_AR.md) and language link in all READMEs | [#310](https://github.com/builtbybel/FluentCleaner/pull/310) | Merged |
+| [FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,387 | Translation | Arabic translation for the Modern (WinUI 3) app, ar-EG Resources.resw, 388 keys | [#300](https://github.com/builtbybel/FluentCleaner/pull/300) | Merged |
+| [FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,387 | Docs | Arabic README (README_AR.md) and language link in all READMEs | [#310](https://github.com/builtbybel/FluentCleaner/pull/310) | Merged |
 | [page-assist](https://github.com/n4ze3m/page-assist) | 8,383 | Translation | Complete Arabic locale (259 missing keys, six plural forms) | [#1038](https://github.com/n4ze3m/page-assist/pull/1038) | Merged |
-| [HuLa](https://github.com/HuLaSpark/HuLa) | 7,909 | Translation | new Arabic UI locale (ar-EG): 1,464 strings, language pickers, auto-detect, Naive UI and dayjs locales | [#554](https://github.com/HuLaSpark/HuLa/pull/554) | Merged |
+| [HuLa](https://github.com/HuLaSpark/HuLa) | 7,910 | Translation | new Arabic UI locale (ar-EG): 1,464 strings, language pickers, auto-detect, Naive UI and dayjs locales | [#554](https://github.com/HuLaSpark/HuLa/pull/554) | Merged |
 | [Mailu](https://github.com/Mailu/Mailu) | 7,687 | Translation | Arabic admin translation | [#4257](https://github.com/Mailu/Mailu/pull/4257) | Merged |
 | [fsnotes](https://github.com/glushchenko/fsnotes) | 7,647 | Translation | Arabic localization for the macOS and iOS notes app (xcstrings catalogs) | [#2063](https://github.com/glushchenko/fsnotes/pull/2063) | Merged |
 | [opencommit](https://github.com/di-sukharev/opencommit) | 7,557 | Translation | Adds Arabic as a commit-message language (OCO_LANGUAGE ar_EG) | [#622](https://github.com/di-sukharev/opencommit/pull/622) | Merged |
@@ -117,7 +117,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [pinsay-figma-plugin](https://github.com/pinsay-dev/pinsay-figma-plugin) | 0 | Docs | Arabic README (README.ar.md) and language switch | [#1](https://github.com/pinsay-dev/pinsay-figma-plugin/pull/1) | Merged |
 | [pinsay-claude-plugin](https://github.com/pinsay-dev/pinsay-claude-plugin) | 0 | Docs | Arabic README (README.ar.md) and language switch | [#1](https://github.com/pinsay-dev/pinsay-claude-plugin/pull/1) | Merged |
 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403,994 | Docs | Arabic CONTRIBUTING-ar.md and CODE_OF_CONDUCT-ar.md (exact filenames; docs/README.md links) | [#13753](https://github.com/EbookFoundation/free-programming-books/pull/13753) | Open |
-| [hermes-agent](https://github.com/NousResearch/hermes-agent) | 274,553 | RTL | Fix RTL titlebar reservations so the Settings button stays clickable in Arabic (#136275) | [#166249](https://github.com/NousResearch/hermes-agent/pull/166249) | Open |
+| [hermes-agent](https://github.com/NousResearch/hermes-agent) | 274,557 | RTL | Fix RTL titlebar reservations so the Settings button stays clickable in Arabic (#136275) | [#166249](https://github.com/NousResearch/hermes-agent/pull/166249) | Open |
 | [excalidraw](https://github.com/excalidraw/excalidraw) | 137,684 | RTL | Fix collaborator name drawn outside its badge in RTL (#6223) | [#12921](https://github.com/excalidraw/excalidraw/pull/12921) | Open |
 | [open-design](https://github.com/nexu-io/open-design) | 112,814 | RTL | Arabic RTL: attachment row paging arrows and fades on the correct side | [#9843](https://github.com/nexu-io/open-design/pull/9843) | Open |
 | [open-design](https://github.com/nexu-io/open-design) | 112,814 | Translation | Arabic core docs: QUICKSTART and CONTRIBUTING (docs/i18n/*.ar.md) plus switcher and table updates; the same core-doc set other languages have | [#9842](https://github.com/nexu-io/open-design/pull/9842) | Open |
@@ -125,15 +125,16 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [deer-flow](https://github.com/bytedance/deer-flow) | 86,631 | Docs | Arabic README (README_ar.md) and language links | [#9514](https://github.com/bytedance/deer-flow/pull/9514) | Open |
 | [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 80,925 | Translation | Arabic docs: AI Agents section (5 pages + index), served from pages/ | [#839](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/839) | Open |
 | [plane](https://github.com/makeplane/plane) | 64,433 | Translation | Arabic translation | [#10473](https://github.com/makeplane/plane/pull/10473) | Open |
-| [goose](https://github.com/aaif-goose/goose) | 57,896 | RTL | RTL: follow the locale's text direction in the shared desktop layout (dir/lang, sidebar, settings nav, dialogs, menus) | [#14319](https://github.com/aaif-goose/goose/pull/14319) | Open |
+| [goose](https://github.com/aaif-goose/goose) | 57,897 | RTL | RTL: follow the locale's text direction in the shared desktop layout (dir/lang, sidebar, settings nav, dialogs, menus) | [#14319](https://github.com/aaif-goose/goose/pull/14319) | Open |
 | [siyuan](https://github.com/siyuan-note/siyuan) | 47,751 | Docs | Arabic README (README.ar.md) + Arabic link in the language bar of 6 READMEs | [#22173](https://github.com/siyuan-note/siyuan/pull/22173) | Open |
-| [ARTEX](https://github.com/BaaRai/ARTEX) | 46,781 | RTL | Arabic (ar-EG) UI locale, 2945 strings, plus RTL document direction | [#1512](https://github.com/BaaRai/ARTEX/pull/1512) | Open |
+| [ARTEX](https://github.com/BaaRai/ARTEX) | 46,784 | RTL | Arabic (ar-EG) UI locale, 2945 strings, plus RTL document direction | [#1512](https://github.com/BaaRai/ARTEX/pull/1512) | Open |
 | [jan](https://github.com/janhq/jan) | 46,759 | Translation | Arabic (ar) UI locale (15 namespaces, six plural forms) + CLDR plural lookup in t() | [#9764](https://github.com/janhq/jan/pull/9764) | Open |
 | [swiper](https://github.com/nolimits4web/swiper) | 41,922 | RTL | RTL fix: mousewheel with loop and freeMode no longer jumps when slides are moved (issue 7797), with regression test | [#8292](https://github.com/nolimits4web/swiper/pull/8292) | Open |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | 41,398 | Translation | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | Open |
 | [ant-design-pro](https://github.com/ant-design/ant-design-pro) | 39,038 | RTL | Arabic locale with RTL layout and font | [#11998](https://github.com/ant-design/ant-design-pro/pull/11998) | Open |
+| [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37,630 | Docs | Arabic README (docs/ar/README_AR.md) and language links | [#1120](https://github.com/DayuanJiang/next-ai-draw-io/pull/1120) | Open |
 | [AionUi](https://github.com/iOfficeAI/AionUi) | 34,937 | RTL | Arabic (ar-SA) locale and RTL layout | [#4408](https://github.com/iOfficeAI/AionUi/pull/4408) | Open |
-| [LangBot](https://github.com/langbot-app/LangBot) | 26,069 | Docs | Arabic README (README_AR.md) + language links in all READMEs | [#3776](https://github.com/langbot-app/LangBot/pull/3776) | Open |
+| [LangBot](https://github.com/langbot-app/LangBot) | 26,070 | Docs | Arabic README (README_AR.md) + language links in all READMEs | [#3776](https://github.com/langbot-app/LangBot/pull/3776) | Open |
 | [nocobase](https://github.com/nocobase/nocobase) | 25,311 | Translation | Arabic locale for v3 (language switcher, audit labels) | [#11854](https://github.com/nocobase/nocobase/pull/11854) | Open |
 | [cat-catch](https://github.com/xifangczy/cat-catch) | 23,738 | Translation | Arabic translation | [#1121](https://github.com/xifangczy/cat-catch/pull/1121) | Open |
 | [forem](https://github.com/forem/forem) | 22,853 | Translation | Arabic (ar) locale (60 files, 5,329 entries, six plural forms), registered in SUPPORTED_LOCALES | [#25134](https://github.com/forem/forem/pull/25134) | Open |
@@ -147,7 +148,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [bytebase](https://github.com/bytebase/bytebase) | 14,800 | Translation | Arabic translation | [#22329](https://github.com/bytebase/bytebase/pull/22329) | Open |
 | [rybbit](https://github.com/rybbit-io/rybbit) | 13,506 | Translation | Arabic UI translation (ar locale, 2,811 keys) | [#1408](https://github.com/rybbit-io/rybbit/pull/1408) | Open |
 | [ext-saladict](https://github.com/crimx/ext-saladict) | 13,492 | Translation | Adds Arabic (ar) UI translation: options, popup, panel, manifest, 34 dictionaries, 5 sync services, language wiring | [#2380](https://github.com/crimx/ext-saladict/pull/2380) | Open |
-| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | 13,084 | Docs | Arabic README (README.ar.md) + language switcher links | [#757](https://github.com/CursorTouch/Windows-MCP/pull/757) | Open |
+| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | 13,083 | Docs | Arabic README (README.ar.md) + language switcher links | [#757](https://github.com/CursorTouch/Windows-MCP/pull/757) | Open |
 | [gutenberg](https://github.com/WordPress/gutenberg) | 11,806 | RTL | Fix RTL: border control left/right on wrong side | [#88063](https://github.com/WordPress/gutenberg/pull/88063) | Open |
 | [magic-resume](https://github.com/JOYCEQL/magic-resume) | 11,769 | RTL | Arabic locale (991 keys) with RTL layout for the app shell and editor; resume content stays LTR | [#406](https://github.com/JOYCEQL/magic-resume/pull/406) | Open |
 | [dawarich](https://github.com/Freika/dawarich) | 11,175 | Translation | Arabic translation (ar locale, six plural forms, Rails framework messages) | [#4107](https://github.com/Freika/dawarich/pull/4107) | Open |

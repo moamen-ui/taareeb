@@ -967,5 +967,10 @@
     "repo": "siyuan-note/siyuan",
     "pr": 22173,
     "what": "Arabic README (README.ar.md) + Arabic link in the language bar of 6 READMEs"
+  },
+  {
+    "repo": "DayuanJiang/next-ai-draw-io",
+    "pr": 1120,
+    "what": "Arabic README (docs/ar/README_AR.md) and language links"
   }
 ]
