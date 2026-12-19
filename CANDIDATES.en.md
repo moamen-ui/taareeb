@@ -25,6 +25,7 @@ We checked these projects on **2026-12-19**. They have no Arabic yet (UI transla
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | 1,300 | README / docs | MIT, very active, outsiders merged 39 of the last 40 PRs, no CLA found; no translations yet and its README changes often, so keep the Arabic README small; read CONTRIBUTING first (checked 2026-12-19) |
 | [voxtmini](https://github.com/hehehai/voxtmini) | 951 | UI translation |  |
 | [pebble](https://github.com/qingj01/pebble) | 623 | README / docs |  |
+| [xcross](https://github.com/arxdeus/xcross) | 270 | README / docs | AGPL-3.0, very active (pushed today), 13 of 15 outsider PRs merged; no translations yet, docs are many pages: start with README.md only (checked 2026-12-19) |
 | [dub-studio](https://github.com/timoncool/dub-studio) | 347 | UI translation |  |
 | [commerce](https://github.com/craftcms/commerce) | 242 | UI translation |  |
 | [core](https://github.com/cachethq/core) | 228 | UI translation |  |

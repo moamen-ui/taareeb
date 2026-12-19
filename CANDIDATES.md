@@ -25,6 +25,7 @@
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | 1,300 | README / docs | MIT، نشط جدًا، دُمج 39 من آخر 40 PR من خارج الفريق، ولا يوجد CLA؛ لا توجد ترجمات بعد وREADME يتغير كثيرًا فليكن الملف العربي صغيرًا؛ اقرأ CONTRIBUTING أولًا (فُحص 2026-12-19) |
 | [voxtmini](https://github.com/hehehai/voxtmini) | 951 | ترجمة واجهة |  |
 | [pebble](https://github.com/qingj01/pebble) | 623 | README / توثيق |  |
+| [xcross](https://github.com/arxdeus/xcross) | 270 | README / docs | AGPL-3.0، نشط جدًا (آخر push اليوم)، دُمج 13 من 15 PR خارجي؛ لا توجد ترجمات والتوثيق كثير الصفحات: ابدأ بـREADME.md فقط (فُحص 2026-12-19) |
 | [dub-studio](https://github.com/timoncool/dub-studio) | 347 | ترجمة واجهة |  |
 | [commerce](https://github.com/craftcms/commerce) | 242 | ترجمة واجهة |  |
 | [core](https://github.com/cachethq/core) | 228 | ترجمة واجهة |  |
