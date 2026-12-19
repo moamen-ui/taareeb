@@ -937,5 +937,10 @@
     "repo": "XingLingQAQ/UptimePolaris",
     "pr": 54,
     "what": "Arabic README (README-ar-EG.md) + language switcher links"
+  },
+  {
+    "repo": "cachethq/core",
+    "pr": 516,
+    "what": "Arabic translation (resources/lang/ar, 546 strings) + ar in supported_locales"
   }
 ]
