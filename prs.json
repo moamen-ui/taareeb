@@ -927,5 +927,10 @@
     "repo": "langbot-app/LangBot",
     "pr": 3776,
     "what": "Arabic README (README_AR.md) + language links in all READMEs"
+  },
+  {
+    "repo": "QingJ01/Pebble",
+    "pr": 158,
+    "what": "Arabic README (README.ar.md) and Arabic link in the language lines"
   }
 ]
