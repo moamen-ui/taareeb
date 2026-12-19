@@ -942,5 +942,10 @@
     "repo": "cachethq/core",
     "pr": 516,
     "what": "Arabic translation (resources/lang/ar, 546 strings) + ar in supported_locales"
+  },
+  {
+    "repo": "MartinDelophy/ai-video-editor",
+    "pr": 147,
+    "what": "Arabic README (README.ar.md) and Arabic link in the language lines"
   }
 ]
