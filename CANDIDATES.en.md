@@ -14,9 +14,9 @@ We checked these projects on **2026-12-19**. They have no Arabic yet (UI transla
 |---|---|---|---|
 | [new-api](https://github.com/quantumnous/new-api) | 53,411 | UI translation | the PR body must state AI use (we disclose it anyway) |
 | [maxkb](https://github.com/1panel-dev/maxkb) | 23,303 | UI translation |  |
-| [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 3,373 | UI translation (`crates/app-base/locales`, 15 languages, no Arabic; about 2,760 lines in `en.yml`) | MIT, very active, 21 of the last 28 outsider PRs merged; AI help is welcome but the PR must name the model and show two independent reviews; open RTL issue #295; read the Translations section of CONTRIBUTING (checked 2026-12-19) |
 | [erxes](https://github.com/erxes/erxes) | 4,117 | UI translation | an old Arabic request was closed in 2022: read it first |
 | [bbs-go](https://github.com/mlogclub/bbs-go) | 3,514 | UI translation | open an issue first for larger changes |
+| [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 3,373 | UI translation (`crates/app-base/locales`, 15 languages, no Arabic; about 2,760 lines in `en.yml`) | MIT, very active, 21 of the last 28 outsider PRs merged; AI help is welcome but the PR must name the model and show two independent reviews; open RTL issue #295; read the Translations section of CONTRIBUTING (checked 2026-12-19) |
 | [mcphub](https://github.com/samanhappy/mcphub) | 2,877 | README / docs |  |
 | [core](https://github.com/module-federation/core) | 2,698 | Docs (about 180 pages, Rspress) | We opened a [proposal issue](https://github.com/module-federation/core/issues/5400): ask there first. A German translation is open from someone else |
 | [puppyone](https://github.com/puppyone-ai/puppyone) | 1,886 | UI translation |  |
