@@ -962,5 +962,10 @@
     "repo": "Kanaries/pygwalker",
     "pr": 761,
     "what": "Arabic README translation (docs/README.ar.md) + language links"
+  },
+  {
+    "repo": "siyuan-note/siyuan",
+    "pr": 22173,
+    "what": "Arabic README (README.ar.md) + Arabic link in the language bar of 6 READMEs"
   }
 ]
