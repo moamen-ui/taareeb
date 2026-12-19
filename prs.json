@@ -957,5 +957,10 @@
     "repo": "CursorTouch/Windows-MCP",
     "pr": 757,
     "what": "Arabic README (README.ar.md) + language switcher links"
+  },
+  {
+    "repo": "Kanaries/pygwalker",
+    "pr": 761,
+    "what": "Arabic README translation (docs/README.ar.md) + language links"
   }
 ]
