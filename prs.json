@@ -932,5 +932,10 @@
     "repo": "QingJ01/Pebble",
     "pr": 158,
     "what": "Arabic README (README.ar.md) and Arabic link in the language lines"
+  },
+  {
+    "repo": "XingLingQAQ/UptimePolaris",
+    "pr": 54,
+    "what": "Arabic README (README-ar-EG.md) + language switcher links"
   }
 ]
