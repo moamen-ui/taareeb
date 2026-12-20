@@ -1067,5 +1067,10 @@
     "repo": "xorbitsai/inference",
     "pr": 6664,
     "what": "Arabic README (READMES/README_ar.md) + Arabic link in the language line of 10 READMEs"
+  },
+  {
+    "repo": "AlexsJones/llmfit",
+    "pr": 1448,
+    "what": "Arabic README (README.ar.md) + language links"
   }
 ]
