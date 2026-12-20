@@ -1087,5 +1087,10 @@
     "repo": "arxdeus/xcross",
     "pr": 318,
     "what": "Arabic README (README.ar.md), full translation of the root README"
+  },
+  {
+    "repo": "doorlessai/stickman-video-director",
+    "pr": 209,
+    "what": "Arabic README (docs/i18n/README.ar-EG.md) + language nav in all READMEs + locale tests"
   }
 ]
