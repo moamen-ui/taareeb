@@ -1082,5 +1082,10 @@
     "repo": "OpenMontageInc/OpenMontage",
     "pr": 1089,
     "what": "Arabic README (README_ar.md) + Arabic link in 4 READMEs"
+  },
+  {
+    "repo": "arxdeus/xcross",
+    "pr": 318,
+    "what": "Arabic README (README.ar.md), full translation of the root README"
   }
 ]
