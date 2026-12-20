@@ -1107,5 +1107,10 @@
     "repo": "backstage/backstage",
     "pr": 37800,
     "what": "Arabic README (README-ar_EG.md) + language-line links"
+  },
+  {
+    "repo": "oil-oil/beautify-github-readme",
+    "pr": 43,
+    "what": "Arabic README (README.ar.md), Qwen draft + Claude account 1 review"
   }
 ]
