@@ -1102,5 +1102,10 @@
     "repo": "samanhappy/mcphub",
     "pr": 1917,
     "what": "Arabic README (README.ar.md) and Arabic link in the language switcher of the READMEs"
+  },
+  {
+    "repo": "backstage/backstage",
+    "pr": 37800,
+    "what": "Arabic README (README-ar_EG.md) + language-line links"
   }
 ]
