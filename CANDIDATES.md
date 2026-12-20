@@ -15,6 +15,7 @@
 | [new-api](https://github.com/quantumnous/new-api) | 53,411 | ترجمة واجهة | يجب أن يذكر وصف الـPR استخدام الذكاء الاصطناعي (نحن نفصح عنه دائمًا) |
 | [maxkb](https://github.com/1panel-dev/maxkb) | 23,303 | ترجمة واجهة |  |
 | [trueforge](https://github.com/truefoundry/trueforge) | 7,345 | README / docs | MIT، نشط جدًا؛ لا توجد ملفات ترجمة، ومعظم الـPRs المدموجة تبدو من فريق الشركة نفسه: افتح issue قصيرة أولًا واقرأ CONTRIBUTING وAGENTS.md (فُحص 2026-12-19) |
+| [mimik](https://github.com/westpoint-io/mimik) | 2,732 | ترجمة (`packages/locales/ar.yml`) | MIT، نشط جدًا، دُمج 17 من 18 PR خارجي، فيه 9 لغات ولا يوجد عربي. الذكاء الاصطناعي مسموح لكن قالب الـPR يطلب سطر «AI model(s) used» باسم النماذج (أخبر المدير قبل الفتح)؛ اكتب وصف الـPR بيدك وقصيرًا؛ لا مراجعات ذكاء اصطناعي آلية على الـPR؛ افحص RTL لواجهة الإضافة وتصدير PDF (فُحص 2026-12-20) |
 | [erxes](https://github.com/erxes/erxes) | 4,117 | ترجمة واجهة | طلب عربي قديم أُغلق عام 2022: اقرأ سببه أولًا |
 | [bbs-go](https://github.com/mlogclub/bbs-go) | 3,514 | ترجمة واجهة | افتح issue أولًا للتغييرات الكبيرة |
 | [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 3,373 | ترجمة الواجهة (`crates/app-base/locales`، 15 لغة بلا عربية؛ نحو 2,760 سطرًا في `en.yml`) | MIT، نشط جدًا، دُمج 21 من آخر 28 PR خارجي؛ الذكاء الاصطناعي مرحّب به لكن يجب ذكر الموديل ومراجعتين مستقلتين؛ توجد مشكلة RTL مفتوحة #295؛ اقرأ قسم Translations في CONTRIBUTING (فُحص 2026-12-19) |
