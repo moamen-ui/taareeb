@@ -1027,5 +1027,10 @@
     "repo": "storytold/photocraft",
     "pr": 26443,
     "what": "Arabic-Indic/Persian digit style: redraw the layer when the Arabic fallback font arrives (web)"
+  },
+  {
+    "repo": "l0ng-ai/openidea",
+    "pr": 11687,
+    "what": "Arabic README (README.ar.md) and Arabic link in the language line of all READMEs"
   }
 ]
