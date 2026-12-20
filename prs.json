@@ -1112,5 +1112,10 @@
     "repo": "oil-oil/beautify-github-readme",
     "pr": 43,
     "what": "Arabic README (README.ar.md), Qwen draft + Claude account 1 review"
+  },
+  {
+    "repo": "projectdiscovery/nuclei",
+    "pr": 9059,
+    "what": "Arabic README (README_AR.md) + Arabic link in all language lines"
   }
 ]
