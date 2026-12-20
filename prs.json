@@ -1077,5 +1077,10 @@
     "repo": "Imbad0202/academic-research-skills",
     "pr": 1333,
     "what": "Arabic README (README.ar-EG.md) + language bars + drift lints"
+  },
+  {
+    "repo": "OpenMontageInc/OpenMontage",
+    "pr": 1089,
+    "what": "Arabic README (README_ar.md) + Arabic link in 4 READMEs"
   }
 ]
