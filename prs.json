@@ -1057,5 +1057,10 @@
     "repo": "comet-ml/opik",
     "pr": 10574,
     "what": "Arabic README (readme_AR.md) and Arabic link in the language bar of 7 READMEs"
+  },
+  {
+    "repo": "KnowifyLab/Understand-Anything",
+    "pr": 886,
+    "what": "Arabic README (READMEs/README.ar-EG.md) and language links"
   }
 ]
