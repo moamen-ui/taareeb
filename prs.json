@@ -1022,5 +1022,10 @@
     "repo": "tw93/Mole",
     "pr": 2567,
     "what": "README_AR.md (Arabic README) + Arabic link in 11 README language bars"
+  },
+  {
+    "repo": "storytold/photocraft",
+    "pr": 26443,
+    "what": "Arabic-Indic/Persian digit style: redraw the layer when the Arabic fallback font arrives (web)"
   }
 ]
