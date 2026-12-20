@@ -1072,5 +1072,10 @@
     "repo": "AlexsJones/llmfit",
     "pr": 1448,
     "what": "Arabic README (README.ar.md) + language links"
+  },
+  {
+    "repo": "Imbad0202/academic-research-skills",
+    "pr": 1333,
+    "what": "Arabic README (README.ar-EG.md) + language bars + drift lints"
   }
 ]
