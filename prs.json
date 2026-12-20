@@ -1042,5 +1042,10 @@
     "repo": "rtk-ai/rtk",
     "pr": 5568,
     "what": "Arabic README (README_ar.md) and Arabic link in all README language lines"
+  },
+  {
+    "repo": "gelenmedya/rustyfiles",
+    "pr": 4316,
+    "what": "Arabic README (README.ar.md) and Arabic link in every README"
   }
 ]
