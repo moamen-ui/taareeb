@@ -982,5 +982,10 @@
     "repo": "game1024/OpenSpeedy",
     "pr": 330,
     "what": "Arabic README (README.ar-EG.md) + Arabic link in 12 README language bars"
+  },
+  {
+    "repo": "wailsapp/wails",
+    "pr": 6744,
+    "what": "Arabic README (README.ar.md) + language links"
   }
 ]
