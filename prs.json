@@ -1047,5 +1047,10 @@
     "repo": "gelenmedya/rustyfiles",
     "pr": 4316,
     "what": "Arabic README (README.ar.md) and Arabic link in every README"
+  },
+  {
+    "repo": "lexmount/moli",
+    "pr": 5480,
+    "what": "Arabic README (docs/README.ar.md) + Arabic link in 7 README language lines"
   }
 ]
