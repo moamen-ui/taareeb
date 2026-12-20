@@ -992,5 +992,10 @@
     "repo": "xinnan-tech/xiaozhi-esp32-server",
     "pr": 3631,
     "what": "Arabic README translation (docs/readme/README_ar.md) + language switcher"
+  },
+  {
+    "repo": "Fosowl/agenticSeek",
+    "pr": 605,
+    "what": "Arabic README (README_AR.md) + language links in 8 READMEs"
   }
 ]
