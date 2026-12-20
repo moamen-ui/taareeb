@@ -1002,5 +1002,10 @@
     "repo": "OpenNHP/opennhp",
     "pr": 1963,
     "what": "Arabic README (README.ar.md) + Arabic badge in 8 READMEs"
+  },
+  {
+    "repo": "Yeachan-Heo/oh-my-codex",
+    "pr": 4766,
+    "what": "Arabic README (docs/readme/README.ar.md) + Arabic link in the language lists"
   }
 ]
