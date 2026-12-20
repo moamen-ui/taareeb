@@ -1132,5 +1132,10 @@
     "repo": "beekeeper-studio/beekeeper-studio",
     "pr": 5273,
     "what": "Arabic README (README-ar.md) + AR link in 11 READMEs"
+  },
+  {
+    "repo": "DioxusLabs/dioxus",
+    "pr": 6285,
+    "what": "Arabic README translation (notes/translations/ar-eg) + link in the language line"
   }
 ]
