@@ -1017,5 +1017,10 @@
     "repo": "Yeachan-Heo/oh-my-claudecode",
     "pr": 5730,
     "what": "Arabic README (README.ar.md) + Arabic link in all README language lines"
+  },
+  {
+    "repo": "tw93/Mole",
+    "pr": 2567,
+    "what": "README_AR.md (Arabic README) + Arabic link in 11 README language bars"
   }
 ]
