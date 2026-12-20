@@ -987,5 +987,10 @@
     "repo": "wailsapp/wails",
     "pr": 6744,
     "what": "Arabic README (README.ar.md) + language links"
+  },
+  {
+    "repo": "xinnan-tech/xiaozhi-esp32-server",
+    "pr": 3631,
+    "what": "Arabic README translation (docs/readme/README_ar.md) + language switcher"
   }
 ]
