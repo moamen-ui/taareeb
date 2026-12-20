@@ -1127,5 +1127,10 @@
     "repo": "coil-kt/coil",
     "pr": 3752,
     "what": "Arabic README (README-ar.md) and Arabic link in the README language line"
+  },
+  {
+    "repo": "beekeeper-studio/beekeeper-studio",
+    "pr": 5273,
+    "what": "Arabic README (README-ar.md) + AR link in 11 READMEs"
   }
 ]
