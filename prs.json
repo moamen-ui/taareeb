@@ -1037,5 +1037,10 @@
     "repo": "westpoint-io/mimik",
     "pr": 322,
     "what": "Arabic locale (ar.yml), Qwen draft + Claude 2 review"
+  },
+  {
+    "repo": "rtk-ai/rtk",
+    "pr": 5568,
+    "what": "Arabic README (README_ar.md) and Arabic link in all README language lines"
   }
 ]
