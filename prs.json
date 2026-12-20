@@ -1062,5 +1062,10 @@
     "repo": "KnowifyLab/Understand-Anything",
     "pr": 886,
     "what": "Arabic README (READMEs/README.ar-EG.md) and language links"
+  },
+  {
+    "repo": "xorbitsai/inference",
+    "pr": 6664,
+    "what": "Arabic README (READMES/README_ar.md) + Arabic link in the language line of 10 READMEs"
   }
 ]
