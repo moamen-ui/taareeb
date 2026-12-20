@@ -997,5 +997,10 @@
     "repo": "Fosowl/agenticSeek",
     "pr": 605,
     "what": "Arabic README (README_AR.md) + language links in 8 READMEs"
+  },
+  {
+    "repo": "OpenNHP/opennhp",
+    "pr": 1963,
+    "what": "Arabic README (README.ar.md) + Arabic badge in 8 READMEs"
   }
 ]
