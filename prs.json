@@ -1097,5 +1097,10 @@
     "repo": "danieldaeschle/rusty-teams",
     "pr": 1255,
     "what": "Arabic (ar) UI translation: every key of en.yml; left-to-right layout unchanged"
+  },
+  {
+    "repo": "samanhappy/mcphub",
+    "pr": 1917,
+    "what": "Arabic README (README.ar.md) and Arabic link in the language switcher of the READMEs"
   }
 ]
