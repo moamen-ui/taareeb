@@ -1092,5 +1092,10 @@
     "repo": "doorlessai/stickman-video-director",
     "pr": 209,
     "what": "Arabic README (docs/i18n/README.ar-EG.md) + language nav in all READMEs + locale tests"
+  },
+  {
+    "repo": "danieldaeschle/rusty-teams",
+    "pr": 1255,
+    "what": "Arabic (ar) UI translation: every key of en.yml; left-to-right layout unchanged"
   }
 ]
