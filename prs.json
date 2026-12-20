@@ -1117,5 +1117,10 @@
     "repo": "projectdiscovery/nuclei",
     "pr": 9059,
     "what": "Arabic README (README_AR.md) + Arabic link in all language lines"
+  },
+  {
+    "repo": "lostindark/DriverStoreExplorer",
+    "pr": 530,
+    "what": "Arabic README (README_AR.md) + Arabic link in 8 READMEs"
   }
 ]
