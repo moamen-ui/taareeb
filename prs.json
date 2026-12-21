@@ -1142,5 +1142,10 @@
     "repo": "GopeedLab/gopeed",
     "pr": 1850,
     "what": "Arabic README (README_ar-EG.md) and Arabic link in the language line of all READMEs"
+  },
+  {
+    "repo": "FreshRSS/FreshRSS",
+    "pr": 9865,
+    "what": "Translate the last 6 untranslated Arabic UI strings (ar 99% -> 100%)"
   }
 ]
