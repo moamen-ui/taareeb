@@ -1152,5 +1152,10 @@
     "repo": "chenhg5/cc-connect",
     "pr": 2792,
     "what": "Arabic README (README.ar-EG.md) and language links"
+  },
+  {
+    "repo": "SuperClaude-Org/SuperClaude_Framework",
+    "pr": 596,
+    "what": "Arabic README (README-ar.md) + Arabic badge in the language bar of 4 READMEs"
   }
 ]
