@@ -21,6 +21,7 @@
 | [erxes](https://github.com/erxes/erxes) | 4,117 | ترجمة واجهة | طلب عربي قديم أُغلق عام 2022: اقرأ سببه أولًا |
 | [bbs-go](https://github.com/mlogclub/bbs-go) | 3,514 | ترجمة واجهة | افتح issue أولًا للتغييرات الكبيرة |
 | [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 3,373 | ترجمة الواجهة (`crates/app-base/locales`، 15 لغة بلا عربية؛ نحو 2,760 سطرًا في `en.yml`) | MIT، نشط جدًا، دُمج 21 من آخر 28 PR خارجي؛ الذكاء الاصطناعي مرحّب به لكن يجب ذكر الموديل ومراجعتين مستقلتين؛ توجد مشكلة RTL مفتوحة #295؛ اقرأ قسم Translations في CONTRIBUTING (فُحص 2026-12-19) |
+| [open-ontologies](https://github.com/fabio-rovai/open-ontologies) | 3,347 | README / docs | MIT، نشط جدًا (آخر push 2026-12-20)، دُمج 21 من 23 PR خارجي؛ يوجد README.ko.md وREADME.zh-CN.md ولا يوجد عربي؛ المحتوى تقني (أنطولوجيات وOWL وMCP): أبقِ الكود وأسماء الأدوات بالإنجليزية (فُحص 2026-12-21) |
 | [core](https://github.com/module-federation/core) | 2,698 | توثيق (حوالي 180 صفحة، Rspress) | فتحنا [issue](https://github.com/module-federation/core/issues/5400) لاقتراح العربية: اسأل هناك أولًا. ترجمة ألمانية مفتوحة من غيرنا |
 | [headereditor](https://github.com/firefoxbar/headereditor) | 1,349 | ترجمة واجهة |  |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | 1,300 | README / docs | MIT، نشط جدًا، دُمج 39 من آخر 40 PR من خارج الفريق، ولا يوجد CLA؛ لا توجد ترجمات بعد وREADME يتغير كثيرًا فليكن الملف العربي صغيرًا؛ اقرأ CONTRIBUTING أولًا (فُحص 2026-12-19) |
