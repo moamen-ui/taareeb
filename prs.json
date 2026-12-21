@@ -1147,5 +1147,10 @@
     "repo": "FreshRSS/FreshRSS",
     "pr": 9865,
     "what": "Translate the last 6 untranslated Arabic UI strings (ar 99% -> 100%)"
+  },
+  {
+    "repo": "chenhg5/cc-connect",
+    "pr": 2792,
+    "what": "Arabic README (README.ar-EG.md) and language links"
   }
 ]
