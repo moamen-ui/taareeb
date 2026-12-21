@@ -1137,5 +1137,10 @@
     "repo": "DioxusLabs/dioxus",
     "pr": 6285,
     "what": "Arabic README translation (notes/translations/ar-eg) + link in the language line"
+  },
+  {
+    "repo": "GopeedLab/gopeed",
+    "pr": 1850,
+    "what": "Arabic README (README_ar-EG.md) and Arabic link in the language line of all READMEs"
   }
 ]
