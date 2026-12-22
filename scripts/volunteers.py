@@ -292,7 +292,8 @@ def find_pr(gh, repo, login, claimed_at):
     opened = 0
     for item in found.get("items") or []:
         number = item.get("number")
-        if (type(number) is not int or when(item["created_at"]) < earliest
+        if (type(number) is not int or not isinstance(item.get("pull_request"), dict)
+                or when(item["created_at"]) < earliest
                 or (item.get("state") != "open" and not (item.get("pull_request") or {}).get("merged_at"))):
             continue
         if opened == MAX_CANDIDATES:

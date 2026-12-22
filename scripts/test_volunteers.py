@@ -110,6 +110,12 @@ class Matching(unittest.TestCase):
         self.assertIsNone(self.find(pull(5, repo="other/repo")))                   # another project
         self.assertEqual(self.find(pull(1, title="fix typo"), pull(784))["pr"], 784)
 
+    def test_skips_an_issue_in_the_search_results(self):
+        issue = {k: x for k, x in pull(9407).items() if k != "pull_request"}
+        answers = world([], [issue, pull(784)])
+        del answers[f"/repos/{FEC}/pulls/9407"]  # asking for it would fail the lookup
+        self.assertEqual(v.find_pr(FakeGitHub(answers), FEC, "veyrion-dev", "2026-12-21T13:20:32Z")["pr"], 784)
+
 
 class Rendering(unittest.TestCase):
     def test_rows(self):
