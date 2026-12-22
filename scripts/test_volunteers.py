@@ -100,6 +100,7 @@ class Matching(unittest.TestCase):
         self.assertEqual(self.find(pull(784)), {"repo": FEC, "pr": 784, "state": "open"})
         self.assertEqual(self.find(pull(7, title="x", ref="feat/arabic-locale"))["pr"], 7)
         self.assertEqual(self.find(pull(8, state="closed", merged=True))["state"], "merged")
+        self.assertEqual(self.find(pull(9, created="2026-12-01T00:00:00Z"))["pr"], 9)  # shortly before the claim
 
     def test_skips_what_does_not_count(self):
         self.assertIsNone(self.find(pull(1, title="fix typo")))                    # not Arabic
@@ -143,7 +144,8 @@ class Rendering(unittest.TestCase):
                     {**ENTRY, "state": "closed"}):
             with self.assertRaises(ValueError):
                 v.section(True, [bad], [])
-        for text in ("a | b", "<b>x</b>", "[x](http://e.example)", "two\nlines", ""):
+        for text in ("a | b", "<b>x</b>", "[x](http://e.example)", "two\nlines", "", "see https://e.example",
+                     "**bold**"):
             with self.assertRaises(ValueError):
                 v.section(True, [], [{"login": "a", "ar": text, "en": "ok"}])
 
@@ -175,6 +177,12 @@ class Sync(unittest.TestCase):
         _, sent, _ = self.run_sync(world([claim(2, TITLE)], [merged], thanked), entries)
         self.assertEqual([m for m, _, _ in sent], ["PATCH"])  # closing is retried, the thank-you is not repeated
 
+    def test_new_claim_already_merged_is_listed_thanked_and_closed(self):
+        merged = pull(784, state="closed", merged=True)
+        entries, sent, _ = self.run_sync(world([claim(2, TITLE)], [merged], {2: []}))
+        self.assertEqual(entries, [{**ENTRY, "state": "merged"}])
+        self.assertEqual([m for m, _, _ in sent], ["POST", "PATCH"])
+
     def test_pr_closed_without_merge_is_removed(self):
         entries, sent, _ = self.run_sync(world([claim(2, TITLE)], [pull(784, state="closed")]), [ENTRY])
         self.assertEqual((entries, sent), ([], []))
@@ -199,12 +207,18 @@ class Sync(unittest.TestCase):
             "everything fails": {},
             "PR lookup fails": {f"/repos/{HOME}/issues": [claim(2, TITLE)]},
             "claims list fails": {f"/repos/{FEC}/pulls/784": pull(784)},
+            "PR answer without a state": {f"/repos/{FEC}/pulls/784": {"message": "odd"}},
+            "answers of the wrong shape": {f"/repos/{FEC}/pulls/784": [], f"/repos/{HOME}/issues": {"x": 1}},
         }
         for name, answers in cases.items():
             entries, sent, _ = self.run_sync(answers, [ENTRY, merged_entry])
             self.assertEqual((entries, sent), ([ENTRY, merged_entry], []), name)
         # search fails for a stale claim: no reminder
         self.assertEqual(self.run_sync({f"/repos/{HOME}/issues": [old]}), ([], [], unittest.mock.ANY))
+        # a search answer of the wrong shape: nobody listed, no reminder
+        odd = world([old], [])
+        odd[f"search repo:{FEC} is:pr author:veyrion-dev"] = {"items": [{"number": 1}]}
+        self.assertEqual(self.run_sync(odd)[:2], ([], []))
         # search works but the comments cannot be read: no reminder, and no thank-you or close either
         self.assertEqual(self.run_sync(world([old], []))[1], [])
         merged = pull(784, state="closed", merged=True)

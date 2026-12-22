@@ -61,7 +61,7 @@ CLAIM_PREFIX = "حجز:"
 CLAIM_LABEL = "claim"
 EARLY_DAYS = 30      # a PR may be this much older than its claim
 STALE_DAYS = 14      # a claim without a PR gets one reminder after this
-MAX_CLAIMS = 50      # claims looked at per run
+MAX_CLAIMS = 50      # claims looked at per run, oldest first
 MAX_CANDIDATES = 5   # PRs opened per claim
 NUDGE = "<!-- taareeb-volunteers:nudge -->"
 THANKS = "<!-- taareeb-volunteers:thanks -->"
@@ -76,11 +76,15 @@ FIELD_RE = re.compile(r"^###[^\n]*Project link[^\n]*\n+([^\n]+)", re.M)
 ARABIC_RE = re.compile(
     r"(?i:arabic|taareeb)|عرب|تعريب"
     r"|(?<![A-Za-z0-9])ar(?:[-_][A-Za-z]{2,4})?(?![A-Za-z0-9])")
-TEXT_RE = re.compile(r"[^|<>\[\]()`\\\n\r]{1,80}")
+TEXT_RE = re.compile(r"(?!.*://)[^|<>\[\]()`*_~\\\n\r]{1,80}")
 
 
 class ApiError(Exception):
     pass
+
+
+# A failed request, or an answer that does not have the expected shape: both leave things as they are.
+FAILED = (ApiError, KeyError, TypeError, ValueError, AttributeError)
 
 
 # ---------- validation ----------
@@ -221,14 +225,12 @@ def load(path):
 
 def render(entries=None):
     """Rewrite the section in both READMEs. Returns the names of the files that changed."""
-    changed = []
-    for name, ar in READMES:
-        old = (ROOT / name).read_text(encoding="utf-8")
-        new = with_section(old, ar, entries)
+    texts = [(name, (ROOT / name).read_text(encoding="utf-8"), ar) for name, ar in READMES]
+    texts = [(name, old, with_section(old, ar, entries)) for name, old, ar in texts]
+    for name, old, new in texts:
         if new != old:
             (ROOT / name).write_text(new, encoding="utf-8")
-            changed.append(name)
-    return changed
+    return [name for name, old, new in texts if new != old]
 
 
 # ---------- GitHub ----------
@@ -274,9 +276,12 @@ class GitHub:
 
 
 def pr_state(pr):
+    """'open', 'merged' or 'closed'. An answer that is not clearly a pull request is a failed lookup."""
+    if not isinstance(pr, dict) or pr.get("state") not in ("open", "closed"):
+        raise ApiError("unexpected pull request answer")
     if pr.get("merged") or pr.get("merged_at"):
         return "merged"
-    return "open" if pr.get("state") == "open" else "closed"
+    return pr["state"]
 
 
 def find_pr(gh, repo, login, claimed_at):
@@ -307,12 +312,15 @@ def find_pr(gh, repo, login, claimed_at):
 
 def said(gh, home, issue, marker, owner):
     """True if the bot (or the owner) already posted a comment holding `marker` on the issue."""
-    comments = gh.get(f"/repos/{home}/issues/{issue}/comments", per_page=100)
-    if len(comments) >= 100:
-        return True  # too many comments to be sure: stay silent
-    return any(marker in (c.get("body") or "")
+    for page in range(1, 6):
+        comments = gh.get(f"/repos/{home}/issues/{issue}/comments", per_page=100, page=page)
+        if any(marker in (c.get("body") or "")
                and ((c.get("user") or {}).get("login") or "").lower() in (BOT, owner.lower())
-               for c in comments)
+               for c in comments):
+            return True
+        if len(comments) < 100:
+            return False
+    return True  # more than 500 comments: too many to be sure, stay silent
 
 
 def nudge_text(repo):
@@ -329,9 +337,9 @@ def thanks_text(home, e):
     ref = f"`{e['repo']}#{e['pr']}`"  # in code marks: no cross-reference appears on the project's PR
     return (f"{THANKS}\n"
             f"تم دمج طلب الدمج {ref}. شكرًا على هذه المساهمة في تعريب المشروع! الحساب مذكور الآن في "
-            f"[قسم المتطوعين](https://github.com/{home}#readme) بحالة «مدموج»، ولذلك يُغلق هذا الحجز.\n\n"
+            f"[قسم المتطوعين](https://github.com/{home}#المتطوعون) بحالة «مدموج»، ولذلك يُغلق هذا الحجز.\n\n"
             f"{ref} was merged. Thank you for this contribution to Arabic support! The account is now listed "
-            f"in the [volunteers section](https://github.com/{home}/blob/main/README.en.md) as merged, so we "
+            f"in the [volunteers section](https://github.com/{home}/blob/main/README.en.md#volunteers) as merged, so we "
             "are closing this claim.")
 
 
@@ -346,7 +354,7 @@ def sync(gh, home, entries, now, log=print):
         if e["state"] == "open":
             try:
                 state = pr_state(gh.get(f"/repos/{e['repo']}/pulls/{e['pr']}"))
-            except ApiError as err:
+            except FAILED as err:
                 log(f"kept as is, lookup failed: {e['login']} {e['repo']}#{e['pr']} ({err})")
                 state = "open"
             if state == "closed":
@@ -361,17 +369,20 @@ def sync(gh, home, entries, now, log=print):
     try:
         claims = []
         for page in range(1, 11):
-            batch = gh.get(f"/repos/{home}/issues", state="open", per_page=100, page=page)
+            batch = gh.get(f"/repos/{home}/issues", state="open", sort="created", direction="asc",
+                           per_page=100, page=page)
             claims += [i for i in batch if is_claim(i, owner)]
             if len(batch) < 100:
                 break
-    except ApiError as err:
+    except FAILED as err:
         log(f"claims not read, nothing else done: {err}")
         return entries
 
     for issue in claims[:MAX_CLAIMS]:
-        number, login = issue["number"], issue["user"]["login"]
+        number, login = issue.get("number"), issue["user"]["login"]
         try:
+            if type(number) is not int:
+                raise ApiError("issue without a number")
             e = by_issue.get(number)
             if e is None:
                 repo = claimed_repo(issue.get("title"), issue.get("body"))
@@ -395,7 +406,7 @@ def sync(gh, home, entries, now, log=print):
                 if not said(gh, home, number, THANKS, owner):
                     gh.send("POST", f"/repos/{home}/issues/{number}/comments", {"body": thanks_text(home, e)})
                 gh.send("PATCH", f"/repos/{home}/issues/{number}", {"state": "closed", "state_reason": "completed"})
-        except ApiError as err:
+        except FAILED as err:
             log(f"claim #{number}: left as is, lookup failed ({err})")
     return check_entries(entries)
 
@@ -403,7 +414,7 @@ def sync(gh, home, entries, now, log=print):
 def main(argv):
     dry = "--dry-run" in argv or os.environ.get("DRY_RUN", "").lower() == "true"
     command = [a for a in argv if not a.startswith("--")]
-    if command == ["render"]:
+    if command == ["render"] and not dry:
         print("changed:", ", ".join(render()) or "nothing")
         return 0
     if command != ["sync"]:
