@@ -1172,5 +1172,10 @@
     "repo": "youzan/vant",
     "pr": 14017,
     "what": "Arabic README (README.ar-SA.md) + Arabic link in the language line"
+  },
+  {
+    "repo": "agegr/pi-web",
+    "pr": 2201,
+    "what": "Arabic (ar) UI locale"
   }
 ]
