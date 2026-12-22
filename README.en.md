@@ -41,6 +41,10 @@ Projects waiting for Arabic: [candidate projects](CANDIDATES.en.md). Claim one h
 
 Claim a project, open an Arabic pull request for it, and your account is listed here. This section is updated automatically every day.
 
+| Volunteer | Project | Contribution |
+|---|---|---|
+| <img src="https://github.com/veyrion-dev.png?size=64" width="32" height="32" alt=""> [veyrion-dev](https://github.com/veyrion-dev) | [Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | [#784](https://github.com/thedaviddias/Front-End-Checklist/pull/784) · Open |
+
 Want to be listed? [Claim a project](../../issues/new?template=claim.yml) from the [candidate projects](CANDIDATES.en.md), then open the pull request in that project from the same account.
 <!-- volunteers:end -->
 
