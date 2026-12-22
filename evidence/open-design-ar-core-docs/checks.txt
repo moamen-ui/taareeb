@@ -1,0 +1,10 @@
+nexu-io/open-design PR #9842: feat(i18n): add Arabic core docs (branch moamen-ui:docs/ar-core-docs)
+Files: docs/i18n/QUICKSTART.ar.md, docs/i18n/CONTRIBUTING.ar.md, docs/i18n/README.ar.md (links), QUICKSTART.md/CONTRIBUTING.md (switcher), TRANSLATIONS.md (table)
+Checks run (local clone, 2026-12-08):
+- pnpm i18n:check: passed
+- pnpm guard: passed (after pnpm bootstrap)
+- pnpm typecheck: passed
+- od-contribute validate-markdown.sh vs English sources: passed for both files
+- heading / code fence / table row counts match English sources
+- AI reviewer pass: findings fixed before opening the PR
+NOT checked: native-speaker review; GitHub browser rendering; running the app

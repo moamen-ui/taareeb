@@ -1,0 +1,17 @@
+{
+  "repo": "nexu-io/open-design",
+  "branch": "moamen-ui:fix/rtl-attachment-band-paging",
+  "check": "Home screen, staged attachment band with 12 image chips, dev web app (Node 24), Chromium headless shell",
+  "ar_before_main": { "dir": "rtl", "scrollLeft_start": 0, "pucks_start": ["next (right side, scroll right)"], "click_right": { "scrollLeft_after": 0 } },
+  "ar_after_fix": { "dir": "rtl", "scrollLeft_start": 0, "pucks_start": ["prev (left side, scroll left)"], "click_left": { "scrollLeft_after": -550 } },
+  "en_control_before_main": { "dir": "ltr", "scrollLeft_start": 0, "pucks_start": ["next"], "click_right": { "scrollLeft_after": 550 } },
+  "en_control_after_fix": { "dir": "ltr", "scrollLeft_start": 0, "pucks_start": ["next"], "click_right": { "scrollLeft_after": 550 } },
+  "keyboard_ar_after_fix": { "reached_left_arrow_with_Shift+Tab": true, "scrollLeft_before_Enter": 0, "scrollLeft_after_Enter": -550 },
+  "files": {
+    "before-ar-start.png": "main: Arabic, only right arrow shown at the start (hidden chips are on the left)",
+    "before-ar-after-click.png": "main: clicking the right arrow does not scroll",
+    "after-ar-start.png": "fix: left arrow on the side with hidden chips",
+    "after-ar-after-click.png": "fix: left arrow scrolls the row left",
+    "before-en-*.png / after-en-*.png": "English control, identical before and after"
+  }
+}

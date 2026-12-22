@@ -1,0 +1,182 @@
+[
+ {
+  "name": "desktop collapse reka-left-ltr: sidebar leaves screen on its side",
+  "ok": true,
+  "extra": "{\"x\":-256,\"r\":0,\"w\":256}"
+ },
+ {
+  "name": "desktop collapse reka-left-ltr: content takes full width",
+  "ok": true,
+  "extra": "inset={\"x\":0,\"r\":1280,\"w\":1280}"
+ },
+ {
+  "name": "desktop restore reka-left-ltr: same geometry as before",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "desktop collapse reka-right-ltr: sidebar leaves screen on its side",
+  "ok": true,
+  "extra": "{\"x\":1280,\"r\":1536,\"w\":256}"
+ },
+ {
+  "name": "desktop collapse reka-right-ltr: content takes full width",
+  "ok": true,
+  "extra": "inset={\"x\":0,\"r\":1280,\"w\":1280}"
+ },
+ {
+  "name": "desktop restore reka-right-ltr: same geometry as before",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "desktop collapse ny-left-ltr: sidebar leaves screen on its side",
+  "ok": true,
+  "extra": "{\"x\":-256,\"r\":0,\"w\":256}"
+ },
+ {
+  "name": "desktop collapse ny-left-ltr: content takes full width",
+  "ok": true,
+  "extra": "inset={\"x\":0,\"r\":1280,\"w\":1280}"
+ },
+ {
+  "name": "desktop restore ny-left-ltr: same geometry as before",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "desktop collapse ny-right-ltr: sidebar leaves screen on its side",
+  "ok": true,
+  "extra": "{\"x\":1280,\"r\":1536,\"w\":256}"
+ },
+ {
+  "name": "desktop collapse ny-right-ltr: content takes full width",
+  "ok": true,
+  "extra": "inset={\"x\":0,\"r\":1280,\"w\":1280}"
+ },
+ {
+  "name": "desktop restore ny-right-ltr: same geometry as before",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "desktop collapse reka-left-rtl: sidebar leaves screen on its side",
+  "ok": true,
+  "extra": "{\"x\":1280,\"r\":1536,\"w\":256}"
+ },
+ {
+  "name": "desktop collapse reka-left-rtl: content takes full width",
+  "ok": true,
+  "extra": "inset={\"x\":0,\"r\":1280,\"w\":1280}"
+ },
+ {
+  "name": "desktop restore reka-left-rtl: same geometry as before",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "desktop collapse reka-right-rtl: sidebar leaves screen on its side",
+  "ok": true,
+  "extra": "{\"x\":-256,\"r\":0,\"w\":256}"
+ },
+ {
+  "name": "desktop collapse reka-right-rtl: content takes full width",
+  "ok": true,
+  "extra": "inset={\"x\":0,\"r\":1280,\"w\":1280}"
+ },
+ {
+  "name": "desktop restore reka-right-rtl: same geometry as before",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "desktop collapse ny-left-rtl: sidebar leaves screen on its side",
+  "ok": true,
+  "extra": "{\"x\":1280,\"r\":1536,\"w\":256}"
+ },
+ {
+  "name": "desktop collapse ny-left-rtl: content takes full width",
+  "ok": true,
+  "extra": "inset={\"x\":0,\"r\":1280,\"w\":1280}"
+ },
+ {
+  "name": "desktop restore ny-left-rtl: same geometry as before",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "desktop collapse ny-right-rtl: sidebar leaves screen on its side",
+  "ok": true,
+  "extra": "{\"x\":-256,\"r\":0,\"w\":256}"
+ },
+ {
+  "name": "desktop collapse ny-right-rtl: content takes full width",
+  "ok": true,
+  "extra": "inset={\"x\":0,\"r\":1280,\"w\":1280}"
+ },
+ {
+  "name": "desktop restore ny-right-rtl: same geometry as before",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "mobile tab reaches trigger reka-left-ltr",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "mobile sheet opens on logical left in ltr reka",
+  "ok": true,
+  "extra": "{\"x\":0,\"r\":288,\"focusInside\":true}"
+ },
+ {
+  "name": "mobile Escape closes and returns focus to trigger reka-left-ltr",
+  "ok": true,
+  "extra": "{\"dialog\":false,\"focusOnTrigger\":true}"
+ },
+ {
+  "name": "mobile tab reaches trigger reka-right-ltr",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "mobile sheet opens on logical right in ltr reka",
+  "ok": true,
+  "extra": "{\"x\":102,\"r\":390,\"focusInside\":true}"
+ },
+ {
+  "name": "mobile Escape closes and returns focus to trigger reka-right-ltr",
+  "ok": true,
+  "extra": "{\"dialog\":false,\"focusOnTrigger\":true}"
+ },
+ {
+  "name": "mobile tab reaches trigger reka-left-rtl",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "mobile sheet opens on logical left in rtl reka",
+  "ok": true,
+  "extra": "{\"x\":102,\"r\":390,\"focusInside\":true}"
+ },
+ {
+  "name": "mobile Escape closes and returns focus to trigger reka-left-rtl",
+  "ok": true,
+  "extra": "{\"dialog\":false,\"focusOnTrigger\":true}"
+ },
+ {
+  "name": "mobile tab reaches trigger reka-right-rtl",
+  "ok": true,
+  "extra": ""
+ },
+ {
+  "name": "mobile sheet opens on logical right in rtl reka",
+  "ok": true,
+  "extra": "{\"x\":0,\"r\":288,\"focusInside\":true}"
+ },
+ {
+  "name": "mobile Escape closes and returns focus to trigger reka-right-rtl",
+  "ok": true,
+  "extra": "{\"dialog\":false,\"focusOnTrigger\":true}"
+ }
+]

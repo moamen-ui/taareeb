@@ -1,0 +1,35 @@
+name: اقتراح مشروع للتعريب / Suggest a project
+description: مشروع مفتوح المصدر محتاج ترجمة عربية أو دعم RTL / An open source project that needs Arabic or RTL
+title: "[اقتراح] "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: رابط المشروع / Project link
+      placeholder: https://github.com/owner/name
+    validations:
+      required: true
+  - type: dropdown
+    id: need
+    attributes:
+      label: المطلوب / What is needed
+      multiple: true
+      options:
+        - ترجمة الواجهة / UI translation
+        - دعم RTL / RTL support
+        - خط عربي / Arabic font
+        - توثيق عربي / Arabic docs
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: ليه المشروع ده مهم؟ / Why this project?
+      description: عدد المستخدمين، حالة المشروع، هل في issue مفتوحة عن العربي / Users, activity, any open Arabic issue
+  - type: checkboxes
+    id: policy
+    attributes:
+      label: السياسة / Policy
+      options:
+        - label: قريت ملف المساهمة وسياسة الذكاء الاصطناعي في المشروع / I read the project's contributing file and AI policy

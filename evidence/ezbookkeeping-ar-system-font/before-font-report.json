@@ -1,0 +1,88 @@
+{
+  "before-ar-1280": {
+    "lang": "ar",
+    "dir": "rtl",
+    "bodyFontFamily": "\"Noto Sans Arabic\", Inter, sans-serif, -apple-system, blinkmacsystemfont, \"Segoe UI\", roboto, \"Helvetica Neue\", arial, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "letterSpacing": "normal",
+    "preferred": "'Noto Sans Arabic',",
+    "vfont": "'Noto Sans Arabic', Inter, sans-serif, -apple-system, blinkmacsystemfont, Segoe UI, roboto, Helvetica Neue, arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol",
+    "f7": "",
+    "titleText": "ezBookkeeping\nمرحبًا بك في ezBookkeeping\nيرجى تسجيل الدخول بحساب ezBookkeeping ا",
+    "titleFont": "\"Noto Sans Arabic\", Inter, sans-serif, -apple-system, blinkmacsystemfont, \"Segoe UI\", roboto, \"Helvetica Neue\", arial, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "platformFontsArabicText": [
+      {
+        "familyName": "Helvetica",
+        "postScriptName": "Helvetica",
+        "isCustomFont": false,
+        "glyphCount": 16
+      },
+      {
+        "familyName": "Noto Sans Arabic",
+        "postScriptName": "NotoSansArabic-Regular",
+        "isCustomFont": true,
+        "glyphCount": 15
+      }
+    ],
+    "platformFontsLatinText": [],
+    "fontFilesRequested": [
+      "http://127.0.0.1:41788/styles/fonts/noto-sans-arabic/noto-sans-arabic-arabic-wght-normal.woff2"
+    ]
+  },
+  "before-ar-390": {
+    "lang": "ar",
+    "dir": "rtl",
+    "bodyFontFamily": "\"Noto Sans Arabic\", Inter, sans-serif, -apple-system, blinkmacsystemfont, \"Segoe UI\", roboto, \"Helvetica Neue\", arial, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "letterSpacing": "normal",
+    "preferred": "'Noto Sans Arabic',",
+    "vfont": "'Noto Sans Arabic', Inter, sans-serif, -apple-system, blinkmacsystemfont, Segoe UI, roboto, Helvetica Neue, arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol",
+    "f7": "",
+    "titleText": "ezBookkeeping\nمرحبًا بك في ezBookkeeping\nيرجى تسجيل الدخول بحساب ezBookkeeping ا",
+    "titleFont": "\"Noto Sans Arabic\", Inter, sans-serif, -apple-system, blinkmacsystemfont, \"Segoe UI\", roboto, \"Helvetica Neue\", arial, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "platformFontsArabicText": [
+      {
+        "familyName": "Helvetica",
+        "postScriptName": "Helvetica",
+        "isCustomFont": false,
+        "glyphCount": 16
+      },
+      {
+        "familyName": "Noto Sans Arabic",
+        "postScriptName": "NotoSansArabic-Regular",
+        "isCustomFont": true,
+        "glyphCount": 15
+      }
+    ],
+    "platformFontsLatinText": [],
+    "fontFilesRequested": [
+      "http://127.0.0.1:41788/styles/fonts/noto-sans-arabic/noto-sans-arabic-arabic-wght-normal.woff2"
+    ]
+  },
+  "before-en-1280": {
+    "lang": "en",
+    "dir": "",
+    "bodyFontFamily": "Inter, sans-serif, -apple-system, blinkmacsystemfont, \"Segoe UI\", roboto, \"Helvetica Neue\", arial, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "letterSpacing": "normal",
+    "preferred": "",
+    "vfont": " Inter, sans-serif, -apple-system, blinkmacsystemfont, Segoe UI, roboto, Helvetica Neue, arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol",
+    "f7": "",
+    "titleText": "ezBookkeeping\nWelcome to ezBookkeeping\nPlease log in with your ezBookkeeping acc",
+    "titleFont": "Inter, sans-serif, -apple-system, blinkmacsystemfont, \"Segoe UI\", roboto, \"Helvetica Neue\", arial, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "platformFontsArabicText": null,
+    "platformFontsLatinText": [],
+    "fontFilesRequested": []
+  },
+  "before-en-390": {
+    "lang": "en",
+    "dir": "",
+    "bodyFontFamily": "Inter, sans-serif, -apple-system, blinkmacsystemfont, \"Segoe UI\", roboto, \"Helvetica Neue\", arial, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "letterSpacing": "normal",
+    "preferred": "",
+    "vfont": " Inter, sans-serif, -apple-system, blinkmacsystemfont, Segoe UI, roboto, Helvetica Neue, arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol",
+    "f7": "",
+    "titleText": "ezBookkeeping\nWelcome to ezBookkeeping\nPlease log in with your ezBookkeeping acc",
+    "titleFont": "Inter, sans-serif, -apple-system, blinkmacsystemfont, \"Segoe UI\", roboto, \"Helvetica Neue\", arial, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "platformFontsArabicText": null,
+    "platformFontsLatinText": [],
+    "fontFilesRequested": []
+  }
+}
