@@ -1187,5 +1187,10 @@
     "repo": "WhiteBr1ck/agy-powertools",
     "pr": 809,
     "what": "Arabic guide (docs/README_AR.md)"
+  },
+  {
+    "repo": "pgadmin-org/pgadmin4",
+    "pr": 11170,
+    "what": "Arabic UI translation"
   }
 ]
