@@ -1167,5 +1167,10 @@
     "repo": "VUILabsAI/Luna-Translator",
     "pr": 172,
     "what": "Arabic README (README.ar.md), Arabic CTA buttons and RTL-aware ranking badges"
+  },
+  {
+    "repo": "youzan/vant",
+    "pr": 14017,
+    "what": "Arabic README (README.ar-SA.md) + Arabic link in the language line"
   }
 ]
