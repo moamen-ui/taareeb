@@ -1192,5 +1192,10 @@
     "repo": "pgadmin-org/pgadmin4",
     "pr": 11170,
     "what": "Arabic UI translation"
+  },
+  {
+    "repo": "kunkundi/crossdesk",
+    "pr": 1250,
+    "what": "Arabic UI translation"
   }
 ]
