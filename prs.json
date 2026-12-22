@@ -1177,5 +1177,10 @@
     "repo": "agegr/pi-web",
     "pr": 2201,
     "what": "Arabic (ar) UI locale"
+  },
+  {
+    "repo": "ziishaned/learn-regex",
+    "pr": 282,
+    "what": "Arabic README (translations/README-ar.md)"
   }
 ]
