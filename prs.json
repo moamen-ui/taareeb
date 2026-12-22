@@ -1197,5 +1197,45 @@
     "repo": "kunkundi/crossdesk",
     "pr": 1250,
     "what": "Arabic UI translation"
+  },
+  {
+    "repo": "fishjar/kiss-translator",
+    "pr": 1606,
+    "what": "Arabic translation update (593 new strings)"
+  },
+  {
+    "repo": "CyberTimon/RapidRAW",
+    "pr": 2599,
+    "what": "Arabic translation update (443 new strings)"
+  },
+  {
+    "repo": "Wox-launcher/Wox",
+    "pr": 4888,
+    "what": "Arabic translation update (283 new strings)"
+  },
+  {
+    "repo": "massCodeIO/massCode",
+    "pr": 1056,
+    "what": "Arabic translation update (283 new strings)"
+  },
+  {
+    "repo": "keplergl/kepler.gl",
+    "pr": 4923,
+    "what": "Arabic translation update (66 new strings)"
+  },
+  {
+    "repo": "longbridge/gpui-kit",
+    "pr": 5058,
+    "what": "Arabic translation update (34 new strings)"
+  },
+  {
+    "repo": "2dust/v2rayN",
+    "pr": 10932,
+    "what": "Arabic translation update (30 new strings)"
+  },
+  {
+    "repo": "skylot/jadx",
+    "pr": 3189,
+    "what": "Arabic translation update (26 new strings)"
   }
 ]
