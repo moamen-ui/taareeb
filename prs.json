@@ -1157,5 +1157,10 @@
     "repo": "SuperClaude-Org/SuperClaude_Framework",
     "pr": 596,
     "what": "Arabic README (README-ar.md) + Arabic badge in the language bar of 4 READMEs"
+  },
+  {
+    "repo": "Leonxlnx/taste-skill",
+    "pr": 294,
+    "what": "Arabic README (README.ar.md) and language links"
   }
 ]
