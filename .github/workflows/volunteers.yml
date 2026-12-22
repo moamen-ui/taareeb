@@ -1,0 +1,49 @@
+# Keeps the volunteers section of the READMEs up to date (scripts/volunteers.py explains the rules).
+# It runs only on a schedule or by hand, never on code from a pull request, and issue text reaches
+# nothing but the Python script, which validates it.
+name: Volunteers
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Print what would change and change nothing
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: volunteers
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Tests
+        run: python3 -m unittest discover -s scripts -p "test_*.py"
+      - name: Sync
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: python3 scripts/volunteers.py sync
+      - name: Commit if something changed
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git add volunteers.json README.md README.en.md
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "Update the volunteers section"
+          git push

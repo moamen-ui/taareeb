@@ -3,6 +3,12 @@ description: مشروع مفتوح المصدر محتاج ترجمة عربية
 title: "[اقتراح] "
 labels: ["suggestion"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        هذا النموذج لاقتراح مشروع فقط. إن أردت أن تعرّب المشروع بنفسك فاستخدم [نموذج الحجز](https://github.com/moamen-ui/taareeb/issues/new?template=claim.yml).
+
+        This form only suggests a project. To work on a project yourself, use the [claim form](https://github.com/moamen-ui/taareeb/issues/new?template=claim.yml).
   - type: input
     id: repo
     attributes:

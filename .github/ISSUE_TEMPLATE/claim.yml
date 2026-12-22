@@ -1,0 +1,44 @@
+name: حجز مشروع للتعريب / Claim a project
+description: أعلن أنك ستعرّب مشروعًا حتى لا يعمل عليه اثنان / Say that you will work on a project, so two people do not work on the same one
+title: "حجز: "
+labels: ["claim"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        اكتب بعد «حجز:» في العنوان اسم المشروع بصيغة `owner/name`. بعد أن تفتح طلب الدمج (Pull Request) في المشروع نفسه **من هذا الحساب** يظهر الحساب تلقائيًا في [قسم المتطوعين](https://github.com/moamen-ui/taareeb#readme)، وعند دمج الطلب يُغلق هذا الحجز تلقائيًا.
+
+        In the title, write the project as `owner/name` after "حجز:". Once you open the pull request in that project **from this account**, the account is listed automatically in the [volunteers section](https://github.com/moamen-ui/taareeb/blob/main/README.en.md), and this claim is closed automatically when the pull request is merged.
+  - type: input
+    id: repo
+    attributes:
+      label: رابط المشروع / Project link
+      placeholder: https://github.com/owner/name
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: نوع العمل / Kind of work
+      multiple: true
+      options:
+        - ترجمة الواجهة / UI translation
+        - دعم RTL / RTL support
+        - خط عربي / Arabic font
+        - توثيق عربي / Arabic docs
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: الخطة باختصار / Short plan
+      description: ما الذي ستعمل عليه، وهل تواصلت مع مشرفي المشروع؟ / What you will work on, and whether you have contacted the maintainers
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: الظهور في قسم المتطوعين / Being listed as a volunteer
+      description: يُعرض اسم حساب GitHub وصورته فقط، مع رابط طلب الدمج وحالته / Only the GitHub account name and picture are shown, with the pull request link and its state
+      options:
+        - label: أوافق على ظهور اسم حسابي في GitHub وصورته في قسم المتطوعين / I agree that my GitHub account name and picture are shown in the volunteers section
+          required: true
+        - label: قرأت ملف المساهمة وسياسة الذكاء الاصطناعي في المشروع / I read the project's contributing file and AI policy

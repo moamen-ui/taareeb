@@ -36,6 +36,14 @@ Projects waiting for Arabic: [candidate projects](CANDIDATES.en.md). Claim one h
 5. **Screenshots** of our testing on every UI PR. RTL has to be seen.
 6. **A free Arabic font** (Noto Sans Arabic, SIL OFL) in its own commit that maintainers can drop.
 
+<!-- volunteers:begin -->
+## Volunteers
+
+Claim a project, open an Arabic pull request for it, and your account is listed here. This section is updated automatically every day.
+
+Want to be listed? [Claim a project](../../issues/new?template=claim.yml) from the [candidate projects](CANDIDATES.en.md), then open the pull request in that project from the same account.
+<!-- volunteers:end -->
+
 ## Support the project
 
 If you like the project, press **Star** at the top of this page. It is the simplest way to help, and it helps others find the project.

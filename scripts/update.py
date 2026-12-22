@@ -4,6 +4,7 @@
 Live PR state comes from the GitHub CLI (`gh`). Run: python3 scripts/update.py
 """
 import json, subprocess, pathlib
+import volunteers
 
 root = pathlib.Path(__file__).resolve().parent.parent
 prs = json.loads((root / "prs.json").read_text())
@@ -127,6 +128,9 @@ README_AR = """# تعريب
 5. **لقطات شاشة** لاختباراتنا في كل طلب يمسّ الواجهة، فاتجاه الكتابة لا بدّ أن يُرى.
 6. **خط عربي مجاني** (Noto Sans Arabic، برخصة SIL OFL) في إيداع (commit) منفصل يستطيع المشرف حذفه بسهولة.
 
+<!-- volunteers:begin -->
+<!-- volunteers:end -->
+
 ## ادعم المبادرة
 
 إن أعجبتك المبادرة فاضغط **Star** أعلى هذه الصفحة. هذا أبسط دعم، ويساعد غيرك على الوصول إلى المشروع.
@@ -176,6 +180,9 @@ Projects waiting for Arabic: [candidate projects](CANDIDATES.en.md). Claim one h
 5. **Screenshots** of our testing on every UI PR. RTL has to be seen.
 6. **A free Arabic font** (Noto Sans Arabic, SIL OFL) in its own commit that maintainers can drop.
 
+<!-- volunteers:begin -->
+<!-- volunteers:end -->
+
 ## Support the project
 
 If you like the project, press **Star** at the top of this page. It is the simplest way to help, and it helps others find the project.
@@ -189,6 +196,7 @@ Translations are prepared with AI tools and checked by independent reviews, but 
 
 (root / "LIST.md").write_text(LIST_AR)
 (root / "LIST.en.md").write_text(LIST_EN)
-(root / "README.md").write_text(README_AR)
-(root / "README.en.md").write_text(README_EN)
+# The volunteers section between the two markers comes from scripts/volunteers.py (offline, from its data files).
+(root / "README.md").write_text(volunteers.with_section(README_AR, True))
+(root / "README.en.md").write_text(volunteers.with_section(README_EN, False))
 print(f"{total} PRs, {merged} merged, {opened} open")

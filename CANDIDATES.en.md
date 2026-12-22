@@ -6,7 +6,7 @@ We checked these projects on **2026-12-19** (the last three rows on **2026-12-20
 
 ## Before you start
 
-1. **Claim the project here first, before you open any issue or PR in the project itself.** Check the [open claims](../../issues). If nobody has taken it, open an [issue here](../../issues/new?template=suggest-repo.yml) saying you are working on it, so two people do not work on the same one.
+1. **Claim the project here first, before you open any issue or PR in the project itself.** Check the [open claims](../../issues). If nobody has taken it, claim it with the [claim form](../../issues/new?template=claim.yml), so two people do not work on the same one. Once you open the pull request from the same account, the account is listed automatically in the [volunteers section](README.en.md#volunteers).
 2. Read the project's policy yourself: CONTRIBUTING, AGENTS.md, the PR template and any AI rule. Our check was automated and things may have changed since the date above.
 3. Use the [ready-made prompt](PROMPT.md) and the [style guide](STYLE-GUIDE.md).
 
