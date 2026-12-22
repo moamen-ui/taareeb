@@ -1162,5 +1162,10 @@
     "repo": "Leonxlnx/taste-skill",
     "pr": 294,
     "what": "Arabic README (README.ar.md) and language links"
+  },
+  {
+    "repo": "VUILabsAI/Luna-Translator",
+    "pr": 172,
+    "what": "Arabic README (README.ar.md), Arabic CTA buttons and RTL-aware ranking badges"
   }
 ]
