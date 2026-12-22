@@ -1182,5 +1182,10 @@
     "repo": "ziishaned/learn-regex",
     "pr": 282,
     "what": "Arabic README (translations/README-ar.md)"
+  },
+  {
+    "repo": "WhiteBr1ck/agy-powertools",
+    "pr": 809,
+    "what": "Arabic guide (docs/README_AR.md)"
   }
 ]
