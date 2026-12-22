@@ -6,7 +6,7 @@
 
 ## قبل أن تبدأ
 
-1. افتح [issue هنا](../../issues/new?template=suggest-repo.yml) تقول فيه إنك ستعمل على مشروع معيّن، حتى لا يعمل اثنان على مشروع واحد.
+1. **احجز المشروع هنا أولًا، قبل أن تفتح أي issue أو PR في المشروع نفسه.** راجع [الحجوزات المفتوحة](../../issues)، فإن لم يحجزه أحد فافتح [issue هنا](../../issues/new?template=suggest-repo.yml) تقول فيه إنك ستعمل عليه، حتى لا يعمل اثنان على مشروع واحد.
 2. اقرأ سياسة المشروع بنفسك: CONTRIBUTING، وAGENTS.md، وقالب الـPR، وأي شرط خاص بالذكاء الاصطناعي. الفحص الذي أجريناه آلي، وقد تتغير الأمور بعد التاريخ أعلاه.
 3. استخدم [المُوجِّه الجاهز](PROMPT.md) و[دليل الأسلوب](STYLE-GUIDE.md).
 
@@ -20,7 +20,6 @@
 | [trueforge](https://github.com/truefoundry/trueforge) | 7,345 | README / docs | MIT، نشط جدًا؛ لا توجد ملفات ترجمة، ومعظم الـPRs المدموجة تبدو من فريق الشركة نفسه: افتح issue قصيرة أولًا واقرأ CONTRIBUTING وAGENTS.md (فُحص 2026-12-19) |
 | [erxes](https://github.com/erxes/erxes) | 4,117 | ترجمة واجهة | طلب عربي قديم أُغلق عام 2022: اقرأ سببه أولًا |
 | [bbs-go](https://github.com/mlogclub/bbs-go) | 3,514 | ترجمة واجهة | افتح issue أولًا للتغييرات الكبيرة |
-| [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 3,373 | ترجمة الواجهة (`crates/app-base/locales`، 15 لغة بلا عربية؛ نحو 2,760 سطرًا في `en.yml`) | MIT، نشط جدًا، دُمج 21 من آخر 28 PR خارجي؛ الذكاء الاصطناعي مرحّب به لكن يجب ذكر الموديل ومراجعتين مستقلتين؛ توجد مشكلة RTL مفتوحة #295؛ اقرأ قسم Translations في CONTRIBUTING (فُحص 2026-12-19) |
 | [open-ontologies](https://github.com/fabio-rovai/open-ontologies) | 3,347 | README / docs | MIT، نشط جدًا (آخر push 2026-12-20)، دُمج 21 من 23 PR خارجي؛ يوجد README.ko.md وREADME.zh-CN.md ولا يوجد عربي؛ المحتوى تقني (أنطولوجيات وOWL وMCP): أبقِ الكود وأسماء الأدوات بالإنجليزية (فُحص 2026-12-21) |
 | [core](https://github.com/module-federation/core) | 2,698 | توثيق (حوالي 180 صفحة، Rspress) | فتحنا [issue](https://github.com/module-federation/core/issues/5400) لاقتراح العربية: اسأل هناك أولًا. ترجمة ألمانية مفتوحة من غيرنا |
 | [headereditor](https://github.com/firefoxbar/headereditor) | 1,349 | ترجمة واجهة |  |

@@ -6,7 +6,7 @@ We checked these projects on **2026-12-19** (the last three rows on **2026-12-20
 
 ## Before you start
 
-1. Open an [issue here](../../issues/new?template=suggest-repo.yml) saying which project you are taking, so two people do not work on the same one.
+1. **Claim the project here first, before you open any issue or PR in the project itself.** Check the [open claims](../../issues). If nobody has taken it, open an [issue here](../../issues/new?template=suggest-repo.yml) saying you are working on it, so two people do not work on the same one.
 2. Read the project's policy yourself: CONTRIBUTING, AGENTS.md, the PR template and any AI rule. Our check was automated and things may have changed since the date above.
 3. Use the [ready-made prompt](PROMPT.md) and the [style guide](STYLE-GUIDE.md).
 
@@ -20,7 +20,6 @@ We checked these projects on **2026-12-19** (the last three rows on **2026-12-20
 | [trueforge](https://github.com/truefoundry/trueforge) | 7,345 | README / docs | MIT, very active; no translation files in the repo and most merged PRs look like the company's own team: open a short issue first and read CONTRIBUTING and AGENTS.md (checked 2026-12-19) |
 | [erxes](https://github.com/erxes/erxes) | 4,117 | UI translation | an old Arabic request was closed in 2022: read it first |
 | [bbs-go](https://github.com/mlogclub/bbs-go) | 3,514 | UI translation | open an issue first for larger changes |
-| [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 3,373 | UI translation (`crates/app-base/locales`, 15 languages, no Arabic; about 2,760 lines in `en.yml`) | MIT, very active, 21 of the last 28 outsider PRs merged; AI help is welcome but the PR must name the model and show two independent reviews; open RTL issue #295; read the Translations section of CONTRIBUTING (checked 2026-12-19) |
 | [open-ontologies](https://github.com/fabio-rovai/open-ontologies) | 3,347 | README / docs | MIT, very active (pushed 2026-12-20), outsiders merged 21 of 23; README.ko.md and README.zh-CN.md exist, no Arabic; README is technical (ontologies, OWL, MCP): keep code and tool names in English (checked 2026-12-21) |
 | [core](https://github.com/module-federation/core) | 2,698 | Docs (about 180 pages, Rspress) | We opened a [proposal issue](https://github.com/module-federation/core/issues/5400): ask there first. A German translation is open from someone else |
 | [headereditor](https://github.com/firefoxbar/headereditor) | 1,349 | UI translation |  |
