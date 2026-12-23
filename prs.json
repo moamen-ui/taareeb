@@ -1237,5 +1237,10 @@
     "repo": "skylot/jadx",
     "pr": 3189,
     "what": "Arabic translation update (26 new strings)"
+  },
+  {
+    "repo": "danieldaeschle/rusty-teams",
+    "pr": 1473,
+    "what": "Arabic wording fixes (4 strings)"
   }
 ]
