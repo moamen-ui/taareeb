@@ -1242,5 +1242,10 @@
     "repo": "danieldaeschle/rusty-teams",
     "pr": 1473,
     "what": "Arabic wording fixes (4 strings)"
-  }
+  },
+ {
+  "repo": "storytold/craft-libs",
+  "pr": 10996,
+  "what": "Tool rail column no longer cut in Arabic and Urdu (PhotoCraft toolbar)"
+ }
 ]
