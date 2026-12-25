@@ -1243,9 +1243,14 @@
     "pr": 1473,
     "what": "Arabic wording fixes (4 strings)"
   },
- {
-  "repo": "storytold/craft-libs",
-  "pr": 10996,
-  "what": "Tool rail column no longer cut in Arabic and Urdu (PhotoCraft toolbar)"
- }
+  {
+    "repo": "storytold/craft-libs",
+    "pr": 10996,
+    "what": "Tool rail column no longer cut in Arabic and Urdu (PhotoCraft toolbar)"
+  },
+  {
+    "repo": "GopeedLab/gopeed",
+    "pr": 1865,
+    "what": "Arabic UI strings: missing keys added and wrong translations corrected"
+  }
 ]
