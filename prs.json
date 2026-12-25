@@ -1246,11 +1246,17 @@
   {
     "repo": "storytold/craft-libs",
     "pr": 10996,
-    "what": "Tool rail column no longer cut in Arabic and Urdu (PhotoCraft toolbar)"
+    "what": "Tool rail column no longer cut in Arabic and Urdu (PhotoCraft toolbar)",
+    "kind": "rtl"
   },
   {
     "repo": "GopeedLab/gopeed",
     "pr": 1865,
     "what": "Arabic UI strings: missing keys added and wrong translations corrected"
+  },
+  {
+    "repo": "ieasybooks/tashkeel-kitab",
+    "pr": 2,
+    "what": "README.ar.md (Arabic README)"
   }
 ]
