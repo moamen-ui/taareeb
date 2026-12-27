@@ -1263,5 +1263,70 @@
     "repo": "MCSManager/MCSManager",
     "pr": 2484,
     "what": "Arabic README"
+  },
+  {
+    "repo": "0xJacky/nginx-ui",
+    "pr": 2342,
+    "what": "Arabic README"
+  },
+  {
+    "repo": "ZSeven-W/op-studio",
+    "pr": 418,
+    "what": "Arabic README"
+  },
+  {
+    "repo": "major/MySQLTuner-perl",
+    "pr": 1075,
+    "what": "Arabic README"
+  },
+  {
+    "repo": "tianma-if/edgeever",
+    "pr": 1290,
+    "what": "Arabic README"
+  },
+  {
+    "repo": "Brandawg93/PeaNUT",
+    "pr": 517,
+    "what": "Arabic UI with right-to-left layout"
+  },
+  {
+    "repo": "geek-fun/dockit",
+    "pr": 600,
+    "what": "Arabic README"
+  },
+  {
+    "repo": "rullerzhou-afk/clawd-on-desk",
+    "pr": 1547,
+    "what": "Arabic README"
+  },
+  {
+    "repo": "Smaug6739/Alexandrie",
+    "pr": 847,
+    "what": "Arabic UI with right-to-left layout"
+  },
+  {
+    "repo": "rclone/rclone-ui",
+    "pr": 298,
+    "what": "Arabic README"
+  },
+  {
+    "repo": "Goblinmine/homelab-diagram",
+    "pr": 82,
+    "what": "Arabic README"
+  },
+  {
+    "repo": "AnalyseDeCircuit/oxideterm",
+    "pr": 1037,
+    "what": "Arabic README"
+  },
+  {
+    "repo": "jazzenchen/agent-hud-open",
+    "pr": 372,
+    "what": "Arabic README"
+  },
+  {
+    "repo": "hehehai/VoxtMini",
+    "pr": 179,
+    "what": "Arabic README"
   }
 ]
