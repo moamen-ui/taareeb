@@ -1373,5 +1373,10 @@
     "repo": "timoncool/dub-studio",
     "pr": 90,
     "what": "Arabic UI"
+  },
+  {
+    "repo": "angular/angular",
+    "pr": 72750,
+    "what": "Arabic docs link"
   }
 ]

@@ -21,13 +21,6 @@ The full list of projects and the statistics are on one page: [the list](LIST.en
 
 Projects waiting for Arabic: [candidate projects](CANDIDATES.en.md). Claim one here before you start.
 
-## Documentation sites in Arabic
-
-Unofficial translations in the original sites' design, right to left, prepared with AI tools:
-
-- **React:** [site](https://moamen-ui.github.io/react-ar/) · [repository](https://github.com/moamen-ui/react-ar)
-- **Angular:** [site](https://moamen-ui.github.io/angular-ar/) · [repository](https://github.com/moamen-ui/angular-ar)
-
 ## How to take part
 
 - Try the [ready-made prompt](PROMPT.md): it makes your AI assistant read the project's policy first, decide whether a contribution is welcome, and then prepare the PR the way we do.
@@ -42,7 +35,6 @@ Unofficial translations in the original sites' design, right to left, prepared w
 4. **RTL with CSS logical properties** (`margin-inline-start`, not `margin-left`), not a separate RTL stylesheet.
 5. **Screenshots** of our testing on every UI PR. RTL has to be seen.
 6. **A free Arabic font** (Noto Sans Arabic, SIL OFL) in its own commit that maintainers can drop.
-7. **The Thmanyah typeface** by [Thmanyah](https://font.thmanyah.com/) is our preferred font where external fonts are allowed, used under [its license](https://font.thmanyah.com/licenses).
 
 <!-- volunteers:begin -->
 ## Volunteers
