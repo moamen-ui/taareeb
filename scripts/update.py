@@ -113,6 +113,13 @@ README_AR = """# تعريب
 
 مشاريع تنتظر من يعرّبها: [المشاريع المرشحة](CANDIDATES.md). احجز المشروع هنا قبل أن تبدأ.
 
+## مواقع توثيق بالعربية
+
+ترجمات غير رسمية، بتصميم المواقع الأصلية واتجاه من اليمين إلى اليسار، أُنجزت بمساعدة أدوات الذكاء الاصطناعي:
+
+- **React:** [الموقع](https://moamen-ui.github.io/react-ar/) · [المستودع](https://github.com/moamen-ui/react-ar)
+- **Angular:** [الموقع](https://moamen-ui.github.io/angular-ar/) · [المستودع](https://github.com/moamen-ui/angular-ar)
+
 ## كيف تشارك
 
 - جرّب [المُوجِّه الجاهز (Prompt)](PROMPT.md): يجعل مساعد الذكاء الاصطناعي لديك يقرأ سياسة المشروع أولًا، ويقرّر هل تُقبل المساهمة، ثم يُعِدّ طلب الدمج بالطريقة التي نعمل بها.
@@ -127,6 +134,7 @@ README_AR = """# تعريب
 4. **دعم RTL بخصائص CSS المنطقية** (`margin-inline-start` بدل `margin-left`) لا بملف أنماط منفصل.
 5. **لقطات شاشة** لاختباراتنا في كل طلب يمسّ الواجهة، فاتجاه الكتابة لا بدّ أن يُرى.
 6. **خط عربي مجاني** (Noto Sans Arabic، برخصة SIL OFL) في إيداع (commit) منفصل يستطيع المشرف حذفه بسهولة.
+7. **خط ثمانية** من [شركة ثمانية](https://font.thmanyah.com/) هو خطنا المفضّل حين يُسمح باستخدام خطوط خارجية، مع الالتزام [بترخيصه](https://font.thmanyah.com/licenses).
 
 <!-- volunteers:begin -->
 <!-- volunteers:end -->
@@ -165,6 +173,13 @@ The full list of projects and the statistics are on one page: [the list](LIST.en
 
 Projects waiting for Arabic: [candidate projects](CANDIDATES.en.md). Claim one here before you start.
 
+## Documentation sites in Arabic
+
+Unofficial translations in the original sites' design, right to left, prepared with AI tools:
+
+- **React:** [site](https://moamen-ui.github.io/react-ar/) · [repository](https://github.com/moamen-ui/react-ar)
+- **Angular:** [site](https://moamen-ui.github.io/angular-ar/) · [repository](https://github.com/moamen-ui/angular-ar)
+
 ## How to take part
 
 - Try the [ready-made prompt](PROMPT.md): it makes your AI assistant read the project's policy first, decide whether a contribution is welcome, and then prepare the PR the way we do.
@@ -179,6 +194,7 @@ Projects waiting for Arabic: [candidate projects](CANDIDATES.en.md). Claim one h
 4. **RTL with CSS logical properties** (`margin-inline-start`, not `margin-left`), not a separate RTL stylesheet.
 5. **Screenshots** of our testing on every UI PR. RTL has to be seen.
 6. **A free Arabic font** (Noto Sans Arabic, SIL OFL) in its own commit that maintainers can drop.
+7. **The Thmanyah typeface** by [Thmanyah](https://font.thmanyah.com/) is our preferred font where external fonts are allowed, used under [its license](https://font.thmanyah.com/licenses).
 
 <!-- volunteers:begin -->
 <!-- volunteers:end -->
