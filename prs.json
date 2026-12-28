@@ -1338,5 +1338,10 @@
     "repo": "HKUDS/Game-Anything",
     "pr": 113,
     "what": "Arabic README"
+  },
+  {
+    "repo": "rclone/rclone-ui",
+    "pr": 305,
+    "what": "Arabic app translation and RTL"
   }
 ]
