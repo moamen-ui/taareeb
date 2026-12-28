@@ -1368,5 +1368,10 @@
     "repo": "RayLabsHQ/gitea-mirror",
     "pr": 882,
     "what": "Arabic UI"
+  },
+  {
+    "repo": "timoncool/dub-studio",
+    "pr": 90,
+    "what": "Arabic UI"
   }
 ]
