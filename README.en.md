@@ -35,6 +35,7 @@ Projects waiting for Arabic: [candidate projects](CANDIDATES.en.md). Claim one h
 4. **RTL with CSS logical properties** (`margin-inline-start`, not `margin-left`), not a separate RTL stylesheet.
 5. **Screenshots** of our testing on every UI PR. RTL has to be seen.
 6. **A free Arabic font** (Noto Sans Arabic, SIL OFL) in its own commit that maintainers can drop.
+7. **The Thmanyah typeface** by [Thmanyah](https://font.thmanyah.com/) is our preferred font where external fonts are allowed, used under [its license](https://font.thmanyah.com/licenses).
 
 <!-- volunteers:begin -->
 ## Volunteers
