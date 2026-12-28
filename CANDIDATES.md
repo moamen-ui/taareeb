@@ -32,3 +32,4 @@
 | [invoice-as-a-service](https://github.com/samber/invoice-as-a-service) | 217 | ترجمة واجهة |  |
 | [i18next-gitbook](https://github.com/i18next/i18next-gitbook) | 170 | README / توثيق |  |
 | [WebHand](https://github.com/MMF/WebHand) | 1 | ترجمة واجهة (لم نتأكد بعد من غياب العربية) | عمره 3 أيام ولا يحمل ترخيصًا (2026-12-18): اسأل صاحبه عن الترخيص قبل أي طلب |
+| [PI-Desktop](https://github.com/vastsa/PI-Desktop) | 8,778 | ترجمة واجهة (31 ملف في مجلدات locales) | LGPL-3.0، نشط جدًا (آخر push 2026-12-28)؛ لا توجد عربية؛ 9 من آخر 20 PR مدموجًا من خارج الفريق؛ CONTRIBUTING يقبل المساهمات من الإنسان والذكاء الاصطناعي ولا يحظرها؛ تحقّق من الصيغة قبل فتح PR |
