@@ -32,3 +32,4 @@ We checked these projects between **2026-12-19** and **2026-12-27** (rows added 
 | [invoice-as-a-service](https://github.com/samber/invoice-as-a-service) | 217 | UI translation |  |
 | [i18next-gitbook](https://github.com/i18next/i18next-gitbook) | 170 | README / docs |  |
 | [WebHand](https://github.com/MMF/WebHand) | 1 | UI translation (not yet confirmed to lack Arabic) | 3 days old and no license (2026-12-18): ask the owner about a license before any PR |
+| [PI-Desktop](https://github.com/vastsa/PI-Desktop) | 8,778 | UI translation (31 files in locales folders) | LGPL-3.0, very active (last push 2026-12-28); no Arabic; 9 of the last 20 merged PRs came from outside the core team; CONTRIBUTING accepts human and AI contributions and bans neither; check the format before opening a PR |
