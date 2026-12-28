@@ -1348,5 +1348,20 @@
     "repo": "mlogclub/bbs-go",
     "pr": 325,
     "what": "Arabic UI and backend locale (ar-EG)"
+  },
+  {
+    "repo": "t8y2/dbx",
+    "pr": 18098,
+    "what": "Arabic README"
+  },
+  {
+    "repo": "Augani/openreel-video",
+    "pr": 214,
+    "what": "Arabic README"
+  },
+  {
+    "repo": "tiann/KernelSU",
+    "pr": 4144,
+    "what": "Arabic README"
   }
 ]
