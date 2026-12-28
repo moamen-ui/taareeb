@@ -22,7 +22,6 @@
 | [erxes](https://github.com/erxes/erxes) | 4,117 | ترجمة واجهة | طلب عربي قديم أُغلق عام 2022: اقرأ سببه أولًا |
 | [bambuddy](https://github.com/maziggy/bambuddy) | 3,631 | ترجمة واجهة (`frontend/src/i18n/locales`) | AGPL-3.0، نشط جدًا؛ تُدمج فيه تصحيحات ترجمة من خارج الفريق باستمرار (#4115 و#4016)؛ اتفق مع المشرف أولًا كما يطلب الـCONTRIBUTING؛ يجب ترجمة كل المفاتيح، ويفحصها `npm run check:i18n` (فُحص 2026-12-27) |
 | [core](https://github.com/module-federation/core) | 2,698 | توثيق (حوالي 180 صفحة، Rspress) | فتحنا [issue](https://github.com/module-federation/core/issues/5400) لاقتراح العربية: اسأل هناك أولًا. ترجمة ألمانية مفتوحة من غيرنا |
-| [gitea-mirror](https://github.com/RayLabsHQ/gitea-mirror) | 1,617 | ترجمة واجهة (`src/i18n/messages`) | AGPL-3.0، نشط جدًا؛ 1,806 نصوص؛ اتبع `docs/TRANSLATIONS.md`، وافتح issue أولًا للعمل الكبير؛ يمنع AGENTS.md روابط جلسات الذكاء الاصطناعي وتوقيعاته (فُحص 2026-12-27) |
 | [ztnet](https://github.com/sinamics/ztnet) | 1,314 | ترجمة واجهة (`src/locales`) | GPL-3.0، نشط جدًا؛ ملف واحد فيه 1,009 نصوص؛ اكتب وصف الـPR بنفسك باختصار، فالمشروع يرفض الملخصات المولّدة (فُحص 2026-12-27) |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | 1,300 | README / docs | MIT، نشط جدًا، دُمج 39 من آخر 40 PR من خارج الفريق، ولا يوجد CLA؛ لا توجد ترجمات بعد وREADME يتغير كثيرًا فليكن الملف العربي صغيرًا؛ اقرأ CONTRIBUTING أولًا (فُحص 2026-12-19) |
 | [dub-studio](https://github.com/timoncool/dub-studio) | 347 | ترجمة واجهة |  |
