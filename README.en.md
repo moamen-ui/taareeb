@@ -21,6 +21,12 @@ The full list of projects and the statistics are on one page: [the list](LIST.en
 
 Projects waiting for Arabic: [candidate projects](CANDIDATES.en.md). Claim one here before you start.
 
+## Documentation sites in Arabic
+
+Unofficial translations in the original sites' design, right to left, prepared with AI tools:
+
+- **React:** [site](https://moamen-ui.github.io/react-ar/) · [repository](https://github.com/moamen-ui/react-ar)
+
 ## How to take part
 
 - Try the [ready-made prompt](PROMPT.md): it makes your AI assistant read the project's policy first, decide whether a contribution is welcome, and then prepare the PR the way we do.
