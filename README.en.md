@@ -44,6 +44,7 @@ Claim a project, open an Arabic pull request for it, and your account is listed 
 | Volunteer | Project | Contribution |
 |---|---|---|
 | <img src="https://github.com/veyrion-dev.png?size=64" width="32" height="32" alt=""> [veyrion-dev](https://github.com/veyrion-dev) | [Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | [#784](https://github.com/thedaviddias/Front-End-Checklist/pull/784) · Open |
+| <img src="https://github.com/Ruqaya001.png?size=64" width="32" height="32" alt=""> [Ruqaya001](https://github.com/Ruqaya001) | [Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | [#784](https://github.com/thedaviddias/Front-End-Checklist/pull/784) · Reviewed the Arabic text |
 
 Want to be listed? [Claim a project](../../issues/new?template=claim.yml) from the [candidate projects](CANDIDATES.en.md), then open the pull request in that project from the same account.
 <!-- volunteers:end -->
