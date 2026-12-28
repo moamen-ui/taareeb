@@ -25,8 +25,6 @@
 | [ztnet](https://github.com/sinamics/ztnet) | 1,314 | ترجمة واجهة (`src/locales`) | GPL-3.0، نشط جدًا؛ ملف واحد فيه 1,009 نصوص؛ اكتب وصف الـPR بنفسك باختصار، فالمشروع يرفض الملخصات المولّدة (فُحص 2026-12-27) |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | 1,300 | README / docs | MIT، نشط جدًا، دُمج 39 من آخر 40 PR من خارج الفريق، ولا يوجد CLA؛ لا توجد ترجمات بعد وREADME يتغير كثيرًا فليكن الملف العربي صغيرًا؛ اقرأ CONTRIBUTING أولًا (فُحص 2026-12-19) |
 | [dub-studio](https://github.com/timoncool/dub-studio) | 347 | ترجمة واجهة |  |
-| [commerce](https://github.com/craftcms/commerce) | 242 | ترجمة واجهة |  |
-| [invoice-as-a-service](https://github.com/samber/invoice-as-a-service) | 217 | ترجمة واجهة |  |
 | [i18next-gitbook](https://github.com/i18next/i18next-gitbook) | 170 | README / توثيق |  |
 | [WebHand](https://github.com/MMF/WebHand) | 1 | ترجمة واجهة (لم نتأكد بعد من غياب العربية) | عمره 3 أيام ولا يحمل ترخيصًا (2026-12-18): اسأل صاحبه عن الترخيص قبل أي طلب |
-| [PI-Desktop](https://github.com/vastsa/PI-Desktop) | 8,778 | ترجمة واجهة (31 ملف في مجلدات locales) | LGPL-3.0، نشط جدًا (آخر push 2026-12-28)؛ لا توجد عربية؛ 9 من آخر 20 PR مدموجًا من خارج الفريق؛ CONTRIBUTING يقبل المساهمات من الإنسان والذكاء الاصطناعي ولا يحظرها؛ تحقّق من الصيغة قبل فتح PR |
+| [PI-Desktop](https://github.com/vastsa/PI-Desktop) | 8,778 | ترجمة واجهة (31 ملف في مجلدات locales) | LGPL-3.0، نشط جدًا (آخر push 2026-12-28)؛ لا توجد عربية؛ 9 من آخر 20 PR مدموجًا من خارج الفريق؛ CONTRIBUTING يقبل المساهمات من الإنسان والذكاء الاصطناعي ولا يحظرها؛ تحقّق من الصيغة قبل فتح PR؛ حوالي 3,500 نص، واللغة الجديدة تحتاج أيضًا فهرس changelog وملف ADR (فُحص 2026-12-28) |

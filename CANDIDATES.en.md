@@ -25,8 +25,6 @@ We checked these projects between **2026-12-19** and **2026-12-27** (rows added 
 | [ztnet](https://github.com/sinamics/ztnet) | 1,314 | UI translation (`src/locales`) | GPL-3.0, very active; one file with 1,009 strings; write a short PR description yourself, the project does not want generated summaries (checked 2026-12-27) |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | 1,300 | README / docs | MIT, very active, outsiders merged 39 of the last 40 PRs, no CLA found; no translations yet and its README changes often, so keep the Arabic README small; read CONTRIBUTING first (checked 2026-12-19) |
 | [dub-studio](https://github.com/timoncool/dub-studio) | 347 | UI translation |  |
-| [commerce](https://github.com/craftcms/commerce) | 242 | UI translation |  |
-| [invoice-as-a-service](https://github.com/samber/invoice-as-a-service) | 217 | UI translation |  |
 | [i18next-gitbook](https://github.com/i18next/i18next-gitbook) | 170 | README / docs |  |
 | [WebHand](https://github.com/MMF/WebHand) | 1 | UI translation (not yet confirmed to lack Arabic) | 3 days old and no license (2026-12-18): ask the owner about a license before any PR |
-| [PI-Desktop](https://github.com/vastsa/PI-Desktop) | 8,778 | UI translation (31 files in locales folders) | LGPL-3.0, very active (last push 2026-12-28); no Arabic; 9 of the last 20 merged PRs came from outside the core team; CONTRIBUTING accepts human and AI contributions and bans neither; check the format before opening a PR |
+| [PI-Desktop](https://github.com/vastsa/PI-Desktop) | 8,778 | UI translation (31 files in locales folders) | LGPL-3.0, very active (last push 2026-12-28); no Arabic; 9 of the last 20 merged PRs came from outside the core team; CONTRIBUTING accepts human and AI contributions and bans neither; check the format before opening a PR; about 3,500 texts, and a new language also needs a changelog catalog and an ADR (checked 2026-12-28) |
