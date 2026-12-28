@@ -1343,5 +1343,10 @@
     "repo": "rclone/rclone-ui",
     "pr": 305,
     "what": "Arabic app translation and RTL"
+  },
+  {
+    "repo": "mlogclub/bbs-go",
+    "pr": 325,
+    "what": "Arabic UI and backend locale (ar-EG)"
   }
 ]
