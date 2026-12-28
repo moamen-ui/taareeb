@@ -44,7 +44,7 @@
 | المتطوع | المشروع | المساهمة |
 |---|---|---|
 | <img src="https://github.com/veyrion-dev.png?size=64" width="32" height="32" alt=""> [veyrion-dev](https://github.com/veyrion-dev) | [Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | [#784](https://github.com/thedaviddias/Front-End-Checklist/pull/784) · مفتوح |
-| <img src="https://github.com/Ruqaya001.png?size=64" width="32" height="32" alt=""> [Ruqaya001](https://github.com/Ruqaya001) | [Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | [#784](https://github.com/thedaviddias/Front-End-Checklist/pull/784) · راجعت النص العربي |
+| <img src="https://github.com/Ruqaya001.png?size=64" width="32" height="32" alt=""> [Ruqaya001](https://github.com/Ruqaya001) | [Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | [#784](https://github.com/thedaviddias/Front-End-Checklist/pull/784) · مراجعة النص العربي |
 
 تريد أن يظهر حسابك هنا؟ [احجز مشروعًا](../../issues/new?template=claim.yml) من [المشاريع المرشحة](CANDIDATES.md)، ثم افتح طلب الدمج في المشروع نفسه من الحساب ذاته.
 <!-- volunteers:end -->
