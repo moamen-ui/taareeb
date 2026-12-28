@@ -26,6 +26,7 @@
 ترجمات غير رسمية، بتصميم المواقع الأصلية واتجاه من اليمين إلى اليسار، أُنجزت بمساعدة أدوات الذكاء الاصطناعي:
 
 - **React:** [الموقع](https://moamen-ui.github.io/react-ar/) · [المستودع](https://github.com/moamen-ui/react-ar)
+- **Angular:** [الموقع](https://moamen-ui.github.io/angular-ar/) · [المستودع](https://github.com/moamen-ui/angular-ar)
 
 ## كيف تشارك
 

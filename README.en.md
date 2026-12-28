@@ -26,6 +26,7 @@ Projects waiting for Arabic: [candidate projects](CANDIDATES.en.md). Claim one h
 Unofficial translations in the original sites' design, right to left, prepared with AI tools:
 
 - **React:** [site](https://moamen-ui.github.io/react-ar/) · [repository](https://github.com/moamen-ui/react-ar)
+- **Angular:** [site](https://moamen-ui.github.io/angular-ar/) · [repository](https://github.com/moamen-ui/angular-ar)
 
 ## How to take part
 
