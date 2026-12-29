@@ -118,7 +118,7 @@ README_AR = """# تعريب
 ترجمات غير رسمية، بتصميم المواقع الأصلية واتجاه من اليمين إلى اليسار، أُنجزت بمساعدة أدوات الذكاء الاصطناعي:
 
 - **React:** [الموقع](https://moamen-ui.github.io/react-ar/) · [المستودع](https://github.com/moamen-ui/react-ar)
-- **Angular:** [الموقع](https://moamen-ui.github.io/angular-ar/) · [المستودع](https://github.com/moamen-ui/angular-ar)
+- **Angular:** [الموقع](https://moamen-ui.github.io/angular-ar/) · [المستودع](https://github.com/moamen-ui/angular-ar) (مُدرج في «ترجمات المجتمع» على [angular.dev](https://angular.dev/))
 - **Next.js:** [الموقع](https://moamen-ui.github.io/nextjs-ar/) · [المستودع](https://github.com/moamen-ui/nextjs-ar) (بتصميم خاص بنا)
 
 ## كيف تشارك
@@ -179,7 +179,7 @@ Projects waiting for Arabic: [candidate projects](CANDIDATES.en.md). Claim one h
 Unofficial translations in the original sites' design, right to left, prepared with AI tools:
 
 - **React:** [site](https://moamen-ui.github.io/react-ar/) · [repository](https://github.com/moamen-ui/react-ar)
-- **Angular:** [site](https://moamen-ui.github.io/angular-ar/) · [repository](https://github.com/moamen-ui/angular-ar)
+- **Angular:** [site](https://moamen-ui.github.io/angular-ar/) · [repository](https://github.com/moamen-ui/angular-ar) (listed under “Community translations” on [angular.dev](https://angular.dev/))
 - **Next.js:** [site](https://moamen-ui.github.io/nextjs-ar/) · [repository](https://github.com/moamen-ui/nextjs-ar) (our own design)
 
 ## How to take part
