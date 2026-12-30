@@ -30,6 +30,7 @@
 - **Next.js:** [الموقع](https://moamen-ui.github.io/nextjs-ar/) · [المستودع](https://github.com/moamen-ui/nextjs-ar) (بتصميم خاص بنا)
 - **NgRx:** [الموقع](https://moamen-ui.github.io/ngrx-ar/) · [المستودع](https://github.com/moamen-ui/ngrx-ar)
 - **Vite:** [الموقع](https://moamen-ui.github.io/vite-ar/) · [المستودع](https://github.com/moamen-ui/vite-ar)
+- **Svelte:** [الموقع](https://moamen-ui.github.io/svelte-ar/) · [المستودع](https://github.com/moamen-ui/svelte-ar)
 
 ## كيف تشارك
 
