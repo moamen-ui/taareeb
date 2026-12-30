@@ -1383,5 +1383,10 @@
     "repo": "angular/angular",
     "pr": 72750,
     "what": "Arabic docs link"
+  },
+  {
+    "repo": "Ruchin-Audichya/velo",
+    "pr": 170,
+    "what": "Complete and review the Arabic translation (all 1,494 strings)"
   }
 ]
