@@ -29,6 +29,7 @@
 - **Angular:** [الموقع](https://moamen-ui.github.io/angular-ar/) · [المستودع](https://github.com/moamen-ui/angular-ar) (مُدرج في «ترجمات المجتمع» على [angular.dev](https://angular.dev/))
 - **Next.js:** [الموقع](https://moamen-ui.github.io/nextjs-ar/) · [المستودع](https://github.com/moamen-ui/nextjs-ar) (بتصميم خاص بنا)
 - **NgRx:** [الموقع](https://moamen-ui.github.io/ngrx-ar/) · [المستودع](https://github.com/moamen-ui/ngrx-ar)
+- **Vite:** [الموقع](https://moamen-ui.github.io/vite-ar/) · [المستودع](https://github.com/moamen-ui/vite-ar)
 
 ## كيف تشارك
 

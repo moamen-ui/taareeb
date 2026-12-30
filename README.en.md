@@ -29,6 +29,7 @@ Unofficial translations in the original sites' design, right to left, prepared w
 - **Angular:** [site](https://moamen-ui.github.io/angular-ar/) · [repository](https://github.com/moamen-ui/angular-ar) (listed under “Community translations” on [angular.dev](https://angular.dev/))
 - **Next.js:** [site](https://moamen-ui.github.io/nextjs-ar/) · [repository](https://github.com/moamen-ui/nextjs-ar) (our own design)
 - **NgRx:** [site](https://moamen-ui.github.io/ngrx-ar/) · [repository](https://github.com/moamen-ui/ngrx-ar)
+- **Vite:** [site](https://moamen-ui.github.io/vite-ar/) · [repository](https://github.com/moamen-ui/vite-ar)
 
 ## How to take part
 
