@@ -1229,6 +1229,11 @@
     "what": "Arabic translation update (34 new strings)"
   },
   {
+    "repo": "longbridge/gpui-kit",
+    "pr": 5330,
+    "what": "Keep the paragraph direction in every wrapped row of a text input"
+  },
+  {
     "repo": "2dust/v2rayN",
     "pr": 10932,
     "what": "Arabic translation update (30 new strings)"
