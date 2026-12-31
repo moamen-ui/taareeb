@@ -1388,5 +1388,10 @@
     "repo": "Ruchin-Audichya/velo",
     "pr": 170,
     "what": "Complete and review the Arabic translation (all 1,494 strings)"
+  },
+  {
+    "repo": "devyetii/laravel-dms-api",
+    "pr": 1,
+    "what": "Arabic README"
   }
 ]
