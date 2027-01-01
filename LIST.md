@@ -7,10 +7,10 @@
 
 | المشروع | النجوم | النوع | التفاصيل | الـPR | الحالة |
 |---|---|---|---|---|---|
-| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 177,471 | توثيق | Arabic README | [#640](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/640) | مدموج |
-| [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 150,189 | ترجمة | New agent skill arabic-text-doctor: checks and fixes hidden Arabic text problems (12 rules, offline tests) | [#1444](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1444) | مدموج |
-| [v2rayN](https://github.com/2dust/v2rayN) | 124,255 | ترجمة | Arabic translation (623 keys) | [#10759](https://github.com/2dust/v2rayN/pull/10759) | مدموج |
-| [v2rayN](https://github.com/2dust/v2rayN) | 124,255 | ترجمة | Arabic translation update (30 new strings) | [#10932](https://github.com/2dust/v2rayN/pull/10932) | مدموج |
+| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 177,489 | توثيق | Arabic README | [#640](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/640) | مدموج |
+| [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 150,192 | ترجمة | New agent skill arabic-text-doctor: checks and fixes hidden Arabic text problems (12 rules, offline tests) | [#1444](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1444) | مدموج |
+| [v2rayN](https://github.com/2dust/v2rayN) | 124,256 | ترجمة | Arabic translation (623 keys) | [#10759](https://github.com/2dust/v2rayN/pull/10759) | مدموج |
+| [v2rayN](https://github.com/2dust/v2rayN) | 124,256 | ترجمة | Arabic translation update (30 new strings) | [#10932](https://github.com/2dust/v2rayN/pull/10932) | مدموج |
 | [angular](https://github.com/angular/angular) | 101,689 | ترجمة | Arabic docs link | [#72750](https://github.com/angular/angular/pull/72750) | مدموج |
 | [jadx](https://github.com/skylot/jadx) | 52,565 | ترجمة | Arabic translation (539 keys) | [#3121](https://github.com/skylot/jadx/pull/3121) | مدموج |
 | [jadx](https://github.com/skylot/jadx) | 52,565 | ترجمة | Arabic translation update (26 new strings) | [#3189](https://github.com/skylot/jadx/pull/3189) | مدموج |
@@ -22,18 +22,18 @@
 | [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37,792 | توثيق | Arabic README (docs/ar/README_AR.md) and language links | [#1120](https://github.com/DayuanJiang/next-ai-draw-io/pull/1120) | مدموج |
 | [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | 36,796 | ترجمة | Arabic translation (1502 strings) | [#4885](https://github.com/dgtlmoon/changedetection.io/pull/4885) | مدموج |
 | [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | 36,796 | دعم RTL | RTL follow-ups and Arabic font | [#4895](https://github.com/dgtlmoon/changedetection.io/pull/4895) | مدموج |
-| [dbx](https://github.com/t8y2/dbx) | 35,609 | توثيق | Arabic README | [#18098](https://github.com/t8y2/dbx/pull/18098) | مدموج |
+| [dbx](https://github.com/t8y2/dbx) | 35,613 | توثيق | Arabic README | [#18098](https://github.com/t8y2/dbx/pull/18098) | مدموج |
 | [nuclei](https://github.com/projectdiscovery/nuclei) | 34,175 | توثيق | Arabic README (README_AR.md) + Arabic link in all language lines | [#9059](https://github.com/projectdiscovery/nuclei/pull/9059) | مدموج |
 | [oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) | 34,019 | توثيق | Arabic README | [#4766](https://github.com/Yeachan-Heo/oh-my-codex/pull/4766) | مدموج |
 | [vue-vben-admin](https://github.com/vbenjs/vue-vben-admin) | 34,004 | ترجمة | Arabic language pack and font stack | [#8547](https://github.com/vbenjs/vue-vben-admin/pull/8547) | مدموج |
-| [gopeed](https://github.com/GopeedLab/gopeed) | 30,761 | ترجمة | Arabic UI strings: missing keys added and wrong translations corrected | [#1865](https://github.com/GopeedLab/gopeed/pull/1865) | مدموج |
+| [gopeed](https://github.com/GopeedLab/gopeed) | 30,763 | ترجمة | Arabic UI strings: missing keys added and wrong translations corrected | [#1865](https://github.com/GopeedLab/gopeed/pull/1865) | مدموج |
 | [FastGPT](https://github.com/labring/FastGPT) | 30,262 | ترجمة | Arabic translation (6,721 keys) | [#8710](https://github.com/labring/FastGPT/pull/8710) | مدموج |
 | [FastGPT](https://github.com/labring/FastGPT) | 30,262 | توثيق | Arabic README (README_ar.md) and language-switcher link in all README files | [#8838](https://github.com/labring/FastGPT/pull/8838) | مدموج |
-| [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 30,179 | توثيق | Arabic README (README_AR.md) and language switch | [#191](https://github.com/Vincentwei1021/video-shotcraft/pull/191) | مدموج |
+| [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 30,183 | توثيق | Arabic README (README_AR.md) and language switch | [#191](https://github.com/Vincentwei1021/video-shotcraft/pull/191) | مدموج |
 | [Resume-Matcher](https://github.com/srbhr/Resume-Matcher) | 29,798 | ترجمة | Arabic translation | [#1106](https://github.com/srbhr/Resume-Matcher/pull/1106) | مدموج |
-| [LangBot](https://github.com/langbot-app/LangBot) | 28,327 | توثيق | Arabic README (README_AR.md) + language links in all READMEs | [#3776](https://github.com/langbot-app/LangBot/pull/3776) | مدموج |
-| [Wox](https://github.com/Wox-launcher/Wox) | 27,890 | ترجمة | Arabic language pack (3,758 keys) | [#4783](https://github.com/Wox-launcher/Wox/pull/4783) | مدموج |
-| [Wox](https://github.com/Wox-launcher/Wox) | 27,890 | ترجمة | Arabic translation update (283 new strings) | [#4888](https://github.com/Wox-launcher/Wox/pull/4888) | مدموج |
+| [LangBot](https://github.com/langbot-app/LangBot) | 28,333 | توثيق | Arabic README (README_AR.md) + language links in all READMEs | [#3776](https://github.com/langbot-app/LangBot/pull/3776) | مدموج |
+| [Wox](https://github.com/Wox-launcher/Wox) | 27,891 | ترجمة | Arabic language pack (3,758 keys) | [#4783](https://github.com/Wox-launcher/Wox/pull/4783) | مدموج |
+| [Wox](https://github.com/Wox-launcher/Wox) | 27,891 | ترجمة | Arabic translation update (283 new strings) | [#4888](https://github.com/Wox-launcher/Wox/pull/4888) | مدموج |
 | [clash-party](https://github.com/mihomo-party-org/clash-party) | 27,809 | ترجمة | Arabic translation (921 keys) | [#2341](https://github.com/mihomo-party-org/clash-party/pull/2341) | مدموج |
 | [agenticSeek](https://github.com/Fosowl/agenticSeek) | 27,782 | توثيق | Arabic README (README_AR.md) + language links in 8 READMEs | [#605](https://github.com/Fosowl/agenticSeek/pull/605) | مدموج |
 | [SwitchHosts](https://github.com/oldj/SwitchHosts) | 27,656 | دعم RTL | Arabic UI translation (ar, 352 keys) with RTL layout | [#1078](https://github.com/oldj/SwitchHosts/pull/1078) | مدموج |
@@ -41,7 +41,7 @@
 | [PicGo](https://github.com/Molunerfinn/PicGo) | 27,613 | ترجمة | Arabic translation | [#1470](https://github.com/Molunerfinn/PicGo/pull/1470) | مدموج |
 | [PicGo](https://github.com/Molunerfinn/PicGo) | 27,613 | دعم RTL | RTL layout support (logical utilities, dir and lang, Arabic font) | [#1471](https://github.com/Molunerfinn/PicGo/pull/1471) | مدموج |
 | [PicGo](https://github.com/Molunerfinn/PicGo) | 27,613 | دعم RTL | RTL: DirectionProvider and LTR URL/key fields | [#1472](https://github.com/Molunerfinn/PicGo/pull/1472) | مدموج |
-| [moli](https://github.com/lexmount/moli) | 25,764 | توثيق | Arabic README (docs/README.ar.md) + Arabic link in 7 README language lines | [#5480](https://github.com/lexmount/moli/pull/5480) | مدموج |
+| [moli](https://github.com/lexmount/moli) | 25,765 | توثيق | Arabic README (docs/README.ar.md) + Arabic link in 7 README language lines | [#5480](https://github.com/lexmount/moli/pull/5480) | مدموج |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | 25,153 | ترجمة | Arabic UI translation (ar locale, 281 keys) | [#2005](https://github.com/nextai-translator/nextai-translator/pull/2005) | مدموج |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | 25,153 | دعم RTL | Arabic RTL layout for the UI (follow-up to #2005): translated status labels, source input follows its text direction | [#2006](https://github.com/nextai-translator/nextai-translator/pull/2006) | مدموج |
 | [gpui-kit](https://github.com/longbridge/gpui-kit) | 24,216 | ترجمة | Arabic (ar) for all 127 component UI strings | [#4603](https://github.com/longbridge/gpui-kit/pull/4603) | مدموج |
@@ -51,24 +51,24 @@
 | [OpenSpeedy](https://github.com/game1024/OpenSpeedy) | 21,816 | توثيق | Arabic README (README.ar-EG.md) + Arabic link in 12 README language bars | [#330](https://github.com/game1024/OpenSpeedy/pull/330) | مدموج |
 | [decap-cms](https://github.com/decaporg/decap-cms) | 19,518 | ترجمة | Arabic translation (289 keys) | [#8115](https://github.com/decaporg/decap-cms/pull/8115) | مدموج |
 | [maxun](https://github.com/getmaxun/maxun) | 18,712 | ترجمة | Arabic translation | [#1327](https://github.com/getmaxun/maxun/pull/1327) | مدموج |
-| [openidea](https://github.com/l0ng-ai/openidea) | 18,360 | توثيق | Arabic README (README.ar.md) and Arabic link in the language line of all READMEs | [#11687](https://github.com/l0ng-ai/openidea/pull/11687) | مدموج |
+| [openidea](https://github.com/l0ng-ai/openidea) | 18,362 | توثيق | Arabic README (README.ar.md) and Arabic link in the language line of all READMEs | [#11687](https://github.com/l0ng-ai/openidea/pull/11687) | مدموج |
 | [FreshRSS](https://github.com/FreshRSS/FreshRSS) | 16,927 | ترجمة | Translate the last 6 untranslated Arabic UI strings (ar 99% -> 100%) | [#9865](https://github.com/FreshRSS/FreshRSS/pull/9865) | مدموج |
-| [stickman-video-director](https://github.com/doorlessai/stickman-video-director) | 15,901 | توثيق | Arabic README (docs/i18n/README.ar-EG.md) + language nav in all READMEs + locale tests | [#209](https://github.com/doorlessai/stickman-video-director/pull/209) | مدموج |
+| [stickman-video-director](https://github.com/doorlessai/stickman-video-director) | 15,911 | توثيق | Arabic README (docs/i18n/README.ar-EG.md) + language nav in all READMEs + locale tests | [#209](https://github.com/doorlessai/stickman-video-director/pull/209) | مدموج |
 | [opensource.guide](https://github.com/github/opensource.guide) | 15,900 | ترجمة | Arabic translation of the accessibility best practices guide (ar, last missing guide) | [#3770](https://github.com/github/opensource.guide/pull/3770) | مدموج |
 | [dozzle](https://github.com/amir20/dozzle) | 15,278 | ترجمة | Arabic translation with CLDR plural rule | [#5782](https://github.com/amir20/dozzle/pull/5782) | مدموج |
 | [crossdesk](https://github.com/kunkundi/crossdesk) | 15,178 | ترجمة | Arabic UI translation | [#1250](https://github.com/kunkundi/crossdesk/pull/1250) | مدموج |
-| [kiss-translator](https://github.com/fishjar/kiss-translator) | 13,980 | ترجمة | Arabic interface language, phase 1 (238 strings; rest later) | [#1481](https://github.com/fishjar/kiss-translator/pull/1481) | مدموج |
+| [kiss-translator](https://github.com/fishjar/kiss-translator) | 13,981 | ترجمة | Arabic interface language, phase 1 (238 strings; rest later) | [#1481](https://github.com/fishjar/kiss-translator/pull/1481) | مدموج |
+| [kiss-translator](https://github.com/fishjar/kiss-translator) | 13,981 | ترجمة | Arabic translation update (593 new strings) | [#1606](https://github.com/fishjar/kiss-translator/pull/1606) | مدموج |
 | [opennhp](https://github.com/OpenNHP/opennhp) | 13,980 | توثيق | Arabic README (README.ar.md) + Arabic badge in 8 READMEs | [#1963](https://github.com/OpenNHP/opennhp/pull/1963) | مدموج |
-| [kiss-translator](https://github.com/fishjar/kiss-translator) | 13,980 | ترجمة | Arabic translation update (593 new strings) | [#1606](https://github.com/fishjar/kiss-translator/pull/1606) | مدموج |
 | [fumadocs](https://github.com/fuma-nama/fumadocs) | 13,917 | دعم RTL | Arabic (ar) UI preset in @fumadocs/language (398 keys, parity checked, changeset); issue-first #3993; dir=rtl left to the app | [#3994](https://github.com/fuma-nama/fumadocs/pull/3994) | مدموج |
 | [pixez-flutter](https://github.com/Notsfsssf/pixez-flutter) | 13,912 | ترجمة | Arabic (ar) locale (338 strings), registered in the language list | [#1464](https://github.com/Notsfsssf/pixez-flutter/pull/1464) | مدموج |
 | [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | 13,381 | توثيق | Arabic README (README.ar.md) + language switcher links | [#757](https://github.com/CursorTouch/Windows-MCP/pull/757) | مدموج |
 | [MyIP](https://github.com/jason5ng32/MyIP) | 12,678 | توثيق | Arabic README (README_AR.md) + language switcher links | [#606](https://github.com/jason5ng32/MyIP/pull/606) | مدموج |
 | [zotero-pdf-translate](https://github.com/windingwind/zotero-pdf-translate) | 12,532 | ترجمة | Arabic UI translation (ar) for all Fluent files | [#1517](https://github.com/windingwind/zotero-pdf-translate/pull/1517) | مدموج |
-| [DriverStoreExplorer](https://github.com/lostindark/DriverStoreExplorer) | 12,489 | توثيق | Arabic README (README_AR.md) + Arabic link in 8 READMEs | [#530](https://github.com/lostindark/DriverStoreExplorer/pull/530) | مدموج |
+| [DriverStoreExplorer](https://github.com/lostindark/DriverStoreExplorer) | 12,490 | توثيق | Arabic README (README_AR.md) + Arabic link in 8 READMEs | [#530](https://github.com/lostindark/DriverStoreExplorer/pull/530) | مدموج |
 | [cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | 12,340 | دعم RTL | Arabic (ar) interface locale (878 keys) with RTL layout, Arabic font and logical CSS; mail translation target added | [#1276](https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1276) | مدموج |
-| [kepler.gl](https://github.com/keplergl/kepler.gl) | 12,182 | ترجمة | Arabic (ar) locale (1,120 keys, six plural forms), registered like Russian | [#4660](https://github.com/keplergl/kepler.gl/pull/4660) | مدموج |
-| [kepler.gl](https://github.com/keplergl/kepler.gl) | 12,182 | ترجمة | Arabic translation update (66 new strings) | [#4923](https://github.com/keplergl/kepler.gl/pull/4923) | مدموج |
+| [kepler.gl](https://github.com/keplergl/kepler.gl) | 12,183 | ترجمة | Arabic (ar) locale (1,120 keys, six plural forms), registered like Russian | [#4660](https://github.com/keplergl/kepler.gl/pull/4660) | مدموج |
+| [kepler.gl](https://github.com/keplergl/kepler.gl) | 12,183 | ترجمة | Arabic translation update (66 new strings) | [#4923](https://github.com/keplergl/kepler.gl/pull/4923) | مدموج |
 | [nginx-ui](https://github.com/0xJacky/nginx-ui) | 12,012 | توثيق | Arabic README | [#2342](https://github.com/0xJacky/nginx-ui/pull/2342) | مدموج |
 | [coil](https://github.com/coil-kt/coil) | 11,984 | توثيق | Arabic README (README-ar.md) and Arabic link in the README language line | [#3752](https://github.com/coil-kt/coil/pull/3752) | مدموج |
 | [magic-resume](https://github.com/JOYCEQL/magic-resume) | 11,832 | دعم RTL | Arabic locale (991 keys) with RTL layout for the app shell and editor; resume content stays LTR | [#406](https://github.com/JOYCEQL/magic-resume/pull/406) | مدموج |
@@ -76,7 +76,7 @@
 | [RapidRAW](https://github.com/CyberTimon/RapidRAW) | 11,832 | ترجمة | Arabic translation update (443 new strings) | [#2599](https://github.com/CyberTimon/RapidRAW/pull/2599) | مدموج |
 | [gutenberg](https://github.com/WordPress/gutenberg) | 11,813 | دعم RTL | Fix RTL: border control left/right on wrong side | [#88063](https://github.com/WordPress/gutenberg/pull/88063) | مدموج |
 | [vditor](https://github.com/Vanessa219/vditor) | 11,497 | ترجمة | Arabic translation | [#1954](https://github.com/Vanessa219/vditor/pull/1954) | مدموج |
-| [dashbeam](https://github.com/tonyantony300/dashbeam) | 10,797 | ترجمة | Complete Arabic UI translation (169 missing keys + 17 untranslated) | [#388](https://github.com/tonyantony300/dashbeam/pull/388) | مدموج |
+| [dashbeam](https://github.com/tonyantony300/dashbeam) | 10,798 | ترجمة | Complete Arabic UI translation (169 missing keys + 17 untranslated) | [#388](https://github.com/tonyantony300/dashbeam/pull/388) | مدموج |
 | [Lepton](https://github.com/hackjutsu/Lepton) | 10,354 | ترجمة | Arabic interface locale (ar.js, 167 keys, registered + tests + docs) | [#704](https://github.com/hackjutsu/Lepton/pull/704) | مدموج |
 | [pi-web](https://github.com/agegr/pi-web) | 9,944 | ترجمة | Arabic (ar) UI locale | [#2201](https://github.com/agegr/pi-web/pull/2201) | مدموج |
 | [inference](https://github.com/xorbitsai/inference) | 9,765 | توثيق | Arabic README (READMES/README_ar.md) + Arabic link in the language line of 10 READMEs | [#6664](https://github.com/xorbitsai/inference/pull/6664) | مدموج |
@@ -88,7 +88,7 @@
 | [Luna-Translator](https://github.com/VUILabsAI/Luna-Translator) | 8,594 | توثيق | Arabic README (README.ar.md), Arabic CTA buttons and RTL-aware ranking badges | [#172](https://github.com/VUILabsAI/Luna-Translator/pull/172) | مدموج |
 | [page-assist](https://github.com/n4ze3m/page-assist) | 8,414 | ترجمة | Complete Arabic locale (259 missing keys, six plural forms) | [#1038](https://github.com/n4ze3m/page-assist/pull/1038) | مدموج |
 | [op-studio](https://github.com/ZSeven-W/op-studio) | 8,183 | توثيق | Arabic README | [#418](https://github.com/ZSeven-W/op-studio/pull/418) | مدموج |
-| [HuLa](https://github.com/HuLaSpark/HuLa) | 7,924 | ترجمة | new Arabic UI locale (ar-EG): 1,464 strings, language pickers, auto-detect, Naive UI and dayjs locales | [#554](https://github.com/HuLaSpark/HuLa/pull/554) | مدموج |
+| [HuLa](https://github.com/HuLaSpark/HuLa) | 7,923 | ترجمة | new Arabic UI locale (ar-EG): 1,464 strings, language pickers, auto-detect, Naive UI and dayjs locales | [#554](https://github.com/HuLaSpark/HuLa/pull/554) | مدموج |
 | [Mailu](https://github.com/Mailu/Mailu) | 7,715 | ترجمة | Arabic admin translation | [#4257](https://github.com/Mailu/Mailu/pull/4257) | مدموج |
 | [fsnotes](https://github.com/glushchenko/fsnotes) | 7,660 | ترجمة | Arabic localization for the macOS and iOS notes app (xcstrings catalogs) | [#2063](https://github.com/glushchenko/fsnotes/pull/2063) | مدموج |
 | [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 7,608 | توثيق | Arabic guide (docs/README_AR.md) | [#809](https://github.com/WhiteBr1ck/agy-powertools/pull/809) | مدموج |
@@ -100,7 +100,7 @@
 | [web-clipper](https://github.com/webclipper/web-clipper) | 6,894 | ترجمة | Arabic translation | [#1371](https://github.com/webclipper/web-clipper/pull/1371) | مدموج |
 | [deepchat](https://github.com/ThinkInAIXYZ/deepchat) | 6,471 | دعم RTL | Arabic UI locale ar-SA (4,745 strings, six plural forms, RTL) + Noto Sans Arabic in own commit | [#2615](https://github.com/ThinkInAIXYZ/deepchat/pull/2615) | مدموج |
 | [ezbookkeeping](https://github.com/mayswind/ezbookkeeping) | 6,360 | ترجمة | Arabic translation | [#788](https://github.com/mayswind/ezbookkeeping/pull/788) | مدموج |
-| [scriptcat](https://github.com/scriptscat/scriptcat) | 6,221 | ترجمة | Arabic translation | [#1879](https://github.com/scriptscat/scriptcat/pull/1879) | مدموج |
+| [scriptcat](https://github.com/scriptscat/scriptcat) | 6,222 | ترجمة | Arabic translation | [#1879](https://github.com/scriptscat/scriptcat/pull/1879) | مدموج |
 | [mui-x](https://github.com/mui/mui-x) | 5,898 | ترجمة | Arabic locale for Date and Time Pickers, plus Data Grid and Scheduler gaps | [#24417](https://github.com/mui/mui-x/pull/24417) | مدموج |
 | [plunk](https://github.com/useplunk/plunk) | 5,696 | ترجمة | Arabic translation (44 keys, email preference pages and footer) | [#629](https://github.com/useplunk/plunk/pull/629) | مدموج |
 | [FUXA](https://github.com/frangoteam/FUXA) | 5,454 | ترجمة | Adds a full Arabic UI translation (2,200 strings) to the FUXA SCADA/HMI web editor | [#2835](https://github.com/frangoteam/FUXA/pull/2835) | مدموج |
@@ -110,32 +110,32 @@
 | [metacubexd](https://github.com/MetaCubeX/metacubexd) | 4,992 | ترجمة | Arabic translation | [#2297](https://github.com/MetaCubeX/metacubexd/pull/2297) | مدموج |
 | [pro-components](https://github.com/ant-design/pro-components) | 4,879 | ترجمة | Arabic locale for ProLayout setting drawer | [#9821](https://github.com/ant-design/pro-components/pull/9821) | مدموج |
 | [edgeever](https://github.com/tianma-if/edgeever) | 4,793 | توثيق | Arabic README | [#1290](https://github.com/tianma-if/edgeever/pull/1290) | مدموج |
-| [nodewarden](https://github.com/shuaiplus/nodewarden) | 4,710 | دعم RTL | Arabic web-vault locale (1,542 strings) with RTL via logical CSS properties | [#455](https://github.com/shuaiplus/nodewarden/pull/455) | مدموج |
-| [hatchzip](https://github.com/xevrion/hatchzip) | 4,467 | ترجمة | Arabic catalog for the desktop app (258 messages, six plural forms) and Arabic in the language picker | [#344](https://github.com/xevrion/hatchzip/pull/344) | مدموج |
-| [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 4,205 | ترجمة | Arabic (ar) UI translation: every key of en.yml; left-to-right layout unchanged | [#1255](https://github.com/danieldaeschle/rusty-teams/pull/1255) | مدموج |
-| [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 4,205 | ترجمة | Arabic wording fixes (4 strings) | [#1473](https://github.com/danieldaeschle/rusty-teams/pull/1473) | مدموج |
+| [nodewarden](https://github.com/shuaiplus/nodewarden) | 4,711 | دعم RTL | Arabic web-vault locale (1,542 strings) with RTL via logical CSS properties | [#455](https://github.com/shuaiplus/nodewarden/pull/455) | مدموج |
+| [hatchzip](https://github.com/xevrion/hatchzip) | 4,470 | ترجمة | Arabic catalog for the desktop app (258 messages, six plural forms) and Arabic in the language picker | [#344](https://github.com/xevrion/hatchzip/pull/344) | مدموج |
+| [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 4,206 | ترجمة | Arabic (ar) UI translation: every key of en.yml; left-to-right layout unchanged | [#1255](https://github.com/danieldaeschle/rusty-teams/pull/1255) | مدموج |
+| [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 4,206 | ترجمة | Arabic wording fixes (4 strings) | [#1473](https://github.com/danieldaeschle/rusty-teams/pull/1473) | مدموج |
 | [GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager) | 4,133 | دعم RTL | Adds Arabic (ar) UI language: 2,697 strings in 14 namespaces, RTL dir, date-fns, tray menu | [#665](https://github.com/AmintaCCCP/GithubStarsManager/pull/665) | مدموج |
 | [hugo-book](https://github.com/alex-shpak/hugo-book) | 4,121 | ترجمة | Arabic interface translation for the Hugo Book docs theme (i18n/ar.yaml) | [#845](https://github.com/alex-shpak/hugo-book/pull/845) | مدموج |
 | [pgadmin4](https://github.com/pgadmin-org/pgadmin4) | 3,988 | ترجمة | Arabic UI translation | [#11170](https://github.com/pgadmin-org/pgadmin4/pull/11170) | مدموج |
-| [KuroCat](https://github.com/qianyiai/KuroCat) | 3,951 | دعم RTL | New Arabic (ar-EG) UI language, 688 strings, RTL settings window | [#285](https://github.com/qianyiai/KuroCat/pull/285) | مدموج |
+| [KuroCat](https://github.com/qianyiai/KuroCat) | 3,953 | دعم RTL | New Arabic (ar-EG) UI language, 688 strings, RTL settings window | [#285](https://github.com/qianyiai/KuroCat/pull/285) | مدموج |
 | [editor](https://github.com/mdx-editor/editor) | 3,741 | ترجمة | Arabic translation | [#1005](https://github.com/mdx-editor/editor/pull/1005) | مدموج |
 | [editor](https://github.com/mdx-editor/editor) | 3,741 | دعم RTL | RTL fixes: toolbar and popups direction, table cells, code block | [#1006](https://github.com/mdx-editor/editor/pull/1006) | مدموج |
-| [pinky](https://github.com/DIYgod/pinky) | 3,738 | توثيق | Arabic README | [#454](https://github.com/DIYgod/pinky/pull/454) | مدموج |
+| [pinky](https://github.com/DIYgod/pinky) | 3,737 | توثيق | Arabic README | [#454](https://github.com/DIYgod/pinky/pull/454) | مدموج |
 | [bbs-go](https://github.com/mlogclub/bbs-go) | 3,513 | ترجمة | Arabic UI and backend locale (ar-EG) | [#325](https://github.com/mlogclub/bbs-go/pull/325) | مدموج |
 | [yopass](https://github.com/jhaals/yopass) | 3,290 | دعم RTL | Arabic UI translation (289 strings, six plural forms) on the existing RTL support | [#4318](https://github.com/jhaals/yopass/pull/4318) | مدموج |
 | [waline](https://github.com/walinejs/waline) | 3,180 | دعم RTL | Arabic locale for the comment widget and server messages, RTL widget root | [#4127](https://github.com/walinejs/waline/pull/4127) | مدموج |
 | [Girru](https://github.com/Dpro-at/Girru) | 3,083 | ترجمة | Arabic (ar) draft language with the sign-in area (125 strings) | [#421](https://github.com/Dpro-at/Girru/pull/421) | مدموج |
 | [babybuddy](https://github.com/babybuddy/babybuddy) | 3,035 | ترجمة | Arabic translation | [#1205](https://github.com/babybuddy/babybuddy/pull/1205) | مدموج |
 | [chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) | 3,003 | دعم RTL | Arabic (ar) UI locale: 100 keys, registered like the Russian locale; translation only, no RTL layout | [#435](https://github.com/pionxzh/chatgpt-exporter/pull/435) | مدموج |
-| [mcphub](https://github.com/samanhappy/mcphub) | 2,984 | دعم RTL | Arabic dashboard locale (2,073 strings, six plural forms) with RTL layout shell | [#1802](https://github.com/samanhappy/mcphub/pull/1802) | مدموج |
-| [mcphub](https://github.com/samanhappy/mcphub) | 2,984 | توثيق | Arabic README (README.ar.md) and Arabic link in the language switcher of the READMEs | [#1917](https://github.com/samanhappy/mcphub/pull/1917) | مدموج |
+| [mcphub](https://github.com/samanhappy/mcphub) | 2,985 | دعم RTL | Arabic dashboard locale (2,073 strings, six plural forms) with RTL layout shell | [#1802](https://github.com/samanhappy/mcphub/pull/1802) | مدموج |
+| [mcphub](https://github.com/samanhappy/mcphub) | 2,985 | توثيق | Arabic README (README.ar.md) and Arabic link in the language switcher of the READMEs | [#1917](https://github.com/samanhappy/mcphub/pull/1917) | مدموج |
 | [NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) | 2,923 | ترجمة | Arabic UI locale ar-EG (296 strings, all keys) | [#356](https://github.com/gamosoft/NoteDiscovery/pull/356) | مدموج |
 | [docmd](https://github.com/docmd-io/docmd) | 2,622 | ترجمة | Arabic UI translation | [#316](https://github.com/docmd-io/docmd/pull/316) | مدموج |
 | [docmd](https://github.com/docmd-io/docmd) | 2,622 | توثيق | Arabic README | [#317](https://github.com/docmd-io/docmd/pull/317) | مدموج |
 | [docmd](https://github.com/docmd-io/docmd) | 2,622 | دعم RTL | CSS logical properties and Arabic font for RTL | [#318](https://github.com/docmd-io/docmd/pull/318) | مدموج |
 | [docmd](https://github.com/docmd-io/docmd) | 2,622 | دعم RTL | Fix RTL dir attribute escaping (RTL did not work on pages) | [#319](https://github.com/docmd-io/docmd/pull/319) | مدموج |
 | [ha-bambulab](https://github.com/greghesp/ha-bambulab) | 2,608 | ترجمة | Arabic translation for the Bambu Lab Home Assistant integration (666 strings) | [#2468](https://github.com/greghesp/ha-bambulab/pull/2468) | مدموج |
-| [agent-hud-open](https://github.com/jazzenchen/agent-hud-open) | 2,580 | توثيق | Arabic README | [#372](https://github.com/jazzenchen/agent-hud-open/pull/372) | مدموج |
+| [agent-hud-open](https://github.com/jazzenchen/agent-hud-open) | 2,584 | توثيق | Arabic README | [#372](https://github.com/jazzenchen/agent-hud-open/pull/372) | مدموج |
 | [MarkFlowy](https://github.com/drl990114/MarkFlowy) | 2,500 | ترجمة | Arabic localization (ar-EG): 1,335 desktop + 67 editor strings | [#1329](https://github.com/drl990114/MarkFlowy/pull/1329) | مدموج |
 | [f2](https://github.com/ayoisaiah/f2) | 2,465 | ترجمة | Arabic translation of f2 CLI messages (help, errors, status, table) | [#152](https://github.com/ayoisaiah/f2/pull/152) | مدموج |
 | [hextra](https://github.com/imfing/hextra) | 2,456 | ترجمة | Arabic translation | [#1074](https://github.com/imfing/hextra/pull/1074) | مدموج |
@@ -150,7 +150,7 @@
 | [pontoon](https://github.com/mozilla/pontoon) | 1,688 | دعم RTL | Mirrors the Fluent rich editor form in RTL locales (dir from locale, logical CSS) | [#4722](https://github.com/mozilla/pontoon/pull/4722) | مدموج |
 | [ifme](https://github.com/ifmeorg/ifme) | 1,654 | دعم RTL | Arabic UI locale (ar) with RTL layout for the if-me mental health app | [#2583](https://github.com/ifmeorg/ifme/pull/2583) | مدموج |
 | [better_thermostat](https://github.com/KartoffelToby/better_thermostat) | 1,653 | ترجمة | Arabic translation of the Home Assistant integration (474 strings) | [#3096](https://github.com/KartoffelToby/better_thermostat/pull/3096) | مدموج |
-| [gitea-mirror](https://github.com/RayLabsHQ/gitea-mirror) | 1,626 | ترجمة | Arabic UI | [#882](https://github.com/RayLabsHQ/gitea-mirror/pull/882) | مدموج |
+| [gitea-mirror](https://github.com/RayLabsHQ/gitea-mirror) | 1,627 | ترجمة | Arabic UI | [#882](https://github.com/RayLabsHQ/gitea-mirror/pull/882) | مدموج |
 | [sokuji](https://github.com/kizuna-ai-lab/sokuji) | 1,619 | دعم RTL | RTL layout for Arabic: document dir from the UI language, logical spacing in the main panel footer and export menu | [#937](https://github.com/kizuna-ai-lab/sokuji/pull/937) | مدموج |
 | [my-fingerprint](https://github.com/omegaee/my-fingerprint) | 1,550 | دعم RTL | Arabic (ar-EG) popup UI locale with RTL direction | [#138](https://github.com/omegaee/my-fingerprint/pull/138) | مدموج |
 | [calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) | 1,452 | دعم RTL | Arabic card and to-do strings, RTL registration, Intl relative times | [#1343](https://github.com/alexpfau/calendar-card-pro/pull/1343) | مدموج |
@@ -183,43 +183,43 @@
 | [pinsay-docs](https://github.com/pinsay-dev/pinsay-docs) | 0 | ترجمة | Arabic translation of all docs pages (ar/) | [#1](https://github.com/pinsay-dev/pinsay-docs/pull/1) | مدموج |
 | [pinsay-figma-plugin](https://github.com/pinsay-dev/pinsay-figma-plugin) | 0 | توثيق | Arabic README (README.ar.md) and language switch | [#1](https://github.com/pinsay-dev/pinsay-figma-plugin/pull/1) | مدموج |
 | [pinsay-claude-plugin](https://github.com/pinsay-dev/pinsay-claude-plugin) | 0 | توثيق | Arabic README (README.ar.md) and language switch | [#1](https://github.com/pinsay-dev/pinsay-claude-plugin/pull/1) | مدموج |
-| [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404,654 | توثيق | Arabic CONTRIBUTING-ar.md and CODE_OF_CONDUCT-ar.md (exact filenames; docs/README.md links) | [#13753](https://github.com/EbookFoundation/free-programming-books/pull/13753) | مفتوح |
-| [hermes-agent](https://github.com/NousResearch/hermes-agent) | 278,615 | دعم RTL | Fix RTL titlebar reservations so the Settings button stays clickable in Arabic (#136275) | [#166249](https://github.com/NousResearch/hermes-agent/pull/166249) | مفتوح |
-| [excalidraw](https://github.com/excalidraw/excalidraw) | 138,414 | دعم RTL | Fix collaborator name drawn outside its badge in RTL (#6223) | [#12921](https://github.com/excalidraw/excalidraw/pull/12921) | مفتوح |
-| [taste-skill](https://github.com/Leonxlnx/taste-skill) | 135,985 | توثيق | Arabic README (README.ar.md) and language links | [#294](https://github.com/Leonxlnx/taste-skill/pull/294) | مفتوح |
-| [open-design](https://github.com/nexu-io/open-design) | 114,280 | دعم RTL | Arabic RTL: attachment row paging arrows and fades on the correct side | [#9843](https://github.com/nexu-io/open-design/pull/9843) | مفتوح |
-| [open-design](https://github.com/nexu-io/open-design) | 114,280 | ترجمة | Arabic core docs: QUICKSTART and CONTRIBUTING (docs/i18n/*.ar.md) plus switcher and table updates; the same core-doc set other languages have | [#9842](https://github.com/nexu-io/open-design/pull/9842) | مفتوح |
-| [open-design](https://github.com/nexu-io/open-design) | 114,280 | ترجمة | Arabic UI strings: complete ar.ts (1,483 strings translated, English left for brands and prompts) | [#9844](https://github.com/nexu-io/open-design/pull/9844) | مفتوح |
-| [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 98,585 | توثيق | Arabic README (READMEs/README.ar-EG.md) and language links | [#886](https://github.com/KnowifyLab/Understand-Anything/pull/886) | مفتوح |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 92,304 | توثيق | Arabic README (README_ar.md) + Arabic link in 4 READMEs | [#1089](https://github.com/OpenMontageInc/OpenMontage/pull/1089) | مفتوح |
-| [rtk](https://github.com/rtk-ai/rtk) | 92,020 | توثيق | Arabic README (README_ar.md) and Arabic link in all README language lines | [#5568](https://github.com/rtk-ai/rtk/pull/5568) | مفتوح |
-| [deer-flow](https://github.com/bytedance/deer-flow) | 88,392 | توثيق | Arabic README (README_ar.md) and language links | [#9514](https://github.com/bytedance/deer-flow/pull/9514) | مفتوح |
+| [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404,657 | توثيق | Arabic CONTRIBUTING-ar.md and CODE_OF_CONDUCT-ar.md (exact filenames; docs/README.md links) | [#13753](https://github.com/EbookFoundation/free-programming-books/pull/13753) | مفتوح |
+| [hermes-agent](https://github.com/NousResearch/hermes-agent) | 278,619 | دعم RTL | Fix RTL titlebar reservations so the Settings button stays clickable in Arabic (#136275) | [#166249](https://github.com/NousResearch/hermes-agent/pull/166249) | مفتوح |
+| [excalidraw](https://github.com/excalidraw/excalidraw) | 138,412 | دعم RTL | Fix collaborator name drawn outside its badge in RTL (#6223) | [#12921](https://github.com/excalidraw/excalidraw/pull/12921) | مفتوح |
+| [taste-skill](https://github.com/Leonxlnx/taste-skill) | 135,991 | توثيق | Arabic README (README.ar.md) and language links | [#294](https://github.com/Leonxlnx/taste-skill/pull/294) | مفتوح |
+| [open-design](https://github.com/nexu-io/open-design) | 114,282 | دعم RTL | Arabic RTL: attachment row paging arrows and fades on the correct side | [#9843](https://github.com/nexu-io/open-design/pull/9843) | مفتوح |
+| [open-design](https://github.com/nexu-io/open-design) | 114,282 | ترجمة | Arabic core docs: QUICKSTART and CONTRIBUTING (docs/i18n/*.ar.md) plus switcher and table updates; the same core-doc set other languages have | [#9842](https://github.com/nexu-io/open-design/pull/9842) | مفتوح |
+| [open-design](https://github.com/nexu-io/open-design) | 114,282 | ترجمة | Arabic UI strings: complete ar.ts (1,483 strings translated, English left for brands and prompts) | [#9844](https://github.com/nexu-io/open-design/pull/9844) | مفتوح |
+| [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 98,586 | توثيق | Arabic README (READMEs/README.ar-EG.md) and language links | [#886](https://github.com/KnowifyLab/Understand-Anything/pull/886) | مفتوح |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 92,312 | توثيق | Arabic README (README_ar.md) + Arabic link in 4 READMEs | [#1089](https://github.com/OpenMontageInc/OpenMontage/pull/1089) | مفتوح |
+| [rtk](https://github.com/rtk-ai/rtk) | 92,023 | توثيق | Arabic README (README_ar.md) and Arabic link in all README language lines | [#5568](https://github.com/rtk-ai/rtk/pull/5568) | مفتوح |
+| [deer-flow](https://github.com/bytedance/deer-flow) | 88,397 | توثيق | Arabic README (README_ar.md) and language links | [#9514](https://github.com/bytedance/deer-flow/pull/9514) | مفتوح |
 | [photocraft](https://github.com/storytold/photocraft) | 87,206 | ترجمة | Arabic-Indic/Persian digit style: redraw the layer when the Arabic fallback font arrives (web) | [#26443](https://github.com/storytold/photocraft/pull/26443) | مفتوح |
 | [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 81,124 | ترجمة | Arabic docs: AI Agents section (5 pages + index), served from pages/ | [#839](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/839) | مفتوح |
 | [plane](https://github.com/makeplane/plane) | 64,893 | ترجمة | Arabic translation | [#10473](https://github.com/makeplane/plane/pull/10473) | مفتوح |
 | [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 62,310 | توثيق | Arabic README (README.ar-EG.md) + language bars + drift lints | [#1333](https://github.com/Imbad0202/academic-research-skills/pull/1333) | مفتوح |
-| [ARTEX](https://github.com/BaaRai/ARTEX) | 61,153 | دعم RTL | Arabic (ar-EG) UI locale, 2945 strings, plus RTL document direction | [#1512](https://github.com/BaaRai/ARTEX/pull/1512) | مفتوح |
-| [goose](https://github.com/aaif-goose/goose) | 58,437 | دعم RTL | RTL: follow the locale's text direction in the shared desktop layout (dir/lang, sidebar, settings nav, dialogs, menus) | [#14319](https://github.com/aaif-goose/goose/pull/14319) | مفتوح |
-| [jan](https://github.com/janhq/jan) | 47,001 | ترجمة | Arabic (ar) UI locale (15 namespaces, six plural forms) + CLDR plural lookup in t() | [#9764](https://github.com/janhq/jan/pull/9764) | مفتوح |
+| [ARTEX](https://github.com/BaaRai/ARTEX) | 61,167 | دعم RTL | Arabic (ar-EG) UI locale, 2945 strings, plus RTL document direction | [#1512](https://github.com/BaaRai/ARTEX/pull/1512) | مفتوح |
+| [goose](https://github.com/aaif-goose/goose) | 58,436 | دعم RTL | RTL: follow the locale's text direction in the shared desktop layout (dir/lang, sidebar, settings nav, dialogs, menus) | [#14319](https://github.com/aaif-goose/goose/pull/14319) | مفتوح |
+| [jan](https://github.com/janhq/jan) | 47,000 | ترجمة | Arabic (ar) UI locale (15 namespaces, six plural forms) + CLDR plural lookup in t() | [#9764](https://github.com/janhq/jan/pull/9764) | مفتوح |
 | [llmfit](https://github.com/AlexsJones/llmfit) | 42,247 | توثيق | Arabic README (README.ar.md) + language links | [#1448](https://github.com/AlexsJones/llmfit/pull/1448) | مفتوح |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | 41,448 | ترجمة | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | مفتوح |
-| [dioxus](https://github.com/DioxusLabs/dioxus) | 40,298 | توثيق | Arabic README translation (notes/translations/ar-eg) + link in the language line | [#6285](https://github.com/DioxusLabs/dioxus/pull/6285) | مفتوح |
-| [ant-design-pro](https://github.com/ant-design/ant-design-pro) | 39,059 | دعم RTL | Arabic locale with RTL layout and font | [#11998](https://github.com/ant-design/ant-design-pro/pull/11998) | مفتوح |
+| [dioxus](https://github.com/DioxusLabs/dioxus) | 40,297 | توثيق | Arabic README translation (notes/translations/ar-eg) + link in the language line | [#6285](https://github.com/DioxusLabs/dioxus/pull/6285) | مفتوح |
+| [ant-design-pro](https://github.com/ant-design/ant-design-pro) | 39,058 | دعم RTL | Arabic locale with RTL layout and font | [#11998](https://github.com/ant-design/ant-design-pro/pull/11998) | مفتوح |
 | [wails](https://github.com/wailsapp/wails) | 37,476 | توثيق | Arabic README (README.ar.md) + language links | [#6744](https://github.com/wailsapp/wails/pull/6744) | مفتوح |
 | [backstage](https://github.com/backstage/backstage) | 35,144 | توثيق | Arabic README (README-ar_EG.md) + language-line links | [#37800](https://github.com/backstage/backstage/pull/37800) | مفتوح |
-| [AionUi](https://github.com/iOfficeAI/AionUi) | 35,103 | دعم RTL | Arabic (ar-SA) locale and RTL layout | [#4408](https://github.com/iOfficeAI/AionUi/pull/4408) | مفتوح |
+| [AionUi](https://github.com/iOfficeAI/AionUi) | 35,104 | دعم RTL | Arabic (ar-SA) locale and RTL layout | [#4408](https://github.com/iOfficeAI/AionUi/pull/4408) | مفتوح |
 | [nocobase](https://github.com/nocobase/nocobase) | 25,506 | ترجمة | Arabic locale for v3 (language switcher, audit labels) | [#11854](https://github.com/nocobase/nocobase/pull/11854) | مفتوح |
 | [vant](https://github.com/youzan/vant) | 24,437 | توثيق | Arabic README (README.ar-SA.md) + Arabic link in the language line | [#14017](https://github.com/youzan/vant/pull/14017) | مفتوح |
 | [gpui-kit](https://github.com/longbridge/gpui-kit) | 24,216 | دعم RTL | Keep the paragraph direction in every wrapped row of a text input | [#5330](https://github.com/longbridge/gpui-kit/pull/5330) | مفتوح |
 | [SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) | 24,036 | توثيق | Arabic README (README-ar.md) + Arabic badge in the language bar of 4 READMEs | [#596](https://github.com/SuperClaude-Org/SuperClaude_Framework/pull/596) | مفتوح |
-| [cat-catch](https://github.com/xifangczy/cat-catch) | 23,947 | ترجمة | Arabic translation | [#1121](https://github.com/xifangczy/cat-catch/pull/1121) | مفتوح |
+| [cat-catch](https://github.com/xifangczy/cat-catch) | 23,948 | ترجمة | Arabic translation | [#1121](https://github.com/xifangczy/cat-catch/pull/1121) | مفتوح |
 | [opik](https://github.com/comet-ml/opik) | 23,749 | توثيق | Arabic README (readme_AR.md) and Arabic link in the language bar of 7 READMEs | [#10574](https://github.com/comet-ml/opik/pull/10574) | مفتوح |
 | [KernelSU](https://github.com/tiann/KernelSU) | 22,927 | توثيق | Arabic README | [#4144](https://github.com/tiann/KernelSU/pull/4144) | مفتوح |
 | [forem](https://github.com/forem/forem) | 22,863 | ترجمة | Arabic (ar) locale (60 files, 5,329 entries, six plural forms), registered in SUPPORTED_LOCALES | [#25134](https://github.com/forem/forem/pull/25134) | مفتوح |
 | [dyad](https://github.com/dyad-sh/dyad) | 22,762 | ترجمة | Arabic translation | [#5117](https://github.com/dyad-sh/dyad/pull/5117) | مفتوح |
-| [openmotion](https://github.com/nexu-io/openmotion) | 21,888 | توثيق | Arabic README translation (docs/README.ar.md) with switchers and README check lists updated | [#1347](https://github.com/nexu-io/openmotion/pull/1347) | مفتوح |
+| [openmotion](https://github.com/nexu-io/openmotion) | 21,891 | توثيق | Arabic README translation (docs/README.ar.md) with switchers and README check lists updated | [#1347](https://github.com/nexu-io/openmotion/pull/1347) | مفتوح |
 | [tolaria](https://github.com/refactoringhq/tolaria) | 20,754 | ترجمة | Arabic (ar) UI locale: 1,589 keys, registry, BlockNote dictionary, tests | [#1384](https://github.com/refactoringhq/tolaria/pull/1384) | مفتوح |
-| [deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open) | 18,693 | دعم RTL | Arabic UI translation with RTL layout | [#647](https://github.com/AsyncFuncAI/deepwiki-open/pull/647) | مفتوح |
+| [deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open) | 18,692 | دعم RTL | Arabic UI translation with RTL layout | [#647](https://github.com/AsyncFuncAI/deepwiki-open/pull/647) | مفتوح |
 | [cc-connect](https://github.com/chenhg5/cc-connect) | 16,810 | توثيق | Arabic README (README.ar-EG.md) and language links | [#2792](https://github.com/chenhg5/cc-connect/pull/2792) | مفتوح |
 | [pygwalker](https://github.com/Kanaries/pygwalker) | 16,022 | توثيق | Arabic README translation (docs/README.ar.md) + language links | [#761](https://github.com/Kanaries/pygwalker/pull/761) | مفتوح |
 | [claudecodeui](https://github.com/siteboon/claudecodeui) | 15,186 | ترجمة | Arabic UI locale (8 namespaces, 2,014 keys, six plural forms) + Arabic voice for spoken session names | [#1980](https://github.com/siteboon/claudecodeui/pull/1980) | مفتوح |
@@ -228,11 +228,11 @@
 | [ext-saladict](https://github.com/crimx/ext-saladict) | 13,501 | ترجمة | Adds Arabic (ar) UI translation: options, popup, panel, manifest, 34 dictionaries, 5 sync services, language wiring | [#2380](https://github.com/crimx/ext-saladict/pull/2380) | مفتوح |
 | [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) | 11,764 | توثيق | Arabic README translation (docs/readme/README_ar.md) + language switcher | [#3631](https://github.com/xinnan-tech/xiaozhi-esp32-server/pull/3631) | مفتوح |
 | [dawarich](https://github.com/Freika/dawarich) | 11,320 | ترجمة | Arabic translation (ar locale, six plural forms, Rails framework messages) | [#4107](https://github.com/Freika/dawarich/pull/4107) | مفتوح |
-| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,307 | ترجمة | Arabic (ar-EG) translation of the extension UI (707 strings), six Arabic plural forms, plural-aware parity test | [#884](https://github.com/Tencent/BrowserSkill/pull/884) | مفتوح |
+| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,310 | ترجمة | Arabic (ar-EG) translation of the extension UI (707 strings), six Arabic plural forms, plural-aware parity test | [#884](https://github.com/Tencent/BrowserSkill/pull/884) | مفتوح |
 | [shadcn-vue](https://github.com/unovue/shadcn-vue) | 10,964 | دعم RTL | RTL fix: logical sides for sidebar and mobile sheet | [#2041](https://github.com/unovue/shadcn-vue/pull/2041) | مفتوح |
 | [chatGPTBox](https://github.com/ChatGPTBox-dev/chatGPTBox) | 10,811 | ترجمة | Arabic UI locale (177 strings) for the ChatGPTBox browser extension | [#1163](https://github.com/ChatGPTBox-dev/chatGPTBox/pull/1163) | مفتوح |
 | [evershop](https://github.com/evershopcommerce/evershop) | 10,611 | ترجمة | Arabic translation (e-commerce) | [#1266](https://github.com/evershopcommerce/evershop/pull/1266) | مفتوح |
-| [Game-Anything](https://github.com/HKUDS/Game-Anything) | 10,221 | توثيق | Arabic README | [#113](https://github.com/HKUDS/Game-Anything/pull/113) | مفتوح |
+| [Game-Anything](https://github.com/HKUDS/Game-Anything) | 10,224 | توثيق | Arabic README | [#113](https://github.com/HKUDS/Game-Anything/pull/113) | مفتوح |
 | [ghostfolio](https://github.com/ghostfolio/ghostfolio) | 9,937 | ترجمة | Arabic translation | [#8517](https://github.com/ghostfolio/ghostfolio/pull/8517) | مفتوح |
 | [MySQLTuner-perl](https://github.com/major/MySQLTuner-perl) | 9,484 | توثيق | Arabic README | [#1075](https://github.com/major/MySQLTuner-perl/pull/1075) | مفتوح |
 | [open-codesign](https://github.com/OpenCoworkAI/open-codesign) | 8,562 | ترجمة | Adds Arabic (ar-EG) UI locale with six plural forms, language picker entry, and key-parity tests. | [#591](https://github.com/OpenCoworkAI/open-codesign/pull/591) | مفتوح |
@@ -241,7 +241,7 @@
 | [sink](https://github.com/miantiao-me/sink) | 7,371 | دعم RTL | Arabic UI translation (ar-SA, 439 keys) and RTL layout support; RTL dashboard fixes (sidebar side, centered overlays, mobile menu close, borders) | [#388](https://github.com/miantiao-me/sink/pull/388) | مفتوح |
 | [Sink](https://github.com/miantiao-me/Sink) | 7,371 | دعم RTL | Arabic (ar-SA) locale with RTL layout support | [#388](https://github.com/miantiao-me/Sink/pull/388) | مفتوح |
 | [massCode](https://github.com/massCodeIO/massCode) | 7,153 | ترجمة | Arabic translation update (283 new strings) | [#1056](https://github.com/massCodeIO/massCode/pull/1056) | مفتوح |
-| [clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) | 6,999 | توثيق | Arabic README | [#1547](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1547) | مفتوح |
+| [clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) | 7,000 | توثيق | Arabic README | [#1547](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1547) | مفتوح |
 | [openreel-video](https://github.com/Augani/openreel-video) | 6,927 | توثيق | Arabic README | [#214](https://github.com/Augani/openreel-video/pull/214) | مفتوح |
 | [pendulum](https://github.com/python-pendulum/pendulum) | 6,691 | ترجمة | Arabic locale (ar): month and day names, relative and duration phrases, six CLDR plural forms, tests | [#1111](https://github.com/python-pendulum/pendulum/pull/1111) | مفتوح |
 | [solidus](https://github.com/solidusio/solidus) | 5,356 | ترجمة | Arabic (ar) locale for solidus_i18n (2,085 keys, six plural forms) | [#6784](https://github.com/solidusio/solidus/pull/6784) | مفتوح |
