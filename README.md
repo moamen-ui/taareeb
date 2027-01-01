@@ -31,6 +31,7 @@
 - **NgRx:** [الموقع](https://moamen-ui.github.io/ngrx-ar/) · [المستودع](https://github.com/moamen-ui/ngrx-ar)
 - **Vite:** [الموقع](https://moamen-ui.github.io/vite-ar/) · [المستودع](https://github.com/moamen-ui/vite-ar)
 - **Svelte:** [الموقع](https://moamen-ui.github.io/svelte-ar/) · [المستودع](https://github.com/moamen-ui/svelte-ar)
+- **TypeScript:** [الموقع](https://moamen-ui.github.io/ts-docs-ar/) · [المستودع](https://github.com/moamen-ui/ts-docs-ar) (بتصميم خاص بنا)
 
 ## كيف تشارك
 

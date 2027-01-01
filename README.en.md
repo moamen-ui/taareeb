@@ -31,6 +31,7 @@ Unofficial translations in the original sites' design, right to left, prepared w
 - **NgRx:** [site](https://moamen-ui.github.io/ngrx-ar/) · [repository](https://github.com/moamen-ui/ngrx-ar)
 - **Vite:** [site](https://moamen-ui.github.io/vite-ar/) · [repository](https://github.com/moamen-ui/vite-ar)
 - **Svelte:** [site](https://moamen-ui.github.io/svelte-ar/) · [repository](https://github.com/moamen-ui/svelte-ar)
+- **TypeScript:** [site](https://moamen-ui.github.io/ts-docs-ar/) · [repository](https://github.com/moamen-ui/ts-docs-ar) (our own design)
 
 ## How to take part
 
